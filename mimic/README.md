@@ -1,6 +1,6 @@
 # Serpent's Hand Mimic: PAC3 outfit
 
-**Status:** built and checked outside Garry's Mod. It has not been worn in game. The files are in this repository under mimic/
+**Status:** built and checked outside Garry's Mod. The files are in this repository under mimic/. The world-fixed doorway has not been tested in game.
 
 ## 1. Before you wear it on Civil Networks
 Rules: https://civilnetworks.net/community/threads/scp-rp-rules.2244/
@@ -36,25 +36,26 @@ Your job's player model shows underneath. It is not changed. Hats and helmets ma
 ## 4. Event wheel
 | Entry | Type | Does |
 |---|---|---|
-| `mimic_library` | one shot, 10 s | Full entrance |
+| `mimic_library` | one shot, 11 s | Full entrance |
 | `mimic_doorway` | one shot, 6 s | Doorway appears, opens, closes, fades |
 | `mimic_disable` | toggle | Hides the whole outfit and doorway; your normal appearance remains |
 | `mimic_cloak` | toggle | Same, for use when cloaked |
 
-## 5. Entrance timeline
+## 5. Using the entrance
+The doorway appears 58 units in front of you and **stays at that spot**. Walk into it yourself.
+
 | Seconds | What happens |
 |---|---|
-| 0 to 1.2 | Doorway fades in 58 units ahead of you; sound plays |
+| 0 to 1.2 | Doorway fades in; sound plays. Stand still for the first moment |
 | 1.4 to 2.4 | Doors open onto the library |
-| 2.4 to 4.6 | Your character walks on the spot |
-| 2.6 to 4.6 | Doorway moves back over you, hiding you progressively from behind |
-| 4.2 to 10 | `mimic.txt` only: body and outfit stay hidden |
-| 4.8 to 5.8 | Doors close |
-| 6.0 to 6.9 | Doorway fades and is gone |
+| 2.4 to 8 | Walk straight through |
+| 8 to 9 | Doors close |
+| 9.5 to 10.4 | Doorway fades and is gone |
+| 11 | With `mimic.txt`, you and the outfit reappear |
 
-**Stand still and don't turn.** The doorway is attached to you, so it follows your movement and facing. It spawns in front of you, so there is no separate turn. Holster to empty hands first, because weapons are not hidden. At 10 s you reappear where you stood; move or noclip before then. To stay hidden longer, raise the `10` in the `mimic_library` event.
+With `mimic.txt`, your body and outfit are hidden once you are just past the doorway (walk through the opening, after second 2). With `mimic_no_entity.txt`, only the library panel hides you, so it works when seen from behind.
 
-In `mimic_no_entity.txt` your body is only hidden by the library panel: it works from behind, and you are visible again once the doorway fades. From the front you see the dark back of the portal pass through you.
+The doorway is not solid. It is a PAC3 part drawn with your outfit, so it can disappear for a viewer whose game is not drawing your character. View it in third person. Holster first, because weapons are not hidden.
 
 ## 6. Hierarchy
 ```
@@ -64,15 +65,13 @@ Serpent's Hand Mimic (group)
   wheel: mimic_disable   command toggle
   wheel: mimic_cloak     command toggle
   OUTFIT (group)
-    hide outfit once through   and_gate   (mimic.txt only)
     9 models
   ACTION enter library (group)
     wheel: mimic_library   command, inverted
     portal sound
-    walk window            timerx2 > animation walk_all, poseparameter move_x
-    door frame             alpha and position proxies
+    door frame             alpha proxy, world position and facing proxies
       2 door leaves, library interior, reverse side, emerald edge, light
-    vanish after 4.2s      timerx > entity part, NoDraw (mimic.txt only)
+    crossing proxies, group with entity part NoDraw (mimic.txt only)
   ACTION manifest doorway (group)
     wheel: mimic_doorway, sound, doorway copy
 ```
@@ -85,7 +84,8 @@ Serpent's Hand Mimic (group)
 - [ ] All nine pieces appear and sit correctly on your job model
 - [ ] Coat tails look acceptable walking, crouching and sitting
 - [ ] `mimic_doorway` fades in and out (if it pops in solid, the fade is not supported by the mesh material; it still cleans up)
-- [ ] `mimic_library`: your character walks, the doors open, you disappear, nothing remains
+- [ ] The doorway stays put while you walk and turn the camera
+- [ ] `mimic_library`: doors open, you walk through and disappear, nothing remains
 - [ ] With `mimic.txt`: afterwards your skin, size and body look as before (PAC3 resets skin to 0 and size to 1 when an entity part hides)
 - [ ] Noclip on and off; cloak on and off; `mimic_disable` on and off
 - [ ] The doorway sound may play once when you first wear the outfit
@@ -108,8 +108,8 @@ Serpent's Hand Mimic (group)
 | `mimic/models/mimic_mask.obj` | 98.1 KB | https://raw.githubusercontent.com/EclipseMC/scp/main/mimic/models/mimic_mask.obj |
 | `mimic/models/mimic_sash.obj` | 70.2 KB | https://raw.githubusercontent.com/EclipseMC/scp/main/mimic/models/mimic_sash.obj |
 | `mimic/models/mimic_satchel.obj` | 12.7 KB | https://raw.githubusercontent.com/EclipseMC/scp/main/mimic/models/mimic_satchel.obj |
-| `mimic/outfit/mimic.txt` | 23.5 KB | https://raw.githubusercontent.com/EclipseMC/scp/main/mimic/outfit/mimic.txt |
-| `mimic/outfit/mimic_no_entity.txt` | 22.4 KB | https://raw.githubusercontent.com/EclipseMC/scp/main/mimic/outfit/mimic_no_entity.txt |
+| `mimic/outfit/mimic.txt` | 25.7 KB | https://raw.githubusercontent.com/EclipseMC/scp/main/mimic/outfit/mimic.txt |
+| `mimic/outfit/mimic_no_entity.txt` | 23.3 KB | https://raw.githubusercontent.com/EclipseMC/scp/main/mimic/outfit/mimic_no_entity.txt |
 | `mimic/textures/cloth_charcoal.png` | 65.7 KB | https://raw.githubusercontent.com/EclipseMC/scp/main/mimic/textures/cloth_charcoal.png |
 | `mimic/textures/cloth_emerald.png` | 66.8 KB | https://raw.githubusercontent.com/EclipseMC/scp/main/mimic/textures/cloth_emerald.png |
 | `mimic/textures/cloth_green.png` | 65.6 KB | https://raw.githubusercontent.com/EclipseMC/scp/main/mimic/textures/cloth_green.png |
@@ -128,5 +128,5 @@ Serpent's Hand Mimic (group)
 - PAC3's own OBJ parser read all 15 meshes (8,040 triangles).
 - PAC3's own outfit decoder read both outfit files, and every property name exists in PAC3's source.
 - Fit was checked against the skeleton and body of the playermodel in `Courier1.zip`. The preview images are my renderer, not the game.
-- Not checked: anything that needs the game running, including event timing, fades, the walk animation, the NoDraw hide and Civil Networks' server settings.
+- Not checked: anything that needs the game running, including event timing, fades, the world anchoring, the NoDraw hide and Civil Networks' server settings.
 - Existing repo models were not reused: each playermodel pack alone is close to the 15 MB limit. No Civil Networks server assets are used.

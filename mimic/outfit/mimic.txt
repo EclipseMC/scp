@@ -70,20 +70,6 @@
 				["children"] = {
 					[1] = {
 						["self"] = {
-							["ClassName"] = "event",
-							["UniqueID"] = "eb7027f036c400bddf20802fe4726f8e15c00273",
-							["Name"] = "hide outfit once through",
-							["Event"] = "and_gate",
-							["Operator"] = "equal",
-							["Arguments"] = "4a908ef3c1b7f9ff65a9ba2885e21dc3e6cdc625;befa6d0f0b8fd5a15cf99c02498b18165882da39@@0",
-							["Invert"] = false,
-							["AffectChildrenOnly"] = false,
-						},
-						["children"] = {
-						},
-					},
-					[2] = {
-						["self"] = {
 							["ClassName"] = "model2",
 							["UniqueID"] = "b621749945ecd07af5f27a67041be8536183c8bc",
 							["Name"] = "hood",
@@ -95,7 +81,7 @@
 						["children"] = {
 						},
 					},
-					[3] = {
+					[2] = {
 						["self"] = {
 							["ClassName"] = "model2",
 							["UniqueID"] = "050d1941f9ee5193c2e27ca2bc3c86d504f640dd",
@@ -108,7 +94,7 @@
 						["children"] = {
 						},
 					},
-					[4] = {
+					[3] = {
 						["self"] = {
 							["ClassName"] = "model2",
 							["UniqueID"] = "afc148583ca88dedc7d77739dd67c7544abcf892",
@@ -121,7 +107,7 @@
 						["children"] = {
 						},
 					},
-					[5] = {
+					[4] = {
 						["self"] = {
 							["ClassName"] = "model2",
 							["UniqueID"] = "3acc04e97ae225401805b86f530d2a83803d2404",
@@ -134,7 +120,7 @@
 						["children"] = {
 						},
 					},
-					[6] = {
+					[5] = {
 						["self"] = {
 							["ClassName"] = "model2",
 							["UniqueID"] = "94f5f721929cb3c048a1af91abee7f286344fdf7",
@@ -147,7 +133,7 @@
 						["children"] = {
 						},
 					},
-					[7] = {
+					[6] = {
 						["self"] = {
 							["ClassName"] = "model2",
 							["UniqueID"] = "1c9b829d23bf0d8ac919bf258f856bba78806896",
@@ -160,7 +146,7 @@
 						["children"] = {
 						},
 					},
-					[8] = {
+					[7] = {
 						["self"] = {
 							["ClassName"] = "model2",
 							["UniqueID"] = "b0f049e5c3bc3ba7127963a693fe31a81ccf85d1",
@@ -173,7 +159,7 @@
 						["children"] = {
 						},
 					},
-					[9] = {
+					[8] = {
 						["self"] = {
 							["ClassName"] = "model2",
 							["UniqueID"] = "4e5bb3528a758b1bd0440d6bb479944ce06e34f7",
@@ -186,7 +172,7 @@
 						["children"] = {
 						},
 					},
-					[10] = {
+					[9] = {
 						["self"] = {
 							["ClassName"] = "model2",
 							["UniqueID"] = "bc7ce950f1662efc3349cb9e90527564151d4cba",
@@ -215,7 +201,7 @@
 							["Name"] = "wheel: mimic_library",
 							["Event"] = "command",
 							["Operator"] = "equal",
-							["Arguments"] = "mimic_library@@10@@0",
+							["Arguments"] = "mimic_library@@11@@0",
 							["Invert"] = true,
 							["AffectChildrenOnly"] = false,
 						},
@@ -236,51 +222,13 @@
 					},
 					[3] = {
 						["self"] = {
-							["ClassName"] = "event",
-							["UniqueID"] = "7be6e5e287cd48e3fbde91db3a72d956f9a2221b",
-							["Name"] = "walk window 2.4-4.6s",
-							["Event"] = "timerx2",
-							["Operator"] = "equal",
-							["Arguments"] = "2.4@@4.6@@1@@0",
-							["Invert"] = true,
-							["AffectChildrenOnly"] = true,
-						},
-						["children"] = {
-							[1] = {
-								["self"] = {
-									["ClassName"] = "animation",
-									["UniqueID"] = "7b4722bdef1330ca46ab7714ee3d0cec2e9f296e",
-									["Name"] = "walk",
-									["SequenceName"] = "walk_all",
-									["Loop"] = true,
-									["Rate"] = 1,
-								},
-								["children"] = {
-								},
-							},
-							[2] = {
-								["self"] = {
-									["ClassName"] = "poseparameter",
-									["UniqueID"] = "3c527e4ce80abe6dc1e6d438861ad2ba0d188938",
-									["Name"] = "move forward",
-									["PoseParameter"] = "move_x",
-									["Range"] = 1,
-								},
-								["children"] = {
-								},
-							},
-						},
-					},
-					[4] = {
-						["self"] = {
 							["ClassName"] = "model2",
 							["UniqueID"] = "2931ec72f04fe5a1702c1f683bd6f16b3f827b40",
 							["Name"] = "door frame",
 							["Model"] = "https://raw.githubusercontent.com/EclipseMC/scp/main/mimic/models/door_frame.obj",
 							["Material"] = "https://raw.githubusercontent.com/EclipseMC/scp/main/mimic/textures/wood_dark.png",
 							["ForceObjUrl"] = true,
-							["Bone"] = "pos_ang",
-							["Position"] = Vector(58, 0, 0),
+							["Bone"] = "pos_noang",
 							["Alpha"] = 0,
 						},
 						["children"] = {
@@ -290,7 +238,7 @@
 									["UniqueID"] = "fd6236a64b380eecc9733404406f4dfebf001e01",
 									["Name"] = "alpha animation",
 									["VariableName"] = "Alpha",
-									["Expression"] = "clamp((timeex()-0)/1.2,0,1)*(1-clamp((timeex()-6.0)/0.9,0,1))",
+									["Expression"] = "clamp((timeex()-0)/1.2,0,1)*(1-clamp((timeex()-9.5)/0.9,0,1))",
 								},
 								["children"] = {
 								},
@@ -299,14 +247,32 @@
 								["self"] = {
 									["ClassName"] = "proxy",
 									["UniqueID"] = "1e364df1035d86b88ce2b2358a0f59cc0a04e6cf",
-									["Name"] = "position animation",
+									["Name"] = "hold position in world",
 									["VariableName"] = "Position",
-									["Expression"] = "58-88*clamp((timeex()-2.6)/2,0,1), 0, 0",
+									["Expression"] = "var1()+58*cos(rad(var4()))-owner_position_x(), var2()+58*sin(rad(var4()))-owner_position_y(), var3()-owner_position_z()",
+									["RootOwner"] = true,
+									["Extra1"] = "timeex()<0.1 and owner_position_x() or var1()",
+									["Extra2"] = "timeex()<0.1 and owner_position_y() or var2()",
+									["Extra3"] = "timeex()<0.1 and owner_position_z() or var3()",
+									["Extra4"] = "timeex()<0.1 and owner_eye_angle_yaw()*90 or var4()",
 								},
 								["children"] = {
 								},
 							},
 							[3] = {
+								["self"] = {
+									["ClassName"] = "proxy",
+									["UniqueID"] = "e0eac74a583ea7b1ee34b19089a636ee900e1fdd",
+									["Name"] = "hold facing in world",
+									["VariableName"] = "Angles",
+									["Expression"] = "0, var1(), 0",
+									["RootOwner"] = true,
+									["Extra1"] = "timeex()<0.1 and owner_eye_angle_yaw()*90 or var1()",
+								},
+								["children"] = {
+								},
+							},
+							[4] = {
 								["self"] = {
 									["ClassName"] = "model2",
 									["UniqueID"] = "1fcb0d55760c5b178e5e77491213503b91bfcc40",
@@ -324,7 +290,7 @@
 											["UniqueID"] = "1639791885f12f4c9e2698d5dc223e55615b5f40",
 											["Name"] = "alpha animation",
 											["VariableName"] = "Alpha",
-											["Expression"] = "clamp((timeex()-0)/1.2,0,1)*(1-clamp((timeex()-6.0)/0.9,0,1))",
+											["Expression"] = "clamp((timeex()-0)/1.2,0,1)*(1-clamp((timeex()-9.5)/0.9,0,1))",
 										},
 										["children"] = {
 										},
@@ -335,14 +301,14 @@
 											["UniqueID"] = "518d83aa215b7c063c3c705271dddb2afb345f2d",
 											["Name"] = "angles animation",
 											["VariableName"] = "Angles",
-											["Expression"] = "0, 1*100*(clamp((timeex()-1.4)/1,0,1)-clamp((timeex()-4.8)/0.9,0,1)), 0",
+											["Expression"] = "0, 1*100*(clamp((timeex()-1.4)/1,0,1)-clamp((timeex()-8.0)/0.9,0,1)), 0",
 										},
 										["children"] = {
 										},
 									},
 								},
 							},
-							[4] = {
+							[5] = {
 								["self"] = {
 									["ClassName"] = "model2",
 									["UniqueID"] = "484f30faee757b624f81672c9257adc2b70a2db2",
@@ -360,7 +326,7 @@
 											["UniqueID"] = "b6f5865e0d546448ae8cfe2c124c9df7a63d6666",
 											["Name"] = "alpha animation",
 											["VariableName"] = "Alpha",
-											["Expression"] = "clamp((timeex()-0)/1.2,0,1)*(1-clamp((timeex()-6.0)/0.9,0,1))",
+											["Expression"] = "clamp((timeex()-0)/1.2,0,1)*(1-clamp((timeex()-9.5)/0.9,0,1))",
 										},
 										["children"] = {
 										},
@@ -371,14 +337,14 @@
 											["UniqueID"] = "345d2fea0bb2793a8637fb12bcae30b0c0e3967c",
 											["Name"] = "angles animation",
 											["VariableName"] = "Angles",
-											["Expression"] = "0, -1*100*(clamp((timeex()-1.4)/1,0,1)-clamp((timeex()-4.8)/0.9,0,1)), 0",
+											["Expression"] = "0, -1*100*(clamp((timeex()-1.4)/1,0,1)-clamp((timeex()-8.0)/0.9,0,1)), 0",
 										},
 										["children"] = {
 										},
 									},
 								},
 							},
-							[5] = {
+							[6] = {
 								["self"] = {
 									["ClassName"] = "model2",
 									["UniqueID"] = "32738c92f3a11f6733148fb2018d6c495f8ac4d7",
@@ -396,14 +362,14 @@
 											["UniqueID"] = "18d1d51184da4e75c40525b828aba3f44feec5c0",
 											["Name"] = "alpha animation",
 											["VariableName"] = "Alpha",
-											["Expression"] = "clamp((timeex()-0)/1.2,0,1)*(1-clamp((timeex()-6.0)/0.9,0,1))",
+											["Expression"] = "clamp((timeex()-0)/1.2,0,1)*(1-clamp((timeex()-9.5)/0.9,0,1))",
 										},
 										["children"] = {
 										},
 									},
 								},
 							},
-							[6] = {
+							[7] = {
 								["self"] = {
 									["ClassName"] = "model2",
 									["UniqueID"] = "33cbe115b2af3be1c818bf28e6b12707490a4083",
@@ -421,14 +387,14 @@
 											["UniqueID"] = "0d10ad335fac2eda9d1b3bf4b53db1234c476cf3",
 											["Name"] = "alpha animation",
 											["VariableName"] = "Alpha",
-											["Expression"] = "clamp((timeex()-0)/1.2,0,1)*(1-clamp((timeex()-6.0)/0.9,0,1))",
+											["Expression"] = "clamp((timeex()-0)/1.2,0,1)*(1-clamp((timeex()-9.5)/0.9,0,1))",
 										},
 										["children"] = {
 										},
 									},
 								},
 							},
-							[7] = {
+							[8] = {
 								["self"] = {
 									["ClassName"] = "model2",
 									["UniqueID"] = "7e8f4ffd9bd7f2e552acec1c1294e0400aaaa0d8",
@@ -446,14 +412,14 @@
 											["UniqueID"] = "949bf1659a67b54b3bc53ea04fa6e095fa25c2b6",
 											["Name"] = "alpha animation",
 											["VariableName"] = "Alpha",
-											["Expression"] = "clamp((timeex()-0)/1.2,0,1)*(1-clamp((timeex()-6.0)/0.9,0,1))",
+											["Expression"] = "clamp((timeex()-0)/1.2,0,1)*(1-clamp((timeex()-9.5)/0.9,0,1))",
 										},
 										["children"] = {
 										},
 									},
 								},
 							},
-							[8] = {
+							[9] = {
 								["self"] = {
 									["ClassName"] = "light2",
 									["UniqueID"] = "1c1f274194f33556cb968af5c8f0b9cec8d92843",
@@ -468,16 +434,11 @@
 							},
 						},
 					},
-					[5] = {
+					[4] = {
 						["self"] = {
-							["ClassName"] = "event",
-							["UniqueID"] = "befa6d0f0b8fd5a15cf99c02498b18165882da39",
-							["Name"] = "vanish after 4.2s",
-							["Event"] = "timerx",
-							["Operator"] = "below",
-							["Arguments"] = "4.2@@1@@0",
-							["Invert"] = false,
-							["AffectChildrenOnly"] = true,
+							["ClassName"] = "group",
+							["UniqueID"] = "606996426cd0fb0a4d8e7677911a85551aafafda",
+							["Name"] = "through the doorway",
 						},
 						["children"] = {
 							[1] = {
@@ -491,6 +452,40 @@
 								["children"] = {
 								},
 							},
+						},
+					},
+					[5] = {
+						["self"] = {
+							["ClassName"] = "proxy",
+							["UniqueID"] = "403842a6f1ca3153aaca7ef154520f5be41645df",
+							["Name"] = "body hidden after crossing",
+							["VariableName"] = "Hide",
+							["Expression"] = "var4()==1 and 0 or 1",
+							["RootOwner"] = true,
+							["TargetPart"] = "606996426cd0fb0a4d8e7677911a85551aafafda",
+							["Extra1"] = "timeex()<0.1 and owner_position_x() or var1()",
+							["Extra2"] = "timeex()<0.1 and owner_position_y() or var2()",
+							["Extra3"] = "timeex()<0.1 and owner_eye_angle_yaw()*90 or var3()",
+							["Extra4"] = "timeex()>2 and (var4()==1 or (((owner_position_x()-var1())*cos(rad(var3()))+(owner_position_y()-var2())*sin(rad(var3())))>68 and ((owner_position_x()-var1())*cos(rad(var3()))+(owner_position_y()-var2())*sin(rad(var3())))<130 and abs(((owner_position_y()-var2())*cos(rad(var3()))-(owner_position_x()-var1())*sin(rad(var3()))))<22)) and 1 or 0",
+						},
+						["children"] = {
+						},
+					},
+					[6] = {
+						["self"] = {
+							["ClassName"] = "proxy",
+							["UniqueID"] = "24fe6cd2eea1548b4933a9bbabbf555e4d135ba9",
+							["Name"] = "outfit hidden after crossing",
+							["VariableName"] = "Hide",
+							["Expression"] = "var4()",
+							["RootOwner"] = true,
+							["TargetPart"] = "ae6235eea7d14da42613d218299cb3867971936e",
+							["Extra1"] = "timeex()<0.1 and owner_position_x() or var1()",
+							["Extra2"] = "timeex()<0.1 and owner_position_y() or var2()",
+							["Extra3"] = "timeex()<0.1 and owner_eye_angle_yaw()*90 or var3()",
+							["Extra4"] = "timeex()>2 and (var4()==1 or (((owner_position_x()-var1())*cos(rad(var3()))+(owner_position_y()-var2())*sin(rad(var3())))>68 and ((owner_position_x()-var1())*cos(rad(var3()))+(owner_position_y()-var2())*sin(rad(var3())))<130 and abs(((owner_position_y()-var2())*cos(rad(var3()))-(owner_position_x()-var1())*sin(rad(var3()))))<22)) and 1 or 0",
+						},
+						["children"] = {
 						},
 					},
 				},
@@ -536,8 +531,7 @@
 							["Model"] = "https://raw.githubusercontent.com/EclipseMC/scp/main/mimic/models/door_frame.obj",
 							["Material"] = "https://raw.githubusercontent.com/EclipseMC/scp/main/mimic/textures/wood_dark.png",
 							["ForceObjUrl"] = true,
-							["Bone"] = "pos_ang",
-							["Position"] = Vector(58, 0, 0),
+							["Bone"] = "pos_noang",
 							["Alpha"] = 0,
 						},
 						["children"] = {
@@ -553,6 +547,35 @@
 								},
 							},
 							[2] = {
+								["self"] = {
+									["ClassName"] = "proxy",
+									["UniqueID"] = "de59e3e3f1756c0b205de8699912012ed8e49322",
+									["Name"] = "hold position in world",
+									["VariableName"] = "Position",
+									["Expression"] = "var1()+58*cos(rad(var4()))-owner_position_x(), var2()+58*sin(rad(var4()))-owner_position_y(), var3()-owner_position_z()",
+									["RootOwner"] = true,
+									["Extra1"] = "timeex()<0.1 and owner_position_x() or var1()",
+									["Extra2"] = "timeex()<0.1 and owner_position_y() or var2()",
+									["Extra3"] = "timeex()<0.1 and owner_position_z() or var3()",
+									["Extra4"] = "timeex()<0.1 and owner_eye_angle_yaw()*90 or var4()",
+								},
+								["children"] = {
+								},
+							},
+							[3] = {
+								["self"] = {
+									["ClassName"] = "proxy",
+									["UniqueID"] = "4f8e2ec0ce9e9942339c66430f3f92e7c36c4550",
+									["Name"] = "hold facing in world",
+									["VariableName"] = "Angles",
+									["Expression"] = "0, var1(), 0",
+									["RootOwner"] = true,
+									["Extra1"] = "timeex()<0.1 and owner_eye_angle_yaw()*90 or var1()",
+								},
+								["children"] = {
+								},
+							},
+							[4] = {
 								["self"] = {
 									["ClassName"] = "model2",
 									["UniqueID"] = "21543ee283676dc0fbe5dc37121a9d54ea845217",
@@ -588,7 +611,7 @@
 									},
 								},
 							},
-							[3] = {
+							[5] = {
 								["self"] = {
 									["ClassName"] = "model2",
 									["UniqueID"] = "e98e5c2da65d1c26d8e07e33583312f53fcfbfcc",
@@ -624,7 +647,7 @@
 									},
 								},
 							},
-							[4] = {
+							[6] = {
 								["self"] = {
 									["ClassName"] = "model2",
 									["UniqueID"] = "bf719956d963ddbfe3be74fa12e33f789efe2059",
@@ -649,7 +672,7 @@
 									},
 								},
 							},
-							[5] = {
+							[7] = {
 								["self"] = {
 									["ClassName"] = "model2",
 									["UniqueID"] = "041178544903c5dd9e78c51bc8537e38a33713e3",
@@ -674,7 +697,7 @@
 									},
 								},
 							},
-							[6] = {
+							[8] = {
 								["self"] = {
 									["ClassName"] = "model2",
 									["UniqueID"] = "3fdbd1e0bd160674b6292956034d32fc0781c84a",
@@ -699,7 +722,7 @@
 									},
 								},
 							},
-							[7] = {
+							[9] = {
 								["self"] = {
 									["ClassName"] = "light2",
 									["UniqueID"] = "0dbee0cb70b4e7758e94ef99c95a620d1debecc9",

@@ -15,6 +15,8 @@ Load https://raw.githubusercontent.com/EclipseMC/scp/main/mimic/outfit/maul.txt.
 
 Wheel entry `mimic_maul` is a toggle. On: your right hand reaches over your shoulder, pulls the maul off your back and settles it over your right shoulder in a two-handed grip (about 1.4 s). Off: it goes back on your back (about 1.3 s). The stow animation also plays once when you first wear it. Stand still to draw and stow. While you walk the maul stays in your right hand, and your left hand position is approximate. Don't use it together with a held item. The maul is cosmetic only and deals no damage. A large weapon may need approval under rule 5.01.
 
+`mimic_swing` (while the maul is out) is a two-handed overhead slam lasting about 2.2 s: the head hits the floor in front of you with three quick impact frames (white, black, green), two shockwave rings, glowing cracks, a rune circle, flying rock and a thud. Stand still; walking cancels it. To put it on a key: `bind g "pac_event mimic_swing"`. The effects are plain models and one sound, with no lights, halos, particles or entity parts, and nothing deals damage. Rapidly flashing shapes appear at impact. Keep use occasional (rules 5.03 and 5.06), and check with staff that the slam doesn't count as a combat effect.
+
 ## 2. Install
 1. The files are already on the `main` branch, in the `mimic` folder.
 2. Open one URL from the table in a browser to confirm it downloads.
@@ -88,12 +90,20 @@ The arm poses, walk-in and vanish were calculated from the `Courier1.zip` skelet
 | `mimic/models/door_leaf_r.obj` | 152.4 KB | https://raw.githubusercontent.com/EclipseMC/scp/main/mimic/models/door_leaf_r.obj |
 | `mimic/models/door_library.obj` | 13.4 KB | https://raw.githubusercontent.com/EclipseMC/scp/main/mimic/models/door_library.obj |
 | `mimic/models/door_veil.obj` | 13.3 KB | https://raw.githubusercontent.com/EclipseMC/scp/main/mimic/models/door_veil.obj |
+| `mimic/models/maul2_chunk.obj` | 1.6 KB | https://raw.githubusercontent.com/EclipseMC/scp/main/mimic/models/maul2_chunk.obj |
+| `mimic/models/maul2_crack.obj` | 15.1 KB | https://raw.githubusercontent.com/EclipseMC/scp/main/mimic/models/maul2_crack.obj |
+| `mimic/models/maul2_crackglow.obj` | 15.1 KB | https://raw.githubusercontent.com/EclipseMC/scp/main/mimic/models/maul2_crackglow.obj |
 | `mimic/models/maul2_eye.obj` | 8.3 KB | https://raw.githubusercontent.com/EclipseMC/scp/main/mimic/models/maul2_eye.obj |
 | `mimic/models/maul2_faces.obj` | 6.7 KB | https://raw.githubusercontent.com/EclipseMC/scp/main/mimic/models/maul2_faces.obj |
+| `mimic/models/maul2_flashb.obj` | 10.9 KB | https://raw.githubusercontent.com/EclipseMC/scp/main/mimic/models/maul2_flashb.obj |
+| `mimic/models/maul2_flashg.obj` | 9.6 KB | https://raw.githubusercontent.com/EclipseMC/scp/main/mimic/models/maul2_flashg.obj |
+| `mimic/models/maul2_flashw.obj` | 12.1 KB | https://raw.githubusercontent.com/EclipseMC/scp/main/mimic/models/maul2_flashw.obj |
 | `mimic/models/maul2_glow.obj` | 38.6 KB | https://raw.githubusercontent.com/EclipseMC/scp/main/mimic/models/maul2_glow.obj |
 | `mimic/models/maul2_gold.obj` | 97.4 KB | https://raw.githubusercontent.com/EclipseMC/scp/main/mimic/models/maul2_gold.obj |
 | `mimic/models/maul2_haft.obj` | 6.7 KB | https://raw.githubusercontent.com/EclipseMC/scp/main/mimic/models/maul2_haft.obj |
 | `mimic/models/maul2_iron.obj` | 78.9 KB | https://raw.githubusercontent.com/EclipseMC/scp/main/mimic/models/maul2_iron.obj |
+| `mimic/models/maul2_rune.obj` | 28.8 KB | https://raw.githubusercontent.com/EclipseMC/scp/main/mimic/models/maul2_rune.obj |
+| `mimic/models/maul2_shock.obj` | 41.3 KB | https://raw.githubusercontent.com/EclipseMC/scp/main/mimic/models/maul2_shock.obj |
 | `mimic/models/maul2_wrap.obj` | 13.5 KB | https://raw.githubusercontent.com/EclipseMC/scp/main/mimic/models/maul2_wrap.obj |
 | `mimic/models/prop_book_cover.obj` | 4.9 KB | https://raw.githubusercontent.com/EclipseMC/scp/main/mimic/models/prop_book_cover.obj |
 | `mimic/models/prop_book_pages.obj` | 4.9 KB | https://raw.githubusercontent.com/EclipseMC/scp/main/mimic/models/prop_book_pages.obj |
@@ -102,18 +112,23 @@ The arm poses, walk-in and vanish were calculated from the `Courier1.zip` skelet
 | `mimic/models/prop_scroll.obj` | 0.8 KB | https://raw.githubusercontent.com/EclipseMC/scp/main/mimic/models/prop_scroll.obj |
 | `mimic/models/prop_tome_cover.obj` | 7.4 KB | https://raw.githubusercontent.com/EclipseMC/scp/main/mimic/models/prop_tome_cover.obj |
 | `mimic/models/prop_tome_pages.obj` | 2.5 KB | https://raw.githubusercontent.com/EclipseMC/scp/main/mimic/models/prop_tome_pages.obj |
-| `mimic/outfit/maul.txt` | 235.3 KB | https://raw.githubusercontent.com/EclipseMC/scp/main/mimic/outfit/maul.txt |
+| `mimic/outfit/maul.txt` | 578.3 KB | https://raw.githubusercontent.com/EclipseMC/scp/main/mimic/outfit/maul.txt |
 | `mimic/outfit/mimic.txt` | 38.3 KB | https://raw.githubusercontent.com/EclipseMC/scp/main/mimic/outfit/mimic.txt |
 | `mimic/outfit/mimic_no_entity.txt` | 38.4 KB | https://raw.githubusercontent.com/EclipseMC/scp/main/mimic/outfit/mimic_no_entity.txt |
+| `mimic/sounds/maul2_slam.ogg` | 10.5 KB | https://raw.githubusercontent.com/EclipseMC/scp/main/mimic/sounds/maul2_slam.ogg |
 | `mimic/textures/cover.png` | 82.0 KB | https://raw.githubusercontent.com/EclipseMC/scp/main/mimic/textures/cover.png |
 | `mimic/textures/glow.png` | 51.4 KB | https://raw.githubusercontent.com/EclipseMC/scp/main/mimic/textures/glow.png |
 | `mimic/textures/library.png` | 118.5 KB | https://raw.githubusercontent.com/EclipseMC/scp/main/mimic/textures/library.png |
 | `mimic/textures/map.png` | 4.5 KB | https://raw.githubusercontent.com/EclipseMC/scp/main/mimic/textures/map.png |
+| `mimic/textures/maul2_black.png` | 1.5 KB | https://raw.githubusercontent.com/EclipseMC/scp/main/mimic/textures/maul2_black.png |
+| `mimic/textures/maul2_dark.png` | 1.5 KB | https://raw.githubusercontent.com/EclipseMC/scp/main/mimic/textures/maul2_dark.png |
 | `mimic/textures/maul2_eye.png` | 89.9 KB | https://raw.githubusercontent.com/EclipseMC/scp/main/mimic/textures/maul2_eye.png |
 | `mimic/textures/maul2_face.png` | 8.0 KB | https://raw.githubusercontent.com/EclipseMC/scp/main/mimic/textures/maul2_face.png |
 | `mimic/textures/maul2_glow.png` | 1.5 KB | https://raw.githubusercontent.com/EclipseMC/scp/main/mimic/textures/maul2_glow.png |
 | `mimic/textures/maul2_gold.png` | 65.8 KB | https://raw.githubusercontent.com/EclipseMC/scp/main/mimic/textures/maul2_gold.png |
 | `mimic/textures/maul2_iron.png` | 82.9 KB | https://raw.githubusercontent.com/EclipseMC/scp/main/mimic/textures/maul2_iron.png |
+| `mimic/textures/maul2_rock.png` | 1.5 KB | https://raw.githubusercontent.com/EclipseMC/scp/main/mimic/textures/maul2_rock.png |
+| `mimic/textures/maul2_white.png` | 1.5 KB | https://raw.githubusercontent.com/EclipseMC/scp/main/mimic/textures/maul2_white.png |
 | `mimic/textures/maul2_wood.png` | 57.0 KB | https://raw.githubusercontent.com/EclipseMC/scp/main/mimic/textures/maul2_wood.png |
 | `mimic/textures/maul2_wrap.png` | 5.7 KB | https://raw.githubusercontent.com/EclipseMC/scp/main/mimic/textures/maul2_wrap.png |
 | `mimic/textures/orb.png` | 203.4 KB | https://raw.githubusercontent.com/EclipseMC/scp/main/mimic/textures/orb.png |
@@ -123,7 +138,7 @@ The arm poses, walk-in and vanish were calculated from the `Courier1.zip` skelet
 | `mimic/textures/wood_dark.png` | 177.4 KB | https://raw.githubusercontent.com/EclipseMC/scp/main/mimic/textures/wood_dark.png |
 | `Magic Cast.ogg` (already in your repo) | 82.8 KB | https://raw.githubusercontent.com/EclipseMC/scp/main/Magic%20Cast.ogg |
 
-**Total: 2.48 MB of the 15 MB limit** (2.40 MB new, 83 KB existing).
+**Total: 2.96 MB of the 15 MB limit** (2.88 MB new, 83 KB existing).
 
 ## 10. Checked, and not checked
 - PAC3's own OBJ parser read all 13 meshes.

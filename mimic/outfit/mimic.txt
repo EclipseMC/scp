@@ -310,9 +310,17 @@
 					},
 					[4] = {
 						["self"] = {
-							["ClassName"] = "group",
-							["UniqueID"] = "606996426cd0fb0a4d8e7677911a85551aafafda",
-							["Name"] = "through the doorway",
+							["ClassName"] = "proxy",
+							["UniqueID"] = "403842a6f1ca3153aaca7ef154520f5be41645df",
+							["Name"] = "body hidden after crossing",
+							["VariableName"] = "Hide",
+							["Expression"] = "var4()==1 and 0 or 1",
+							["RootOwner"] = true,
+							["AffectChildren"] = true,
+							["Extra1"] = "timeex()<0.1 and owner_position_x() or var1()",
+							["Extra2"] = "timeex()<0.1 and owner_position_y() or var2()",
+							["Extra3"] = "timeex()<0.1 and owner_eye_angle_yaw()*90 or var3()",
+							["Extra4"] = "timeex()>2 and (var4()==1 or (((owner_position_x()-var1())*cos(rad(var3()))+(owner_position_y()-var2())*sin(rad(var3())))>68 and ((owner_position_x()-var1())*cos(rad(var3()))+(owner_position_y()-var2())*sin(rad(var3())))<130 and abs(((owner_position_y()-var2())*cos(rad(var3()))-(owner_position_x()-var1())*sin(rad(var3()))))<22)) and 1 or 0",
 						},
 						["children"] = {
 							[1] = {
@@ -326,23 +334,6 @@
 								["children"] = {
 								},
 							},
-						},
-					},
-					[5] = {
-						["self"] = {
-							["ClassName"] = "proxy",
-							["UniqueID"] = "403842a6f1ca3153aaca7ef154520f5be41645df",
-							["Name"] = "body hidden after crossing",
-							["VariableName"] = "Hide",
-							["Expression"] = "var4()==1 and 0 or 1",
-							["RootOwner"] = true,
-							["TargetPart"] = "606996426cd0fb0a4d8e7677911a85551aafafda",
-							["Extra1"] = "timeex()<0.1 and owner_position_x() or var1()",
-							["Extra2"] = "timeex()<0.1 and owner_position_y() or var2()",
-							["Extra3"] = "timeex()<0.1 and owner_eye_angle_yaw()*90 or var3()",
-							["Extra4"] = "timeex()>2 and (var4()==1 or (((owner_position_x()-var1())*cos(rad(var3()))+(owner_position_y()-var2())*sin(rad(var3())))>68 and ((owner_position_x()-var1())*cos(rad(var3()))+(owner_position_y()-var2())*sin(rad(var3())))<130 and abs(((owner_position_y()-var2())*cos(rad(var3()))-(owner_position_x()-var1())*sin(rad(var3()))))<22)) and 1 or 0",
-						},
-						["children"] = {
 						},
 					},
 				},

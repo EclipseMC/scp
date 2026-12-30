@@ -293,19 +293,6 @@
 									},
 								},
 							},
-							[9] = {
-								["self"] = {
-									["ClassName"] = "light2",
-									["UniqueID"] = "1c1f274194f33556cb968af5c8f0b9cec8d92843",
-									["Name"] = "doorway light",
-									["Position"] = Vector(-8, 0, 48),
-									["Color"] = Vector(0.2, 0.9, 0.55),
-									["Brightness"] = 1,
-									["Size"] = 90,
-								},
-								["children"] = {
-								},
-							},
 						},
 					},
 				},
@@ -540,19 +527,6 @@
 										["children"] = {
 										},
 									},
-								},
-							},
-							[9] = {
-								["self"] = {
-									["ClassName"] = "light2",
-									["UniqueID"] = "0dbee0cb70b4e7758e94ef99c95a620d1debecc9",
-									["Name"] = "doorway light",
-									["Position"] = Vector(-8, 0, 48),
-									["Color"] = Vector(0.2, 0.9, 0.55),
-									["Brightness"] = 1,
-									["Size"] = 90,
-								},
-								["children"] = {
 								},
 							},
 						},

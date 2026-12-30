@@ -57,7 +57,7 @@ Serpent's Hand Mimic (group)
     wheel: mimic_library   command, inverted
     portal sound
     door frame             alpha proxy, world position and facing proxies
-      2 door leaves, library interior, reverse side, emerald edge, light
+      2 door leaves, library interior, reverse side, emerald edge
     crossing proxy > entity part NoDraw (mimic.txt only)
   ACTION manifest doorway (group)
     wheel: mimic_doorway, sound, doorway copy
@@ -93,8 +93,8 @@ Serpent's Hand Mimic (group)
 | `mimic/models/mimic_mask.obj` | 98.1 KB | https://raw.githubusercontent.com/EclipseMC/scp/main/mimic/models/mimic_mask.obj |
 | `mimic/models/mimic_sash.obj` | 70.2 KB | https://raw.githubusercontent.com/EclipseMC/scp/main/mimic/models/mimic_sash.obj |
 | `mimic/models/mimic_satchel.obj` | 12.7 KB | https://raw.githubusercontent.com/EclipseMC/scp/main/mimic/models/mimic_satchel.obj |
-| `mimic/outfit/mimic.txt` | 20.0 KB | https://raw.githubusercontent.com/EclipseMC/scp/main/mimic/outfit/mimic.txt |
-| `mimic/outfit/mimic_no_entity.txt` | 18.7 KB | https://raw.githubusercontent.com/EclipseMC/scp/main/mimic/outfit/mimic_no_entity.txt |
+| `mimic/outfit/mimic.txt` | 19.2 KB | https://raw.githubusercontent.com/EclipseMC/scp/main/mimic/outfit/mimic.txt |
+| `mimic/outfit/mimic_no_entity.txt` | 18.0 KB | https://raw.githubusercontent.com/EclipseMC/scp/main/mimic/outfit/mimic_no_entity.txt |
 | `mimic/textures/cloth_charcoal.png` | 65.7 KB | https://raw.githubusercontent.com/EclipseMC/scp/main/mimic/textures/cloth_charcoal.png |
 | `mimic/textures/cloth_emerald.png` | 66.8 KB | https://raw.githubusercontent.com/EclipseMC/scp/main/mimic/textures/cloth_emerald.png |
 | `mimic/textures/cloth_green.png` | 65.6 KB | https://raw.githubusercontent.com/EclipseMC/scp/main/mimic/textures/cloth_green.png |

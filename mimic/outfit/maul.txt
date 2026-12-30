@@ -515,7 +515,7 @@
 											["ClassName"] = "sound2",
 											["UniqueID"] = "d4a2ff9bd15737b207815ec85c97a221318293a5",
 											["Name"] = "impact thud",
-											["Path"] = "https://raw.githubusercontent.com/EclipseMC/scp/main/mimic/sounds/maul4_rock.ogg",
+											["Path"] = "https://raw.githubusercontent.com/EclipseMC/scp/main/mimic/sounds/maul5_clang.ogg",
 											["Volume"] = 0.7,
 											["Radius"] = 450,
 											["StopOnHide"] = true,

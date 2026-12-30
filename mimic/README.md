@@ -1,6 +1,6 @@
 # Serpent's Hand Mimic: PAC3 outfit
 
-**Status:** built and checked outside Garry's Mod. It has not been worn in game, and the files are not yet uploaded to GitHub.
+**Status:** built and checked outside Garry's Mod. It has not been worn in game. The files are in this repository under mimic/
 
 ## 1. Before you wear it on Civil Networks
 Rules: https://civilnetworks.net/community/threads/scp-rp-rules.2244/
@@ -9,7 +9,7 @@ Rules: https://civilnetworks.net/community/threads/scp-rp-rules.2244/
 - 5.03: the doorway sound is set to a short radius. Don't spam it.
 
 ## 2. Install
-1. In github.com/EclipseMC/scp choose **Add file > Upload files** and drag in the whole `mimic` folder from the zip. Commit to `main`. Nothing existing is replaced.
+1. The files are already on the `main` branch, in the `mimic` folder.
 2. Open one URL from the table in a browser to confirm it downloads.
 3. In game open the PAC3 editor, clear the current outfit, then **load > load from url** and paste:
    - https://raw.githubusercontent.com/EclipseMC/scp/main/mimic/outfit/mimic.txt

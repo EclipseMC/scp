@@ -112,7 +112,7 @@ The arm poses, walk-in and vanish were calculated from the `Courier1.zip` skelet
 | `mimic/models/prop_scroll.obj` | 0.8 KB | https://raw.githubusercontent.com/EclipseMC/scp/main/mimic/models/prop_scroll.obj |
 | `mimic/models/prop_tome_cover.obj` | 7.4 KB | https://raw.githubusercontent.com/EclipseMC/scp/main/mimic/models/prop_tome_cover.obj |
 | `mimic/models/prop_tome_pages.obj` | 2.5 KB | https://raw.githubusercontent.com/EclipseMC/scp/main/mimic/models/prop_tome_pages.obj |
-| `mimic/outfit/maul.txt` | 578.3 KB | https://raw.githubusercontent.com/EclipseMC/scp/main/mimic/outfit/maul.txt |
+| `mimic/outfit/maul.txt` | 461.1 KB | https://raw.githubusercontent.com/EclipseMC/scp/main/mimic/outfit/maul.txt |
 | `mimic/outfit/mimic.txt` | 38.3 KB | https://raw.githubusercontent.com/EclipseMC/scp/main/mimic/outfit/mimic.txt |
 | `mimic/outfit/mimic_no_entity.txt` | 38.4 KB | https://raw.githubusercontent.com/EclipseMC/scp/main/mimic/outfit/mimic_no_entity.txt |
 | `mimic/sounds/maul2_slam.ogg` | 10.5 KB | https://raw.githubusercontent.com/EclipseMC/scp/main/mimic/sounds/maul2_slam.ogg |
@@ -138,7 +138,7 @@ The arm poses, walk-in and vanish were calculated from the `Courier1.zip` skelet
 | `mimic/textures/wood_dark.png` | 177.4 KB | https://raw.githubusercontent.com/EclipseMC/scp/main/mimic/textures/wood_dark.png |
 | `Magic Cast.ogg` (already in your repo) | 82.8 KB | https://raw.githubusercontent.com/EclipseMC/scp/main/Magic%20Cast.ogg |
 
-**Total: 2.96 MB of the 15 MB limit** (2.88 MB new, 83 KB existing).
+**Total: 2.85 MB of the 15 MB limit** (2.77 MB new, 83 KB existing).
 
 ## 10. Checked, and not checked
 - PAC3's own OBJ parser read all 13 meshes.

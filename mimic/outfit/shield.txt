@@ -1,0 +1,210 @@
+	[1] = {
+		["self"] = {
+			["ClassName"] = "group",
+			["UniqueID"] = "bdf59049ab17fcfe4dcd52463e535b60647c5639",
+			["Name"] = "Serpent's Hand Shield",
+		},
+		["children"] = {
+			[1] = {
+				["self"] = {
+					["ClassName"] = "event",
+					["UniqueID"] = "11a6516518bde5edad6a585ca7a2179eb694b5d4",
+					["Name"] = "auto: noclip",
+					["Event"] = "is_in_noclip",
+					["Operator"] = "equal",
+					["Arguments"] = "",
+					["Invert"] = false,
+				},
+				["children"] = {
+				},
+			},
+			[2] = {
+				["self"] = {
+					["ClassName"] = "event",
+					["UniqueID"] = "ad473ab706f9cf6b1d98a3c866d19a520ca393d2",
+					["Name"] = "auto: nodraw",
+					["Event"] = "is_no_draw",
+					["Operator"] = "equal",
+					["Arguments"] = "",
+					["Invert"] = false,
+				},
+				["children"] = {
+				},
+			},
+			[3] = {
+				["self"] = {
+					["ClassName"] = "group",
+					["UniqueID"] = "cd6ae938950f90e4e4251bb499bc652571f4d1b7",
+					["Name"] = "HELD",
+				},
+				["children"] = {
+					[1] = {
+						["self"] = {
+							["ClassName"] = "event",
+							["UniqueID"] = "459363a99f07f0d22065a3c353c132b6aefb4dbf",
+							["Name"] = "holding riot_shield (hides its model)",
+							["Event"] = "weapon_class",
+							["Operator"] = "find simple",
+							["Arguments"] = "riot_shield@@1",
+							["Invert"] = true,
+						},
+						["children"] = {
+						},
+					},
+					[2] = {
+						["self"] = {
+							["ClassName"] = "model2",
+							["UniqueID"] = "aa329f2039e916bf63090965dc93544e5967cf9e",
+							["Name"] = "shield",
+							["Model"] = "https://raw.githubusercontent.com/EclipseMC/scp/main/mimic/models/shield_front.obj",
+							["Material"] = "https://raw.githubusercontent.com/EclipseMC/scp/main/mimic/textures/shield_face.png",
+							["ForceObjUrl"] = true,
+							["Bone"] = "spine 4",
+							["Position"] = Vector(-17.188, 25.619, 0.0),
+							["Angles"] = Angle(-0.0, 80.162, 90.0),
+						},
+						["children"] = {
+							[1] = {
+								["self"] = {
+									["ClassName"] = "model2",
+									["UniqueID"] = "1ad93c82dd48fd011a2acf43a63b5ee13cef3071",
+									["Name"] = "shield back",
+									["Model"] = "https://raw.githubusercontent.com/EclipseMC/scp/main/mimic/models/shield_back.obj",
+									["Material"] = "https://raw.githubusercontent.com/EclipseMC/scp/main/mimic/textures/shield_back.png",
+									["ForceObjUrl"] = true,
+								},
+								["children"] = {
+								},
+							},
+							[2] = {
+								["self"] = {
+									["ClassName"] = "model2",
+									["UniqueID"] = "8a879a1e0959ef3e29eaa9a86fd0426f2459af95",
+									["Name"] = "shield rim",
+									["Model"] = "https://raw.githubusercontent.com/EclipseMC/scp/main/mimic/models/shield_rim.obj",
+									["Material"] = "https://raw.githubusercontent.com/EclipseMC/scp/main/mimic/textures/shield_rim.png",
+									["ForceObjUrl"] = true,
+								},
+								["children"] = {
+								},
+							},
+							[3] = {
+								["self"] = {
+									["ClassName"] = "model2",
+									["UniqueID"] = "ac9e155e50170ccca7008d27950a69d9790563e2",
+									["Name"] = "shield trim",
+									["Model"] = "https://raw.githubusercontent.com/EclipseMC/scp/main/mimic/models/shield_trim.obj",
+									["Material"] = "https://raw.githubusercontent.com/EclipseMC/scp/main/mimic/textures/shield_glow.png",
+									["ForceObjUrl"] = true,
+									["NoLighting"] = true,
+								},
+								["children"] = {
+								},
+							},
+							[4] = {
+								["self"] = {
+									["ClassName"] = "model2",
+									["UniqueID"] = "86f04af1de83a8112b582d0c4c7d06584d54c719",
+									["Name"] = "shield rivets",
+									["Model"] = "https://raw.githubusercontent.com/EclipseMC/scp/main/mimic/models/shield_rivets.obj",
+									["Material"] = "https://raw.githubusercontent.com/EclipseMC/scp/main/mimic/textures/shield_glow.png",
+									["ForceObjUrl"] = true,
+									["NoLighting"] = true,
+								},
+								["children"] = {
+								},
+							},
+							[5] = {
+								["self"] = {
+									["ClassName"] = "model2",
+									["UniqueID"] = "0fb7c5c1c1f9fdcaff631455cf0a63f968df785c",
+									["Name"] = "shield bezel",
+									["Model"] = "https://raw.githubusercontent.com/EclipseMC/scp/main/mimic/models/shield_bezel.obj",
+									["Material"] = "https://raw.githubusercontent.com/EclipseMC/scp/main/mimic/textures/shield_rim.png",
+									["ForceObjUrl"] = true,
+								},
+								["children"] = {
+								},
+							},
+							[6] = {
+								["self"] = {
+									["ClassName"] = "model2",
+									["UniqueID"] = "e98ea5d165811104e1590db0a83a18ae6e7c681b",
+									["Name"] = "shield setting",
+									["Model"] = "https://raw.githubusercontent.com/EclipseMC/scp/main/mimic/models/shield_setting.obj",
+									["Material"] = "https://raw.githubusercontent.com/EclipseMC/scp/main/mimic/textures/shield_black.png",
+									["ForceObjUrl"] = true,
+								},
+								["children"] = {
+								},
+							},
+							[7] = {
+								["self"] = {
+									["ClassName"] = "model2",
+									["UniqueID"] = "bdc8c234ca5285776afb315968a869f042b08aa5",
+									["Name"] = "shield gemd",
+									["Model"] = "https://raw.githubusercontent.com/EclipseMC/scp/main/mimic/models/shield_gemd.obj",
+									["Material"] = "https://raw.githubusercontent.com/EclipseMC/scp/main/mimic/textures/shield_gemd.png",
+									["ForceObjUrl"] = true,
+									["NoLighting"] = true,
+								},
+								["children"] = {
+								},
+							},
+							[8] = {
+								["self"] = {
+									["ClassName"] = "model2",
+									["UniqueID"] = "1a761fc536eedad16b34559c0634097e61a2ee2f",
+									["Name"] = "shield gemm",
+									["Model"] = "https://raw.githubusercontent.com/EclipseMC/scp/main/mimic/models/shield_gemm.obj",
+									["Material"] = "https://raw.githubusercontent.com/EclipseMC/scp/main/mimic/textures/shield_gemm.png",
+									["ForceObjUrl"] = true,
+									["NoLighting"] = true,
+								},
+								["children"] = {
+								},
+							},
+							[9] = {
+								["self"] = {
+									["ClassName"] = "model2",
+									["UniqueID"] = "92c1cf662db1f575390a8b45b8a2005efc43061f",
+									["Name"] = "shield geml",
+									["Model"] = "https://raw.githubusercontent.com/EclipseMC/scp/main/mimic/models/shield_geml.obj",
+									["Material"] = "https://raw.githubusercontent.com/EclipseMC/scp/main/mimic/textures/shield_geml.png",
+									["ForceObjUrl"] = true,
+									["NoLighting"] = true,
+								},
+								["children"] = {
+								},
+							},
+							[10] = {
+								["self"] = {
+									["ClassName"] = "model2",
+									["UniqueID"] = "33021712972054d53e76140dddff3a386c01e3e9",
+									["Name"] = "shield spark",
+									["Model"] = "https://raw.githubusercontent.com/EclipseMC/scp/main/mimic/models/shield_spark.obj",
+									["Material"] = "https://raw.githubusercontent.com/EclipseMC/scp/main/mimic/textures/shield_spark.png",
+									["ForceObjUrl"] = true,
+									["NoLighting"] = true,
+								},
+								["children"] = {
+								},
+							},
+							[11] = {
+								["self"] = {
+									["ClassName"] = "model2",
+									["UniqueID"] = "8c4d6fe878bb080a1928347900a45204b678e7fe",
+									["Name"] = "shield grip",
+									["Model"] = "https://raw.githubusercontent.com/EclipseMC/scp/main/mimic/models/shield_grip.obj",
+									["Material"] = "https://raw.githubusercontent.com/EclipseMC/scp/main/mimic/textures/shield_black.png",
+									["ForceObjUrl"] = true,
+								},
+								["children"] = {
+								},
+							},
+						},
+					},
+				},
+			},
+		},
+	},

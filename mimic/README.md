@@ -17,6 +17,9 @@ Wheel entry `mimic_maul` is a toggle. On: your right hand reaches over your shou
 
 `mimic_swing` (while the maul is out) plays the game's own two-handed melee swing (`range_melee2_b`), with a slight lean from the outfit so the head reaches the floor. It lands after about 0.4 s with a metal-on-metal bang, three quick impact frames, two shockwave rings, glowing cracks, a rune circle and flying rock. Stand still; walking cancels the effects. To put it on a key: `bind g "pac_event mimic_swing"`. The effects are plain models and one sound, with no lights, halos, particles or entity parts, and nothing deals damage. Rapidly flashing shapes appear at impact. Keep use occasional (rules 5.03 and 5.06), and check with staff that the slam doesn't count as a combat effect.
 
+## Serpent's Hand shield (separate outfit)
+Load https://raw.githubusercontent.com/EclipseMC/scp/main/mimic/outfit/shield.txt (right-click in the part list > **load > load from url** to keep other outfits on). A large black and green tower shield with a central emerald. It appears only while you hold `riot_shield`, and hides that weapon's own model. It is cosmetic: the weapon still does the blocking, and its hit area doesn't change. Server rule 5.05 says weapons may not be re-skinned, so ask staff before using it.
+
 ## 2. Install
 1. The files are already on the `main` branch, in the `mimic` folder.
 2. Open one URL from the table in a browser to confirm it downloads.
@@ -112,9 +115,22 @@ The arm poses, walk-in and vanish were calculated from the `Courier1.zip` skelet
 | `mimic/models/prop_scroll.obj` | 0.8 KB | https://raw.githubusercontent.com/EclipseMC/scp/main/mimic/models/prop_scroll.obj |
 | `mimic/models/prop_tome_cover.obj` | 7.4 KB | https://raw.githubusercontent.com/EclipseMC/scp/main/mimic/models/prop_tome_cover.obj |
 | `mimic/models/prop_tome_pages.obj` | 2.5 KB | https://raw.githubusercontent.com/EclipseMC/scp/main/mimic/models/prop_tome_pages.obj |
+| `mimic/models/shield_back.obj` | 100.0 KB | https://raw.githubusercontent.com/EclipseMC/scp/main/mimic/models/shield_back.obj |
+| `mimic/models/shield_bezel.obj` | 6.6 KB | https://raw.githubusercontent.com/EclipseMC/scp/main/mimic/models/shield_bezel.obj |
+| `mimic/models/shield_front.obj` | 98.0 KB | https://raw.githubusercontent.com/EclipseMC/scp/main/mimic/models/shield_front.obj |
+| `mimic/models/shield_gemd.obj` | 2.2 KB | https://raw.githubusercontent.com/EclipseMC/scp/main/mimic/models/shield_gemd.obj |
+| `mimic/models/shield_geml.obj` | 2.0 KB | https://raw.githubusercontent.com/EclipseMC/scp/main/mimic/models/shield_geml.obj |
+| `mimic/models/shield_gemm.obj` | 3.9 KB | https://raw.githubusercontent.com/EclipseMC/scp/main/mimic/models/shield_gemm.obj |
+| `mimic/models/shield_grip.obj` | 15.2 KB | https://raw.githubusercontent.com/EclipseMC/scp/main/mimic/models/shield_grip.obj |
+| `mimic/models/shield_rim.obj` | 158.0 KB | https://raw.githubusercontent.com/EclipseMC/scp/main/mimic/models/shield_rim.obj |
+| `mimic/models/shield_rivets.obj` | 11.5 KB | https://raw.githubusercontent.com/EclipseMC/scp/main/mimic/models/shield_rivets.obj |
+| `mimic/models/shield_setting.obj` | 6.6 KB | https://raw.githubusercontent.com/EclipseMC/scp/main/mimic/models/shield_setting.obj |
+| `mimic/models/shield_spark.obj` | 2.4 KB | https://raw.githubusercontent.com/EclipseMC/scp/main/mimic/models/shield_spark.obj |
+| `mimic/models/shield_trim.obj` | 143.8 KB | https://raw.githubusercontent.com/EclipseMC/scp/main/mimic/models/shield_trim.obj |
 | `mimic/outfit/maul.txt` | 277.4 KB | https://raw.githubusercontent.com/EclipseMC/scp/main/mimic/outfit/maul.txt |
 | `mimic/outfit/mimic.txt` | 38.3 KB | https://raw.githubusercontent.com/EclipseMC/scp/main/mimic/outfit/mimic.txt |
 | `mimic/outfit/mimic_no_entity.txt` | 38.4 KB | https://raw.githubusercontent.com/EclipseMC/scp/main/mimic/outfit/mimic_no_entity.txt |
+| `mimic/outfit/shield.txt` | 7.3 KB | https://raw.githubusercontent.com/EclipseMC/scp/main/mimic/outfit/shield.txt |
 | `mimic/sounds/maul5_clang.ogg` | 16.2 KB | https://raw.githubusercontent.com/EclipseMC/scp/main/mimic/sounds/maul5_clang.ogg |
 | `mimic/textures/cover.png` | 82.0 KB | https://raw.githubusercontent.com/EclipseMC/scp/main/mimic/textures/cover.png |
 | `mimic/textures/glow.png` | 51.4 KB | https://raw.githubusercontent.com/EclipseMC/scp/main/mimic/textures/glow.png |
@@ -134,11 +150,20 @@ The arm poses, walk-in and vanish were calculated from the `Courier1.zip` skelet
 | `mimic/textures/orb.png` | 203.4 KB | https://raw.githubusercontent.com/EclipseMC/scp/main/mimic/textures/orb.png |
 | `mimic/textures/pages.png` | 4.3 KB | https://raw.githubusercontent.com/EclipseMC/scp/main/mimic/textures/pages.png |
 | `mimic/textures/portal_back.png` | 74.5 KB | https://raw.githubusercontent.com/EclipseMC/scp/main/mimic/textures/portal_back.png |
+| `mimic/textures/shield_back.png` | 41.6 KB | https://raw.githubusercontent.com/EclipseMC/scp/main/mimic/textures/shield_back.png |
+| `mimic/textures/shield_black.png` | 30.3 KB | https://raw.githubusercontent.com/EclipseMC/scp/main/mimic/textures/shield_black.png |
+| `mimic/textures/shield_face.png` | 209.7 KB | https://raw.githubusercontent.com/EclipseMC/scp/main/mimic/textures/shield_face.png |
+| `mimic/textures/shield_gemd.png` | 1.5 KB | https://raw.githubusercontent.com/EclipseMC/scp/main/mimic/textures/shield_gemd.png |
+| `mimic/textures/shield_geml.png` | 1.5 KB | https://raw.githubusercontent.com/EclipseMC/scp/main/mimic/textures/shield_geml.png |
+| `mimic/textures/shield_gemm.png` | 1.5 KB | https://raw.githubusercontent.com/EclipseMC/scp/main/mimic/textures/shield_gemm.png |
+| `mimic/textures/shield_glow.png` | 1.5 KB | https://raw.githubusercontent.com/EclipseMC/scp/main/mimic/textures/shield_glow.png |
+| `mimic/textures/shield_rim.png` | 80.6 KB | https://raw.githubusercontent.com/EclipseMC/scp/main/mimic/textures/shield_rim.png |
+| `mimic/textures/shield_spark.png` | 1.5 KB | https://raw.githubusercontent.com/EclipseMC/scp/main/mimic/textures/shield_spark.png |
 | `mimic/textures/tome.png` | 3.7 KB | https://raw.githubusercontent.com/EclipseMC/scp/main/mimic/textures/tome.png |
 | `mimic/textures/wood_dark.png` | 177.4 KB | https://raw.githubusercontent.com/EclipseMC/scp/main/mimic/textures/wood_dark.png |
 | `Magic Cast.ogg` (already in your repo) | 82.8 KB | https://raw.githubusercontent.com/EclipseMC/scp/main/Magic%20Cast.ogg |
 
-**Total: 2.67 MB of the 15 MB limit** (2.59 MB new, 83 KB existing).
+**Total: 3.58 MB of the 15 MB limit** (3.50 MB new, 83 KB existing).
 
 ## 10. Checked, and not checked
 - PAC3's own OBJ parser read all 13 meshes.

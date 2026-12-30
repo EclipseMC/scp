@@ -13,9 +13,9 @@ Rules: https://civilnetworks.net/community/threads/scp-rp-rules.2244/
 ## Serpent's Hand maul (separate outfit)
 Load https://raw.githubusercontent.com/EclipseMC/scp/main/mimic/outfit/maul.txt. To keep the mimic outfit on too, right-click empty space in the PAC3 part list and use **load > load from url** (the top-bar load replaces what is there).
 
-Wheel entry `mimic_maul` is a toggle. On: your right hand reaches over your shoulder, pulls the maul off your back and settles it over your right shoulder in a two-handed grip (about 1.4 s). Off: it goes back on your back (about 1.3 s). The stow animation also plays once when you first wear it. Stand still to draw and stow. While you walk the maul stays in your right hand, and your left hand position is approximate. Don't use it together with a held item. The maul is cosmetic only and deals no damage. A large weapon may need approval under rule 5.01.
+Wheel entry `mimic_maul` is a toggle. On: your right hand reaches over your shoulder, pulls the maul off your back and settles it across your body, right hand high on the haft and left hand near the pommel (about 1.4 s). Off: it goes back on your back (about 1.3 s). The stow animation also plays once when you first wear it. Stand still to draw and stow. While you walk the maul stays in your right hand, and your left hand position is approximate. Don't use it together with a held item. The maul is cosmetic only and deals no damage. A large weapon may need approval under rule 5.01.
 
-`mimic_swing` (while the maul is out) is a two-handed overhead slam lasting about 2.2 s: the head hits the floor in front of you with three quick impact frames (white, black, green), two shockwave rings, glowing cracks, a rune circle, flying rock and a thud. Stand still; walking cancels it. To put it on a key: `bind g "pac_event mimic_swing"`. The effects are plain models and one sound, with no lights, halos, particles or entity parts, and nothing deals damage. Rapidly flashing shapes appear at impact. Keep use occasional (rules 5.03 and 5.06), and check with staff that the slam doesn't count as a combat effect.
+`mimic_swing` (while the maul is out) is a two-handed overhead slam lasting about 2.2 s (your right hand slides down the haft as you swing): the head hits the floor in front of you with three quick impact frames (white, black, green), two shockwave rings, glowing cracks, a rune circle, flying rock and a thud that sounds on impact only. Stand still; walking cancels it. To put it on a key: `bind g "pac_event mimic_swing"`. The effects are plain models and one sound, with no lights, halos, particles or entity parts, and nothing deals damage. Rapidly flashing shapes appear at impact. Keep use occasional (rules 5.03 and 5.06), and check with staff that the slam doesn't count as a combat effect.
 
 ## 2. Install
 1. The files are already on the `main` branch, in the `mimic` folder.
@@ -112,10 +112,10 @@ The arm poses, walk-in and vanish were calculated from the `Courier1.zip` skelet
 | `mimic/models/prop_scroll.obj` | 0.8 KB | https://raw.githubusercontent.com/EclipseMC/scp/main/mimic/models/prop_scroll.obj |
 | `mimic/models/prop_tome_cover.obj` | 7.4 KB | https://raw.githubusercontent.com/EclipseMC/scp/main/mimic/models/prop_tome_cover.obj |
 | `mimic/models/prop_tome_pages.obj` | 2.5 KB | https://raw.githubusercontent.com/EclipseMC/scp/main/mimic/models/prop_tome_pages.obj |
-| `mimic/outfit/maul.txt` | 461.1 KB | https://raw.githubusercontent.com/EclipseMC/scp/main/mimic/outfit/maul.txt |
+| `mimic/outfit/maul.txt` | 472.9 KB | https://raw.githubusercontent.com/EclipseMC/scp/main/mimic/outfit/maul.txt |
 | `mimic/outfit/mimic.txt` | 38.3 KB | https://raw.githubusercontent.com/EclipseMC/scp/main/mimic/outfit/mimic.txt |
 | `mimic/outfit/mimic_no_entity.txt` | 38.4 KB | https://raw.githubusercontent.com/EclipseMC/scp/main/mimic/outfit/mimic_no_entity.txt |
-| `mimic/sounds/maul2_slam.ogg` | 10.5 KB | https://raw.githubusercontent.com/EclipseMC/scp/main/mimic/sounds/maul2_slam.ogg |
+| `mimic/sounds/maul3_impact.ogg` | 10.6 KB | https://raw.githubusercontent.com/EclipseMC/scp/main/mimic/sounds/maul3_impact.ogg |
 | `mimic/textures/cover.png` | 82.0 KB | https://raw.githubusercontent.com/EclipseMC/scp/main/mimic/textures/cover.png |
 | `mimic/textures/glow.png` | 51.4 KB | https://raw.githubusercontent.com/EclipseMC/scp/main/mimic/textures/glow.png |
 | `mimic/textures/library.png` | 118.5 KB | https://raw.githubusercontent.com/EclipseMC/scp/main/mimic/textures/library.png |
@@ -138,7 +138,7 @@ The arm poses, walk-in and vanish were calculated from the `Courier1.zip` skelet
 | `mimic/textures/wood_dark.png` | 177.4 KB | https://raw.githubusercontent.com/EclipseMC/scp/main/mimic/textures/wood_dark.png |
 | `Magic Cast.ogg` (already in your repo) | 82.8 KB | https://raw.githubusercontent.com/EclipseMC/scp/main/Magic%20Cast.ogg |
 
-**Total: 2.85 MB of the 15 MB limit** (2.77 MB new, 83 KB existing).
+**Total: 2.86 MB of the 15 MB limit** (2.78 MB new, 83 KB existing).
 
 ## 10. Checked, and not checked
 - PAC3's own OBJ parser read all 13 meshes.

@@ -1,0 +1,720 @@
+	[1] = {
+		["self"] = {
+			["ClassName"] = "group",
+			["UniqueID"] = "3f4d06ad02e19987dbfe396f0c1d07fa42e4f2e1",
+			["Name"] = "Serpent's Hand Mimic",
+		},
+		["children"] = {
+			[1] = {
+				["self"] = {
+					["ClassName"] = "event",
+					["UniqueID"] = "aa24495e47095f71e0521d68c8e07f7b91fc8480",
+					["Name"] = "auto: noclip",
+					["Event"] = "is_in_noclip",
+					["Operator"] = "equal",
+					["Arguments"] = "",
+					["Invert"] = false,
+					["AffectChildrenOnly"] = false,
+				},
+				["children"] = {
+				},
+			},
+			[2] = {
+				["self"] = {
+					["ClassName"] = "event",
+					["UniqueID"] = "ffb28bf19848546d188b37f2be2829e39916efab",
+					["Name"] = "auto: nodraw",
+					["Event"] = "is_no_draw",
+					["Operator"] = "equal",
+					["Arguments"] = "",
+					["Invert"] = false,
+					["AffectChildrenOnly"] = false,
+				},
+				["children"] = {
+				},
+			},
+			[3] = {
+				["self"] = {
+					["ClassName"] = "event",
+					["UniqueID"] = "0fc6b994c545a3ff792f013680a6d7c9196a3860",
+					["Name"] = "wheel: mimic_disable",
+					["Event"] = "command",
+					["Operator"] = "equal",
+					["Arguments"] = "mimic_disable@@0@@0",
+					["Invert"] = false,
+					["AffectChildrenOnly"] = false,
+				},
+				["children"] = {
+				},
+			},
+			[4] = {
+				["self"] = {
+					["ClassName"] = "event",
+					["UniqueID"] = "c003a6426aad0d6ea9c9fc144bd1b02fe779186a",
+					["Name"] = "wheel: mimic_cloak",
+					["Event"] = "command",
+					["Operator"] = "equal",
+					["Arguments"] = "mimic_cloak@@0@@0",
+					["Invert"] = false,
+					["AffectChildrenOnly"] = false,
+				},
+				["children"] = {
+				},
+			},
+			[5] = {
+				["self"] = {
+					["ClassName"] = "group",
+					["UniqueID"] = "ae6235eea7d14da42613d218299cb3867971936e",
+					["Name"] = "OUTFIT",
+				},
+				["children"] = {
+					[1] = {
+						["self"] = {
+							["ClassName"] = "event",
+							["UniqueID"] = "eb7027f036c400bddf20802fe4726f8e15c00273",
+							["Name"] = "hide outfit once through",
+							["Event"] = "and_gate",
+							["Operator"] = "equal",
+							["Arguments"] = "4a908ef3c1b7f9ff65a9ba2885e21dc3e6cdc625;befa6d0f0b8fd5a15cf99c02498b18165882da39@@0",
+							["Invert"] = false,
+							["AffectChildrenOnly"] = false,
+						},
+						["children"] = {
+						},
+					},
+					[2] = {
+						["self"] = {
+							["ClassName"] = "model2",
+							["UniqueID"] = "b621749945ecd07af5f27a67041be8536183c8bc",
+							["Name"] = "hood",
+							["Model"] = "https://raw.githubusercontent.com/EclipseMC/scp/main/mimic/models/mimic_hood.obj",
+							["Material"] = "https://raw.githubusercontent.com/EclipseMC/scp/main/mimic/textures/cloth_charcoal.png",
+							["ForceObjUrl"] = true,
+							["Bone"] = "ValveBiped.Bip01_Head1",
+						},
+						["children"] = {
+						},
+					},
+					[3] = {
+						["self"] = {
+							["ClassName"] = "model2",
+							["UniqueID"] = "050d1941f9ee5193c2e27ca2bc3c86d504f640dd",
+							["Name"] = "mask",
+							["Model"] = "https://raw.githubusercontent.com/EclipseMC/scp/main/mimic/models/mimic_mask.obj",
+							["Material"] = "https://raw.githubusercontent.com/EclipseMC/scp/main/mimic/textures/mask.png",
+							["ForceObjUrl"] = true,
+							["Bone"] = "ValveBiped.Bip01_Head1",
+						},
+						["children"] = {
+						},
+					},
+					[4] = {
+						["self"] = {
+							["ClassName"] = "model2",
+							["UniqueID"] = "afc148583ca88dedc7d77739dd67c7544abcf892",
+							["Name"] = "mantle",
+							["Model"] = "https://raw.githubusercontent.com/EclipseMC/scp/main/mimic/models/mimic_mantle.obj",
+							["Material"] = "https://raw.githubusercontent.com/EclipseMC/scp/main/mimic/textures/cloth_green.png",
+							["ForceObjUrl"] = true,
+							["Bone"] = "ValveBiped.Bip01_Spine4",
+						},
+						["children"] = {
+						},
+					},
+					[5] = {
+						["self"] = {
+							["ClassName"] = "model2",
+							["UniqueID"] = "3acc04e97ae225401805b86f530d2a83803d2404",
+							["Name"] = "coat torso",
+							["Model"] = "https://raw.githubusercontent.com/EclipseMC/scp/main/mimic/models/mimic_coat_torso.obj",
+							["Material"] = "https://raw.githubusercontent.com/EclipseMC/scp/main/mimic/textures/cloth_charcoal.png",
+							["ForceObjUrl"] = true,
+							["Bone"] = "ValveBiped.Bip01_Spine1",
+						},
+						["children"] = {
+						},
+					},
+					[6] = {
+						["self"] = {
+							["ClassName"] = "model2",
+							["UniqueID"] = "94f5f721929cb3c048a1af91abee7f286344fdf7",
+							["Name"] = "coat tail l",
+							["Model"] = "https://raw.githubusercontent.com/EclipseMC/scp/main/mimic/models/mimic_coat_tail_l.obj",
+							["Material"] = "https://raw.githubusercontent.com/EclipseMC/scp/main/mimic/textures/cloth_charcoal.png",
+							["ForceObjUrl"] = true,
+							["Bone"] = "ValveBiped.Bip01_L_Thigh",
+						},
+						["children"] = {
+						},
+					},
+					[7] = {
+						["self"] = {
+							["ClassName"] = "model2",
+							["UniqueID"] = "1c9b829d23bf0d8ac919bf258f856bba78806896",
+							["Name"] = "coat tail r",
+							["Model"] = "https://raw.githubusercontent.com/EclipseMC/scp/main/mimic/models/mimic_coat_tail_r.obj",
+							["Material"] = "https://raw.githubusercontent.com/EclipseMC/scp/main/mimic/textures/cloth_charcoal.png",
+							["ForceObjUrl"] = true,
+							["Bone"] = "ValveBiped.Bip01_R_Thigh",
+						},
+						["children"] = {
+						},
+					},
+					[8] = {
+						["self"] = {
+							["ClassName"] = "model2",
+							["UniqueID"] = "b0f049e5c3bc3ba7127963a693fe31a81ccf85d1",
+							["Name"] = "sash",
+							["Model"] = "https://raw.githubusercontent.com/EclipseMC/scp/main/mimic/models/mimic_sash.obj",
+							["Material"] = "https://raw.githubusercontent.com/EclipseMC/scp/main/mimic/textures/cloth_emerald.png",
+							["ForceObjUrl"] = true,
+							["Bone"] = "ValveBiped.Bip01_Pelvis",
+						},
+						["children"] = {
+						},
+					},
+					[9] = {
+						["self"] = {
+							["ClassName"] = "model2",
+							["UniqueID"] = "4e5bb3528a758b1bd0440d6bb479944ce06e34f7",
+							["Name"] = "satchel",
+							["Model"] = "https://raw.githubusercontent.com/EclipseMC/scp/main/mimic/models/mimic_satchel.obj",
+							["Material"] = "https://raw.githubusercontent.com/EclipseMC/scp/main/mimic/textures/leather.png",
+							["ForceObjUrl"] = true,
+							["Bone"] = "ValveBiped.Bip01_Pelvis",
+						},
+						["children"] = {
+						},
+					},
+					[10] = {
+						["self"] = {
+							["ClassName"] = "model2",
+							["UniqueID"] = "bc7ce950f1662efc3349cb9e90527564151d4cba",
+							["Name"] = "clasp",
+							["Model"] = "https://raw.githubusercontent.com/EclipseMC/scp/main/mimic/models/mimic_clasp.obj",
+							["Material"] = "https://raw.githubusercontent.com/EclipseMC/scp/main/mimic/textures/emblem.png",
+							["ForceObjUrl"] = true,
+							["Bone"] = "ValveBiped.Bip01_Spine4",
+						},
+						["children"] = {
+						},
+					},
+				},
+			},
+			[6] = {
+				["self"] = {
+					["ClassName"] = "group",
+					["UniqueID"] = "5268210cc6ab0ffc8ed357a8aeb5a3f976a6a72f",
+					["Name"] = "ACTION enter library",
+				},
+				["children"] = {
+					[1] = {
+						["self"] = {
+							["ClassName"] = "event",
+							["UniqueID"] = "4a908ef3c1b7f9ff65a9ba2885e21dc3e6cdc625",
+							["Name"] = "wheel: mimic_library",
+							["Event"] = "command",
+							["Operator"] = "equal",
+							["Arguments"] = "mimic_library@@10@@0",
+							["Invert"] = true,
+							["AffectChildrenOnly"] = false,
+						},
+						["children"] = {
+						},
+					},
+					[2] = {
+						["self"] = {
+							["ClassName"] = "sound2",
+							["UniqueID"] = "081795eeaa013d8745da6ce02e01c4b2c351c479",
+							["Name"] = "portal sound",
+							["Path"] = "https://raw.githubusercontent.com/EclipseMC/scp/main/Magic%20Cast.ogg",
+							["Volume"] = 0.6,
+							["Radius"] = 350,
+						},
+						["children"] = {
+						},
+					},
+					[3] = {
+						["self"] = {
+							["ClassName"] = "event",
+							["UniqueID"] = "7be6e5e287cd48e3fbde91db3a72d956f9a2221b",
+							["Name"] = "walk window 2.4-4.6s",
+							["Event"] = "timerx2",
+							["Operator"] = "equal",
+							["Arguments"] = "2.4@@4.6@@1@@0",
+							["Invert"] = true,
+							["AffectChildrenOnly"] = true,
+						},
+						["children"] = {
+							[1] = {
+								["self"] = {
+									["ClassName"] = "animation",
+									["UniqueID"] = "7b4722bdef1330ca46ab7714ee3d0cec2e9f296e",
+									["Name"] = "walk",
+									["SequenceName"] = "walk_all",
+									["Loop"] = true,
+									["Rate"] = 1,
+								},
+								["children"] = {
+								},
+							},
+							[2] = {
+								["self"] = {
+									["ClassName"] = "poseparameter",
+									["UniqueID"] = "3c527e4ce80abe6dc1e6d438861ad2ba0d188938",
+									["Name"] = "move forward",
+									["PoseParameter"] = "move_x",
+									["Range"] = 1,
+								},
+								["children"] = {
+								},
+							},
+						},
+					},
+					[4] = {
+						["self"] = {
+							["ClassName"] = "model2",
+							["UniqueID"] = "2931ec72f04fe5a1702c1f683bd6f16b3f827b40",
+							["Name"] = "door frame",
+							["Model"] = "https://raw.githubusercontent.com/EclipseMC/scp/main/mimic/models/door_frame.obj",
+							["Material"] = "https://raw.githubusercontent.com/EclipseMC/scp/main/mimic/textures/wood_dark.png",
+							["ForceObjUrl"] = true,
+							["Bone"] = "pos_ang",
+							["Position"] = Vector(58, 0, 0),
+							["Alpha"] = 0,
+						},
+						["children"] = {
+							[1] = {
+								["self"] = {
+									["ClassName"] = "proxy",
+									["UniqueID"] = "fd6236a64b380eecc9733404406f4dfebf001e01",
+									["Name"] = "alpha animation",
+									["VariableName"] = "Alpha",
+									["Expression"] = "clamp((timeex()-0)/1.2,0,1)*(1-clamp((timeex()-6.0)/0.9,0,1))",
+								},
+								["children"] = {
+								},
+							},
+							[2] = {
+								["self"] = {
+									["ClassName"] = "proxy",
+									["UniqueID"] = "1e364df1035d86b88ce2b2358a0f59cc0a04e6cf",
+									["Name"] = "position animation",
+									["VariableName"] = "Position",
+									["Expression"] = "58-88*clamp((timeex()-2.6)/2,0,1), 0, 0",
+								},
+								["children"] = {
+								},
+							},
+							[3] = {
+								["self"] = {
+									["ClassName"] = "model2",
+									["UniqueID"] = "1fcb0d55760c5b178e5e77491213503b91bfcc40",
+									["Name"] = "door leaf l",
+									["Model"] = "https://raw.githubusercontent.com/EclipseMC/scp/main/mimic/models/door_leaf_l.obj",
+									["Material"] = "https://raw.githubusercontent.com/EclipseMC/scp/main/mimic/textures/wood_dark.png",
+									["ForceObjUrl"] = true,
+									["Position"] = Vector(0, 21, 0),
+									["Alpha"] = 0,
+								},
+								["children"] = {
+									[1] = {
+										["self"] = {
+											["ClassName"] = "proxy",
+											["UniqueID"] = "1639791885f12f4c9e2698d5dc223e55615b5f40",
+											["Name"] = "alpha animation",
+											["VariableName"] = "Alpha",
+											["Expression"] = "clamp((timeex()-0)/1.2,0,1)*(1-clamp((timeex()-6.0)/0.9,0,1))",
+										},
+										["children"] = {
+										},
+									},
+									[2] = {
+										["self"] = {
+											["ClassName"] = "proxy",
+											["UniqueID"] = "518d83aa215b7c063c3c705271dddb2afb345f2d",
+											["Name"] = "angles animation",
+											["VariableName"] = "Angles",
+											["Expression"] = "0, 1*100*(clamp((timeex()-1.4)/1,0,1)-clamp((timeex()-4.8)/0.9,0,1)), 0",
+										},
+										["children"] = {
+										},
+									},
+								},
+							},
+							[4] = {
+								["self"] = {
+									["ClassName"] = "model2",
+									["UniqueID"] = "484f30faee757b624f81672c9257adc2b70a2db2",
+									["Name"] = "door leaf r",
+									["Model"] = "https://raw.githubusercontent.com/EclipseMC/scp/main/mimic/models/door_leaf_r.obj",
+									["Material"] = "https://raw.githubusercontent.com/EclipseMC/scp/main/mimic/textures/wood_dark.png",
+									["ForceObjUrl"] = true,
+									["Position"] = Vector(0, -21, 0),
+									["Alpha"] = 0,
+								},
+								["children"] = {
+									[1] = {
+										["self"] = {
+											["ClassName"] = "proxy",
+											["UniqueID"] = "b6f5865e0d546448ae8cfe2c124c9df7a63d6666",
+											["Name"] = "alpha animation",
+											["VariableName"] = "Alpha",
+											["Expression"] = "clamp((timeex()-0)/1.2,0,1)*(1-clamp((timeex()-6.0)/0.9,0,1))",
+										},
+										["children"] = {
+										},
+									},
+									[2] = {
+										["self"] = {
+											["ClassName"] = "proxy",
+											["UniqueID"] = "345d2fea0bb2793a8637fb12bcae30b0c0e3967c",
+											["Name"] = "angles animation",
+											["VariableName"] = "Angles",
+											["Expression"] = "0, -1*100*(clamp((timeex()-1.4)/1,0,1)-clamp((timeex()-4.8)/0.9,0,1)), 0",
+										},
+										["children"] = {
+										},
+									},
+								},
+							},
+							[5] = {
+								["self"] = {
+									["ClassName"] = "model2",
+									["UniqueID"] = "32738c92f3a11f6733148fb2018d6c495f8ac4d7",
+									["Name"] = "library interior",
+									["Model"] = "https://raw.githubusercontent.com/EclipseMC/scp/main/mimic/models/door_library.obj",
+									["Material"] = "https://raw.githubusercontent.com/EclipseMC/scp/main/mimic/textures/library.png",
+									["ForceObjUrl"] = true,
+									["NoLighting"] = true,
+									["Alpha"] = 0,
+								},
+								["children"] = {
+									[1] = {
+										["self"] = {
+											["ClassName"] = "proxy",
+											["UniqueID"] = "18d1d51184da4e75c40525b828aba3f44feec5c0",
+											["Name"] = "alpha animation",
+											["VariableName"] = "Alpha",
+											["Expression"] = "clamp((timeex()-0)/1.2,0,1)*(1-clamp((timeex()-6.0)/0.9,0,1))",
+										},
+										["children"] = {
+										},
+									},
+								},
+							},
+							[6] = {
+								["self"] = {
+									["ClassName"] = "model2",
+									["UniqueID"] = "33cbe115b2af3be1c818bf28e6b12707490a4083",
+									["Name"] = "portal reverse side",
+									["Model"] = "https://raw.githubusercontent.com/EclipseMC/scp/main/mimic/models/door_veil.obj",
+									["Material"] = "https://raw.githubusercontent.com/EclipseMC/scp/main/mimic/textures/portal_back.png",
+									["ForceObjUrl"] = true,
+									["NoLighting"] = true,
+									["Alpha"] = 0,
+								},
+								["children"] = {
+									[1] = {
+										["self"] = {
+											["ClassName"] = "proxy",
+											["UniqueID"] = "0d10ad335fac2eda9d1b3bf4b53db1234c476cf3",
+											["Name"] = "alpha animation",
+											["VariableName"] = "Alpha",
+											["Expression"] = "clamp((timeex()-0)/1.2,0,1)*(1-clamp((timeex()-6.0)/0.9,0,1))",
+										},
+										["children"] = {
+										},
+									},
+								},
+							},
+							[7] = {
+								["self"] = {
+									["ClassName"] = "model2",
+									["UniqueID"] = "7e8f4ffd9bd7f2e552acec1c1294e0400aaaa0d8",
+									["Name"] = "emerald edge",
+									["Model"] = "https://raw.githubusercontent.com/EclipseMC/scp/main/mimic/models/door_glow.obj",
+									["Material"] = "https://raw.githubusercontent.com/EclipseMC/scp/main/mimic/textures/glow.png",
+									["ForceObjUrl"] = true,
+									["NoLighting"] = true,
+									["Alpha"] = 0,
+								},
+								["children"] = {
+									[1] = {
+										["self"] = {
+											["ClassName"] = "proxy",
+											["UniqueID"] = "949bf1659a67b54b3bc53ea04fa6e095fa25c2b6",
+											["Name"] = "alpha animation",
+											["VariableName"] = "Alpha",
+											["Expression"] = "clamp((timeex()-0)/1.2,0,1)*(1-clamp((timeex()-6.0)/0.9,0,1))",
+										},
+										["children"] = {
+										},
+									},
+								},
+							},
+							[8] = {
+								["self"] = {
+									["ClassName"] = "light2",
+									["UniqueID"] = "1c1f274194f33556cb968af5c8f0b9cec8d92843",
+									["Name"] = "doorway light",
+									["Position"] = Vector(-8, 0, 48),
+									["Color"] = Vector(0.2, 0.9, 0.55),
+									["Brightness"] = 1,
+									["Size"] = 90,
+								},
+								["children"] = {
+								},
+							},
+						},
+					},
+					[5] = {
+						["self"] = {
+							["ClassName"] = "event",
+							["UniqueID"] = "befa6d0f0b8fd5a15cf99c02498b18165882da39",
+							["Name"] = "vanish after 4.2s",
+							["Event"] = "timerx",
+							["Operator"] = "below",
+							["Arguments"] = "4.2@@1@@0",
+							["Invert"] = false,
+							["AffectChildrenOnly"] = true,
+						},
+						["children"] = {
+							[1] = {
+								["self"] = {
+									["ClassName"] = "entity2",
+									["UniqueID"] = "e798f7cc9ea5614a7e0dbcf84654bfb6ed06c102",
+									["Name"] = "hide body (no model change)",
+									["NoDraw"] = true,
+									["DrawShadow"] = false,
+								},
+								["children"] = {
+								},
+							},
+						},
+					},
+				},
+			},
+			[7] = {
+				["self"] = {
+					["ClassName"] = "group",
+					["UniqueID"] = "387b815884bee45084ba3c8851bebf13b81f2fc3",
+					["Name"] = "ACTION manifest doorway",
+				},
+				["children"] = {
+					[1] = {
+						["self"] = {
+							["ClassName"] = "event",
+							["UniqueID"] = "e29b4b3d16c69f641bb9a1eae4191585369da6ed",
+							["Name"] = "wheel: mimic_doorway",
+							["Event"] = "command",
+							["Operator"] = "equal",
+							["Arguments"] = "mimic_doorway@@6@@0",
+							["Invert"] = true,
+							["AffectChildrenOnly"] = false,
+						},
+						["children"] = {
+						},
+					},
+					[2] = {
+						["self"] = {
+							["ClassName"] = "sound2",
+							["UniqueID"] = "653e297d6e1f9672d858249f5babcca37583257a",
+							["Name"] = "portal sound",
+							["Path"] = "https://raw.githubusercontent.com/EclipseMC/scp/main/Magic%20Cast.ogg",
+							["Volume"] = 0.6,
+							["Radius"] = 350,
+						},
+						["children"] = {
+						},
+					},
+					[3] = {
+						["self"] = {
+							["ClassName"] = "model2",
+							["UniqueID"] = "f9feb0c4e40a8fb92e73ac3610e865030da27af6",
+							["Name"] = "door frame",
+							["Model"] = "https://raw.githubusercontent.com/EclipseMC/scp/main/mimic/models/door_frame.obj",
+							["Material"] = "https://raw.githubusercontent.com/EclipseMC/scp/main/mimic/textures/wood_dark.png",
+							["ForceObjUrl"] = true,
+							["Bone"] = "pos_ang",
+							["Position"] = Vector(58, 0, 0),
+							["Alpha"] = 0,
+						},
+						["children"] = {
+							[1] = {
+								["self"] = {
+									["ClassName"] = "proxy",
+									["UniqueID"] = "210bb8906b46d3964862a9c42528b906dbf76ec6",
+									["Name"] = "alpha animation",
+									["VariableName"] = "Alpha",
+									["Expression"] = "clamp((timeex()-0)/1.2,0,1)*(1-clamp((timeex()-4.8)/0.9,0,1))",
+								},
+								["children"] = {
+								},
+							},
+							[2] = {
+								["self"] = {
+									["ClassName"] = "model2",
+									["UniqueID"] = "21543ee283676dc0fbe5dc37121a9d54ea845217",
+									["Name"] = "door leaf l",
+									["Model"] = "https://raw.githubusercontent.com/EclipseMC/scp/main/mimic/models/door_leaf_l.obj",
+									["Material"] = "https://raw.githubusercontent.com/EclipseMC/scp/main/mimic/textures/wood_dark.png",
+									["ForceObjUrl"] = true,
+									["Position"] = Vector(0, 21, 0),
+									["Alpha"] = 0,
+								},
+								["children"] = {
+									[1] = {
+										["self"] = {
+											["ClassName"] = "proxy",
+											["UniqueID"] = "98b962f9bc83e492b39707fd788e6e6dc01ab450",
+											["Name"] = "alpha animation",
+											["VariableName"] = "Alpha",
+											["Expression"] = "clamp((timeex()-0)/1.2,0,1)*(1-clamp((timeex()-4.8)/0.9,0,1))",
+										},
+										["children"] = {
+										},
+									},
+									[2] = {
+										["self"] = {
+											["ClassName"] = "proxy",
+											["UniqueID"] = "b37a9d97a59c307a58b7dc017a2515cc54b7f8fc",
+											["Name"] = "angles animation",
+											["VariableName"] = "Angles",
+											["Expression"] = "0, 1*100*(clamp((timeex()-1.4)/1,0,1)-clamp((timeex()-3.6)/0.9,0,1)), 0",
+										},
+										["children"] = {
+										},
+									},
+								},
+							},
+							[3] = {
+								["self"] = {
+									["ClassName"] = "model2",
+									["UniqueID"] = "e98e5c2da65d1c26d8e07e33583312f53fcfbfcc",
+									["Name"] = "door leaf r",
+									["Model"] = "https://raw.githubusercontent.com/EclipseMC/scp/main/mimic/models/door_leaf_r.obj",
+									["Material"] = "https://raw.githubusercontent.com/EclipseMC/scp/main/mimic/textures/wood_dark.png",
+									["ForceObjUrl"] = true,
+									["Position"] = Vector(0, -21, 0),
+									["Alpha"] = 0,
+								},
+								["children"] = {
+									[1] = {
+										["self"] = {
+											["ClassName"] = "proxy",
+											["UniqueID"] = "382b3756c770ec68d35d5e5d0ab381592d2b15d3",
+											["Name"] = "alpha animation",
+											["VariableName"] = "Alpha",
+											["Expression"] = "clamp((timeex()-0)/1.2,0,1)*(1-clamp((timeex()-4.8)/0.9,0,1))",
+										},
+										["children"] = {
+										},
+									},
+									[2] = {
+										["self"] = {
+											["ClassName"] = "proxy",
+											["UniqueID"] = "33932ee7572a94772a373a8380679d0be090310c",
+											["Name"] = "angles animation",
+											["VariableName"] = "Angles",
+											["Expression"] = "0, -1*100*(clamp((timeex()-1.4)/1,0,1)-clamp((timeex()-3.6)/0.9,0,1)), 0",
+										},
+										["children"] = {
+										},
+									},
+								},
+							},
+							[4] = {
+								["self"] = {
+									["ClassName"] = "model2",
+									["UniqueID"] = "bf719956d963ddbfe3be74fa12e33f789efe2059",
+									["Name"] = "library interior",
+									["Model"] = "https://raw.githubusercontent.com/EclipseMC/scp/main/mimic/models/door_library.obj",
+									["Material"] = "https://raw.githubusercontent.com/EclipseMC/scp/main/mimic/textures/library.png",
+									["ForceObjUrl"] = true,
+									["NoLighting"] = true,
+									["Alpha"] = 0,
+								},
+								["children"] = {
+									[1] = {
+										["self"] = {
+											["ClassName"] = "proxy",
+											["UniqueID"] = "d158baa8279cee6936673e228e85217e62326d77",
+											["Name"] = "alpha animation",
+											["VariableName"] = "Alpha",
+											["Expression"] = "clamp((timeex()-0)/1.2,0,1)*(1-clamp((timeex()-4.8)/0.9,0,1))",
+										},
+										["children"] = {
+										},
+									},
+								},
+							},
+							[5] = {
+								["self"] = {
+									["ClassName"] = "model2",
+									["UniqueID"] = "041178544903c5dd9e78c51bc8537e38a33713e3",
+									["Name"] = "portal reverse side",
+									["Model"] = "https://raw.githubusercontent.com/EclipseMC/scp/main/mimic/models/door_veil.obj",
+									["Material"] = "https://raw.githubusercontent.com/EclipseMC/scp/main/mimic/textures/portal_back.png",
+									["ForceObjUrl"] = true,
+									["NoLighting"] = true,
+									["Alpha"] = 0,
+								},
+								["children"] = {
+									[1] = {
+										["self"] = {
+											["ClassName"] = "proxy",
+											["UniqueID"] = "281169ddeda94b6532545eeef77ea301f3b4d6fc",
+											["Name"] = "alpha animation",
+											["VariableName"] = "Alpha",
+											["Expression"] = "clamp((timeex()-0)/1.2,0,1)*(1-clamp((timeex()-4.8)/0.9,0,1))",
+										},
+										["children"] = {
+										},
+									},
+								},
+							},
+							[6] = {
+								["self"] = {
+									["ClassName"] = "model2",
+									["UniqueID"] = "3fdbd1e0bd160674b6292956034d32fc0781c84a",
+									["Name"] = "emerald edge",
+									["Model"] = "https://raw.githubusercontent.com/EclipseMC/scp/main/mimic/models/door_glow.obj",
+									["Material"] = "https://raw.githubusercontent.com/EclipseMC/scp/main/mimic/textures/glow.png",
+									["ForceObjUrl"] = true,
+									["NoLighting"] = true,
+									["Alpha"] = 0,
+								},
+								["children"] = {
+									[1] = {
+										["self"] = {
+											["ClassName"] = "proxy",
+											["UniqueID"] = "58bd4d10e8b4d9cbb8d7804b2b7ff157ebfc7be1",
+											["Name"] = "alpha animation",
+											["VariableName"] = "Alpha",
+											["Expression"] = "clamp((timeex()-0)/1.2,0,1)*(1-clamp((timeex()-4.8)/0.9,0,1))",
+										},
+										["children"] = {
+										},
+									},
+								},
+							},
+							[7] = {
+								["self"] = {
+									["ClassName"] = "light2",
+									["UniqueID"] = "0dbee0cb70b4e7758e94ef99c95a620d1debecc9",
+									["Name"] = "doorway light",
+									["Position"] = Vector(-8, 0, 48),
+									["Color"] = Vector(0.2, 0.9, 0.55),
+									["Brightness"] = 1,
+									["Size"] = 90,
+								},
+								["children"] = {
+								},
+							},
+						},
+					},
+				},
+			},
+		},
+	},

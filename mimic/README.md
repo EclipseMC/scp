@@ -35,7 +35,7 @@ The outfit files add no clothing: your normal character shows.
 | `mimic_tome` | toggle | A closed tome floats over your left hand |
 | `mimic_disable` | toggle | Hides everything from this outfit |
 
-Turn one held item off before turning on another, or they overlap. Holster your weapon first. Only your arm bones are held in place, so you can walk while holding an item (the tome leaves your right arm free).
+Turn one held item off before turning on another, or they overlap. Holster your weapon first. The arm poses are layered on the game's normal animation, so you can walk while holding an item (your arms may sway a little; the tome leaves your right arm free). The poses assume your arms normally hang by your sides.
 
 ## 5. Using the entrance
 Stand still and pick `mimic_library`. The doorway appears 58 units ahead and stays there.
@@ -60,7 +60,7 @@ Serpent's Hand Mimic (group)
   ACTION enter library: command, sound, doorway, pelvis bone offset, walk animation
   ACTION manifest doorway: command, sound, doorway
   HOLD crystal ball / open book / map of Ways / floating tome:
-                        command, arm bones following chest guides, prop models
+                        command, custom arm animation (posture), prop models
 ```
 
 ## 7. Noclip and invisibility
@@ -90,8 +90,8 @@ The arm poses, walk-in and vanish were calculated from the `Courier1.zip` skelet
 | `mimic/models/prop_scroll.obj` | 0.8 KB | https://raw.githubusercontent.com/EclipseMC/scp/main/mimic/models/prop_scroll.obj |
 | `mimic/models/prop_tome_cover.obj` | 7.4 KB | https://raw.githubusercontent.com/EclipseMC/scp/main/mimic/models/prop_tome_cover.obj |
 | `mimic/models/prop_tome_pages.obj` | 2.5 KB | https://raw.githubusercontent.com/EclipseMC/scp/main/mimic/models/prop_tome_pages.obj |
-| `mimic/outfit/mimic.txt` | 48.5 KB | https://raw.githubusercontent.com/EclipseMC/scp/main/mimic/outfit/mimic.txt |
-| `mimic/outfit/mimic_no_entity.txt` | 48.5 KB | https://raw.githubusercontent.com/EclipseMC/scp/main/mimic/outfit/mimic_no_entity.txt |
+| `mimic/outfit/mimic.txt` | 31.0 KB | https://raw.githubusercontent.com/EclipseMC/scp/main/mimic/outfit/mimic.txt |
+| `mimic/outfit/mimic_no_entity.txt` | 31.0 KB | https://raw.githubusercontent.com/EclipseMC/scp/main/mimic/outfit/mimic_no_entity.txt |
 | `mimic/textures/cover.png` | 82.0 KB | https://raw.githubusercontent.com/EclipseMC/scp/main/mimic/textures/cover.png |
 | `mimic/textures/glow.png` | 51.4 KB | https://raw.githubusercontent.com/EclipseMC/scp/main/mimic/textures/glow.png |
 | `mimic/textures/library.png` | 118.5 KB | https://raw.githubusercontent.com/EclipseMC/scp/main/mimic/textures/library.png |
@@ -103,7 +103,7 @@ The arm poses, walk-in and vanish were calculated from the `Courier1.zip` skelet
 | `mimic/textures/wood_dark.png` | 177.4 KB | https://raw.githubusercontent.com/EclipseMC/scp/main/mimic/textures/wood_dark.png |
 | `Magic Cast.ogg` (already in your repo) | 82.8 KB | https://raw.githubusercontent.com/EclipseMC/scp/main/Magic%20Cast.ogg |
 
-**Total: 1.72 MB of the 15 MB limit** (1.64 MB new, 83 KB existing).
+**Total: 1.69 MB of the 15 MB limit** (1.61 MB new, 83 KB existing).
 
 ## 10. Checked, and not checked
 - PAC3's own OBJ parser read all 13 meshes.

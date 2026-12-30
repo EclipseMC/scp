@@ -4,7 +4,7 @@
 
 ## 1. Before you wear it on Civil Networks
 Rules: https://civilnetworks.net/community/threads/scp-rp-rules.2244/
-- 5.01: capes and excessive PACs need approval through Character Bios (PAC request tag). The hood, shoulder mantle, long coat and doorway are likely to count, so apply first.
+- 5.01: excessive PACs need approval through Character Bios (PAC request tag). The doorway is likely to count, so apply first.
 - 5.10: PAC3 must not be set as the ENTITY without approval. `mimic.txt` uses an entity part only to stop drawing your body after you pass through (no model change). Ask about it in your application. `mimic_no_entity.txt` has no entity part.
 - 5.03: the doorway sound is set to a short radius. Don't spam it.
 
@@ -20,25 +20,14 @@ Rules: https://civilnetworks.net/community/threads/scp-rp-rules.2244/
 Nothing is installed on the server. PAC3 downloads the meshes, textures and sound from the raw links on each viewer's PC. Viewers need PAC3 enabled, and their PAC web content limits can block downloads.
 
 ## 3. Look
-| Piece | Bone | Texture |
-|---|---|---|
-| Deep hood | Head | charcoal |
-| Lower-face veil with emerald stitching | Head | veil |
-| Ragged shoulder mantle | Spine4 | muted green |
-| Coat body, open at the front | Spine1 | charcoal |
-| Two coat tails | Left and right thigh | charcoal |
-| Emerald sash | Pelvis | emerald |
-| Satchel | Pelvis | leather |
-| Small hand-and-serpent clasp (original design) | Spine4 | emblem |
-
-Your job's player model shows underneath. It is not changed. Hats and helmets may clip the hood.
+The outfit files no longer add clothing: your normal character shows. The clothing meshes and textures remain in `mimic/`, unused.
 
 ## 4. Event wheel
 | Entry | Type | Does |
 |---|---|---|
 | `mimic_library` | one shot, 11 s | Full entrance |
 | `mimic_doorway` | one shot, 6 s | Doorway appears, opens, closes, fades |
-| `mimic_disable` | toggle | Hides the whole outfit and doorway; your normal appearance remains |
+| `mimic_disable` | toggle | Hides the doorway and ends the body hide |
 | `mimic_cloak` | toggle | Same, for use when cloaked |
 
 ## 5. Using the entrance
@@ -51,9 +40,9 @@ The doorway appears 58 units in front of you and **stays at that spot**. Walk in
 | 2.4 to 8 | Walk straight through |
 | 8 to 9 | Doors close |
 | 9.5 to 10.4 | Doorway fades and is gone |
-| 11 | With `mimic.txt`, you and the outfit reappear |
+| 11 | With `mimic.txt`, you reappear |
 
-With `mimic.txt`, your body and outfit are hidden once you are just past the doorway (walk through the opening, after second 2). With `mimic_no_entity.txt`, only the library panel hides you, so it works when seen from behind.
+With `mimic.txt`, your body is hidden once you are just past the doorway (walk through the opening, after second 2). With `mimic_no_entity.txt`, only the library panel hides you, so it works when seen from behind.
 
 The doorway is not solid. It is a PAC3 part drawn with your outfit, so it can disappear for a viewer whose game is not drawing your character. View it in third person. Holster first, because weapons are not hidden.
 
@@ -64,8 +53,6 @@ Serpent's Hand Mimic (group)
   auto: nodraw           event is_no_draw
   wheel: mimic_disable   command toggle
   wheel: mimic_cloak     command toggle
-  OUTFIT (group)
-    9 models
   ACTION enter library (group)
     wheel: mimic_library   command, inverted
     portal sound
@@ -81,8 +68,6 @@ Serpent's Hand Mimic (group)
 - **Cloak:** `is_no_draw` hides everything only if the server's cloak uses NoDraw. I don't know how Civil Networks cloaks. If the outfit stays visible when cloaked, use `mimic_cloak`. PAC3 has no event for a server's own cloak state.
 
 ## 8. Test checklist (on a quiet server or singleplayer)
-- [ ] All nine pieces appear and sit correctly on your job model
-- [ ] Coat tails look acceptable walking, crouching and sitting
 - [ ] `mimic_doorway` fades in and out (if it pops in solid, the fade is not supported by the mesh material; it still cleans up)
 - [ ] The doorway stays put while you walk and turn the camera
 - [ ] `mimic_library`: doors open, you walk through and disappear, nothing remains
@@ -108,8 +93,8 @@ Serpent's Hand Mimic (group)
 | `mimic/models/mimic_mask.obj` | 98.1 KB | https://raw.githubusercontent.com/EclipseMC/scp/main/mimic/models/mimic_mask.obj |
 | `mimic/models/mimic_sash.obj` | 70.2 KB | https://raw.githubusercontent.com/EclipseMC/scp/main/mimic/models/mimic_sash.obj |
 | `mimic/models/mimic_satchel.obj` | 12.7 KB | https://raw.githubusercontent.com/EclipseMC/scp/main/mimic/models/mimic_satchel.obj |
-| `mimic/outfit/mimic.txt` | 25.7 KB | https://raw.githubusercontent.com/EclipseMC/scp/main/mimic/outfit/mimic.txt |
-| `mimic/outfit/mimic_no_entity.txt` | 23.3 KB | https://raw.githubusercontent.com/EclipseMC/scp/main/mimic/outfit/mimic_no_entity.txt |
+| `mimic/outfit/mimic.txt` | 20.2 KB | https://raw.githubusercontent.com/EclipseMC/scp/main/mimic/outfit/mimic.txt |
+| `mimic/outfit/mimic_no_entity.txt` | 18.7 KB | https://raw.githubusercontent.com/EclipseMC/scp/main/mimic/outfit/mimic_no_entity.txt |
 | `mimic/textures/cloth_charcoal.png` | 65.7 KB | https://raw.githubusercontent.com/EclipseMC/scp/main/mimic/textures/cloth_charcoal.png |
 | `mimic/textures/cloth_emerald.png` | 66.8 KB | https://raw.githubusercontent.com/EclipseMC/scp/main/mimic/textures/cloth_emerald.png |
 | `mimic/textures/cloth_green.png` | 65.6 KB | https://raw.githubusercontent.com/EclipseMC/scp/main/mimic/textures/cloth_green.png |
@@ -122,7 +107,7 @@ Serpent's Hand Mimic (group)
 | `mimic/textures/wood_dark.png` | 177.4 KB | https://raw.githubusercontent.com/EclipseMC/scp/main/mimic/textures/wood_dark.png |
 | `Magic Cast.ogg` (already in your repo) | 82.8 KB | https://raw.githubusercontent.com/EclipseMC/scp/main/Magic%20Cast.ogg |
 
-**Total: 2.62 MB of the 15 MB limit** (2.54 MB new, 83 KB existing).
+**Total: 2.61 MB of the 15 MB limit** (2.53 MB new, 83 KB existing).
 
 ## 10. Checked, and not checked
 - PAC3's own OBJ parser read all 15 meshes (8,040 triangles).

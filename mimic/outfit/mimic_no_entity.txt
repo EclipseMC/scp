@@ -64,132 +64,6 @@
 			[5] = {
 				["self"] = {
 					["ClassName"] = "group",
-					["UniqueID"] = "ae6235eea7d14da42613d218299cb3867971936e",
-					["Name"] = "OUTFIT",
-				},
-				["children"] = {
-					[1] = {
-						["self"] = {
-							["ClassName"] = "model2",
-							["UniqueID"] = "b621749945ecd07af5f27a67041be8536183c8bc",
-							["Name"] = "hood",
-							["Model"] = "https://raw.githubusercontent.com/EclipseMC/scp/main/mimic/models/mimic_hood.obj",
-							["Material"] = "https://raw.githubusercontent.com/EclipseMC/scp/main/mimic/textures/cloth_charcoal.png",
-							["ForceObjUrl"] = true,
-							["Bone"] = "ValveBiped.Bip01_Head1",
-						},
-						["children"] = {
-						},
-					},
-					[2] = {
-						["self"] = {
-							["ClassName"] = "model2",
-							["UniqueID"] = "050d1941f9ee5193c2e27ca2bc3c86d504f640dd",
-							["Name"] = "mask",
-							["Model"] = "https://raw.githubusercontent.com/EclipseMC/scp/main/mimic/models/mimic_mask.obj",
-							["Material"] = "https://raw.githubusercontent.com/EclipseMC/scp/main/mimic/textures/mask.png",
-							["ForceObjUrl"] = true,
-							["Bone"] = "ValveBiped.Bip01_Head1",
-						},
-						["children"] = {
-						},
-					},
-					[3] = {
-						["self"] = {
-							["ClassName"] = "model2",
-							["UniqueID"] = "afc148583ca88dedc7d77739dd67c7544abcf892",
-							["Name"] = "mantle",
-							["Model"] = "https://raw.githubusercontent.com/EclipseMC/scp/main/mimic/models/mimic_mantle.obj",
-							["Material"] = "https://raw.githubusercontent.com/EclipseMC/scp/main/mimic/textures/cloth_green.png",
-							["ForceObjUrl"] = true,
-							["Bone"] = "ValveBiped.Bip01_Spine4",
-						},
-						["children"] = {
-						},
-					},
-					[4] = {
-						["self"] = {
-							["ClassName"] = "model2",
-							["UniqueID"] = "3acc04e97ae225401805b86f530d2a83803d2404",
-							["Name"] = "coat torso",
-							["Model"] = "https://raw.githubusercontent.com/EclipseMC/scp/main/mimic/models/mimic_coat_torso.obj",
-							["Material"] = "https://raw.githubusercontent.com/EclipseMC/scp/main/mimic/textures/cloth_charcoal.png",
-							["ForceObjUrl"] = true,
-							["Bone"] = "ValveBiped.Bip01_Spine1",
-						},
-						["children"] = {
-						},
-					},
-					[5] = {
-						["self"] = {
-							["ClassName"] = "model2",
-							["UniqueID"] = "94f5f721929cb3c048a1af91abee7f286344fdf7",
-							["Name"] = "coat tail l",
-							["Model"] = "https://raw.githubusercontent.com/EclipseMC/scp/main/mimic/models/mimic_coat_tail_l.obj",
-							["Material"] = "https://raw.githubusercontent.com/EclipseMC/scp/main/mimic/textures/cloth_charcoal.png",
-							["ForceObjUrl"] = true,
-							["Bone"] = "ValveBiped.Bip01_L_Thigh",
-						},
-						["children"] = {
-						},
-					},
-					[6] = {
-						["self"] = {
-							["ClassName"] = "model2",
-							["UniqueID"] = "1c9b829d23bf0d8ac919bf258f856bba78806896",
-							["Name"] = "coat tail r",
-							["Model"] = "https://raw.githubusercontent.com/EclipseMC/scp/main/mimic/models/mimic_coat_tail_r.obj",
-							["Material"] = "https://raw.githubusercontent.com/EclipseMC/scp/main/mimic/textures/cloth_charcoal.png",
-							["ForceObjUrl"] = true,
-							["Bone"] = "ValveBiped.Bip01_R_Thigh",
-						},
-						["children"] = {
-						},
-					},
-					[7] = {
-						["self"] = {
-							["ClassName"] = "model2",
-							["UniqueID"] = "b0f049e5c3bc3ba7127963a693fe31a81ccf85d1",
-							["Name"] = "sash",
-							["Model"] = "https://raw.githubusercontent.com/EclipseMC/scp/main/mimic/models/mimic_sash.obj",
-							["Material"] = "https://raw.githubusercontent.com/EclipseMC/scp/main/mimic/textures/cloth_emerald.png",
-							["ForceObjUrl"] = true,
-							["Bone"] = "ValveBiped.Bip01_Pelvis",
-						},
-						["children"] = {
-						},
-					},
-					[8] = {
-						["self"] = {
-							["ClassName"] = "model2",
-							["UniqueID"] = "4e5bb3528a758b1bd0440d6bb479944ce06e34f7",
-							["Name"] = "satchel",
-							["Model"] = "https://raw.githubusercontent.com/EclipseMC/scp/main/mimic/models/mimic_satchel.obj",
-							["Material"] = "https://raw.githubusercontent.com/EclipseMC/scp/main/mimic/textures/leather.png",
-							["ForceObjUrl"] = true,
-							["Bone"] = "ValveBiped.Bip01_Pelvis",
-						},
-						["children"] = {
-						},
-					},
-					[9] = {
-						["self"] = {
-							["ClassName"] = "model2",
-							["UniqueID"] = "bc7ce950f1662efc3349cb9e90527564151d4cba",
-							["Name"] = "clasp",
-							["Model"] = "https://raw.githubusercontent.com/EclipseMC/scp/main/mimic/models/mimic_clasp.obj",
-							["Material"] = "https://raw.githubusercontent.com/EclipseMC/scp/main/mimic/textures/emblem.png",
-							["ForceObjUrl"] = true,
-							["Bone"] = "ValveBiped.Bip01_Spine4",
-						},
-						["children"] = {
-						},
-					},
-				},
-			},
-			[6] = {
-				["self"] = {
-					["ClassName"] = "group",
 					["UniqueID"] = "5268210cc6ab0ffc8ed357a8aeb5a3f976a6a72f",
 					["Name"] = "ACTION enter library",
 				},
@@ -436,7 +310,7 @@
 					},
 				},
 			},
-			[7] = {
+			[6] = {
 				["self"] = {
 					["ClassName"] = "group",
 					["UniqueID"] = "387b815884bee45084ba3c8851bebf13b81f2fc3",

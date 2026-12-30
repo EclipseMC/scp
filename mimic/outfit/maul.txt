@@ -334,6 +334,16 @@
 						["children"] = {
 							[1] = {
 								["self"] = {
+									["ClassName"] = "animation",
+									["UniqueID"] = "57fb5f7d2219bec691044040e84a5fd90f998606",
+									["Name"] = "two-handed melee stance",
+									["WeaponHoldType"] = "melee2",
+								},
+								["children"] = {
+								},
+							},
+							[2] = {
+								["self"] = {
 									["ClassName"] = "group",
 									["UniqueID"] = "164519be6ef9d9ed7c50d27ffa17bd1209a6c8db",
 									["Name"] = "standing",
@@ -374,7 +384,7 @@
 											["Material"] = "https://raw.githubusercontent.com/EclipseMC/scp/main/mimic/textures/maul2_wood.png",
 											["ForceObjUrl"] = true,
 											["Bone"] = "right hand",
-											["Position"] = Vector(3.0, -1.0, 9.0),
+											["Position"] = Vector(3.0, -1.0, -4.0),
 											["Angles"] = Angle(-0.0, 157.5, -180.0),
 										},
 										["children"] = {
@@ -454,22 +464,9 @@
 											},
 										},
 									},
-									[4] = {
-										["self"] = {
-											["ClassName"] = "custom_animation",
-											["UniqueID"] = "006855989fdc5b1b336a210b71b23ba75d2c9595",
-											["Name"] = "ready pose",
-											["Data"] = "{\"Type\":\"sequence\",\"Interpolation\":\"linear\",\"RestartFrame\":2,\"FrameData\":[{\"FrameRate\":1000,\"BoneInfo\":{\"ValveBiped.Bip01_R_UpperArm\":{\"MU\":0,\"MR\":0,\"MF\":0,\"RR\":-16.03,\"RU\":-7.41,\"RF\":86.8},\"ValveBiped.Bip01_R_Forearm\":{\"MU\":0,\"MR\":0,\"MF\":0,\"RR\":-91.09,\"RU\":-164.81,\"RF\":-142.47},\"ValveBiped.Bip01_R_Hand\":{\"MU\":0,\"MR\":0,\"MF\":0,\"RR\":-56.82,\"RU\":-35.52,\"RF\":-49.87},\"ValveBiped.Bip01_R_Finger1\":{\"MU\":0,\"MR\":0,\"MF\":0,\"RR\":15.75,\"RU\":-53.42,\"RF\":-7.96},\"ValveBiped.Bip01_R_Finger11\":{\"MU\":0,\"MR\":0,\"MF\":0,\"RR\":23.97,\"RU\":-68.02,\"RF\":-16.3},\"ValveBiped.Bip01_R_Finger12\":{\"MU\":0,\"MR\":0,\"MF\":0,\"RR\":23.89,\"RU\":-39.34,\"RF\":-8.65},\"ValveBiped.Bip01_R_Finger2\":{\"MU\":0,\"MR\":0,\"MF\":0,\"RR\":5.36,\"RU\":-59.85,\"RF\":-3.09},\"ValveBiped.Bip01_R_Finger21\":{\"MU\":0,\"MR\":0,\"MF\":0,\"RR\":8.7,\"RU\":-74.82,\"RF\":-6.66},\"ValveBiped.Bip01_R_Finger22\":{\"MU\":0,\"MR\":0,\"MF\":0,\"RR\":9.15,\"RU\":-44.26,\"RF\":-3.73},\"ValveBiped.Bip01_R_Finger3\":{\"MU\":0,\"MR\":0,\"MF\":0,\"RR\":-3.64,\"RU\":-61.94,\"RF\":2.18},\"ValveBiped.Bip01_R_Finger31\":{\"MU\":0,\"MR\":0,\"MF\":0,\"RR\":-5.01,\"RU\":-74.94,\"RF\":3.84},\"ValveBiped.Bip01_R_Finger32\":{\"MU\":0,\"MR\":0,\"MF\":0,\"RR\":-15.83,\"RU\":-42.7,\"RF\":6.22},\"ValveBiped.Bip01_R_Finger4\":{\"MU\":0,\"MR\":0,\"MF\":0,\"RR\":-14.93,\"RU\":-63.02,\"RF\":9.19},\"ValveBiped.Bip01_R_Finger41\":{\"MU\":0,\"MR\":0,\"MF\":0,\"RR\":-34.74,\"RU\":-71.64,\"RF\":25.44},\"ValveBiped.Bip01_R_Finger42\":{\"MU\":0,\"MR\":0,\"MF\":0,\"RR\":-45.0,\"RU\":-0.4,\"RF\":0.16},\"ValveBiped.Bip01_R_Finger0\":{\"MU\":0,\"MR\":0,\"MF\":0,\"RR\":-11.81,\"RU\":2.15,\"RF\":-0.22},\"ValveBiped.Bip01_R_Finger01\":{\"MU\":0,\"MR\":0,\"MF\":0,\"RR\":-24.99,\"RU\":0.89,\"RF\":-0.2},\"ValveBiped.Bip01_R_Finger02\":{\"MU\":0,\"MR\":0,\"MF\":0,\"RR\":-29.38,\"RU\":-6.34,\"RF\":1.66},\"ValveBiped.Bip01_L_UpperArm\":{\"MU\":0,\"MR\":0,\"MF\":0,\"RR\":32.35,\"RU\":-23.27,\"RF\":15.13},\"ValveBiped.Bip01_L_Forearm\":{\"MU\":0,\"MR\":0,\"MF\":0,\"RR\":9.37,\"RU\":-13.49,\"RF\":15.3},\"ValveBiped.Bip01_L_Hand\":{\"MU\":0,\"MR\":0,\"MF\":0,\"RR\":-32.23,\"RU\":15.05,\"RF\":4.98},\"ValveBiped.Bip01_L_Finger1\":{\"MU\":0,\"MR\":0,\"MF\":0,\"RR\":-15.67,\"RU\":-53.44,\"RF\":7.92},\"ValveBiped.Bip01_L_Finger11\":{\"MU\":0,\"MR\":0,\"MF\":0,\"RR\":-23.71,\"RU\":-68.07,\"RF\":16.14},\"ValveBiped.Bip01_L_Finger12\":{\"MU\":0,\"MR\":0,\"MF\":0,\"RR\":-23.6,\"RU\":-39.5,\"RF\":8.58},\"ValveBiped.Bip01_L_Finger2\":{\"MU\":0,\"MR\":0,\"MF\":0,\"RR\":-5.25,\"RU\":-59.86,\"RF\":3.02},\"ValveBiped.Bip01_L_Finger21\":{\"MU\":0,\"MR\":0,\"MF\":0,\"RR\":-8.36,\"RU\":-74.84,\"RF\":6.4},\"ValveBiped.Bip01_L_Finger22\":{\"MU\":0,\"MR\":0,\"MF\":0,\"RR\":-8.71,\"RU\":-44.33,\"RF\":3.55},\"ValveBiped.Bip01_L_Finger3\":{\"MU\":0,\"MR\":0,\"MF\":0,\"RR\":3.95,\"RU\":-61.93,\"RF\":-2.37},\"ValveBiped.Bip01_L_Finger31\":{\"MU\":0,\"MR\":0,\"MF\":0,\"RR\":5.62,\"RU\":-74.93,\"RF\":-4.31},\"ValveBiped.Bip01_L_Finger32\":{\"MU\":0,\"MR\":0,\"MF\":0,\"RR\":18.97,\"RU\":-41.61,\"RF\":-7.26},\"ValveBiped.Bip01_L_Finger4\":{\"MU\":0,\"MR\":0,\"MF\":0,\"RR\":15.29,\"RU\":-62.97,\"RF\":-9.4},\"ValveBiped.Bip01_L_Finger41\":{\"MU\":0,\"MR\":0,\"MF\":0,\"RR\":35.97,\"RU\":-71.35,\"RF\":-26.24},\"ValveBiped.Bip01_L_Finger42\":{\"MU\":0,\"MR\":0,\"MF\":0,\"RR\":45.0,\"RU\":0.58,\"RF\":0.24},\"ValveBiped.Bip01_L_Finger0\":{\"MU\":0,\"MR\":0,\"MF\":0,\"RR\":11.81,\"RU\":2.17,\"RF\":0.22},\"ValveBiped.Bip01_L_Finger01\":{\"MU\":0,\"MR\":0,\"MF\":0,\"RR\":24.98,\"RU\":0.99,\"RF\":0.22},\"ValveBiped.Bip01_L_Finger02\":{\"MU\":0,\"MR\":0,\"MF\":0,\"RR\":29.42,\"RU\":-6.18,\"RF\":-1.62}}},{\"FrameRate\":1,\"BoneInfo\":{\"ValveBiped.Bip01_R_UpperArm\":{\"MU\":0,\"MR\":0,\"MF\":0,\"RR\":-16.03,\"RU\":-7.41,\"RF\":86.8},\"ValveBiped.Bip01_R_Forearm\":{\"MU\":0,\"MR\":0,\"MF\":0,\"RR\":-91.09,\"RU\":-164.81,\"RF\":-142.47},\"ValveBiped.Bip01_R_Hand\":{\"MU\":0,\"MR\":0,\"MF\":0,\"RR\":-56.82,\"RU\":-35.52,\"RF\":-49.87},\"ValveBiped.Bip01_R_Finger1\":{\"MU\":0,\"MR\":0,\"MF\":0,\"RR\":15.75,\"RU\":-53.42,\"RF\":-7.96},\"ValveBiped.Bip01_R_Finger11\":{\"MU\":0,\"MR\":0,\"MF\":0,\"RR\":23.97,\"RU\":-68.02,\"RF\":-16.3},\"ValveBiped.Bip01_R_Finger12\":{\"MU\":0,\"MR\":0,\"MF\":0,\"RR\":23.89,\"RU\":-39.34,\"RF\":-8.65},\"ValveBiped.Bip01_R_Finger2\":{\"MU\":0,\"MR\":0,\"MF\":0,\"RR\":5.36,\"RU\":-59.85,\"RF\":-3.09},\"ValveBiped.Bip01_R_Finger21\":{\"MU\":0,\"MR\":0,\"MF\":0,\"RR\":8.7,\"RU\":-74.82,\"RF\":-6.66},\"ValveBiped.Bip01_R_Finger22\":{\"MU\":0,\"MR\":0,\"MF\":0,\"RR\":9.15,\"RU\":-44.26,\"RF\":-3.73},\"ValveBiped.Bip01_R_Finger3\":{\"MU\":0,\"MR\":0,\"MF\":0,\"RR\":-3.64,\"RU\":-61.94,\"RF\":2.18},\"ValveBiped.Bip01_R_Finger31\":{\"MU\":0,\"MR\":0,\"MF\":0,\"RR\":-5.01,\"RU\":-74.94,\"RF\":3.84},\"ValveBiped.Bip01_R_Finger32\":{\"MU\":0,\"MR\":0,\"MF\":0,\"RR\":-15.83,\"RU\":-42.7,\"RF\":6.22},\"ValveBiped.Bip01_R_Finger4\":{\"MU\":0,\"MR\":0,\"MF\":0,\"RR\":-14.93,\"RU\":-63.02,\"RF\":9.19},\"ValveBiped.Bip01_R_Finger41\":{\"MU\":0,\"MR\":0,\"MF\":0,\"RR\":-34.74,\"RU\":-71.64,\"RF\":25.44},\"ValveBiped.Bip01_R_Finger42\":{\"MU\":0,\"MR\":0,\"MF\":0,\"RR\":-45.0,\"RU\":-0.4,\"RF\":0.16},\"ValveBiped.Bip01_R_Finger0\":{\"MU\":0,\"MR\":0,\"MF\":0,\"RR\":-11.81,\"RU\":2.15,\"RF\":-0.22},\"ValveBiped.Bip01_R_Finger01\":{\"MU\":0,\"MR\":0,\"MF\":0,\"RR\":-24.99,\"RU\":0.89,\"RF\":-0.2},\"ValveBiped.Bip01_R_Finger02\":{\"MU\":0,\"MR\":0,\"MF\":0,\"RR\":-29.38,\"RU\":-6.34,\"RF\":1.66},\"ValveBiped.Bip01_L_UpperArm\":{\"MU\":0,\"MR\":0,\"MF\":0,\"RR\":32.35,\"RU\":-23.27,\"RF\":15.13},\"ValveBiped.Bip01_L_Forearm\":{\"MU\":0,\"MR\":0,\"MF\":0,\"RR\":9.37,\"RU\":-13.49,\"RF\":15.3},\"ValveBiped.Bip01_L_Hand\":{\"MU\":0,\"MR\":0,\"MF\":0,\"RR\":-32.23,\"RU\":15.05,\"RF\":4.98},\"ValveBiped.Bip01_L_Finger1\":{\"MU\":0,\"MR\":0,\"MF\":0,\"RR\":-15.67,\"RU\":-53.44,\"RF\":7.92},\"ValveBiped.Bip01_L_Finger11\":{\"MU\":0,\"MR\":0,\"MF\":0,\"RR\":-23.71,\"RU\":-68.07,\"RF\":16.14},\"ValveBiped.Bip01_L_Finger12\":{\"MU\":0,\"MR\":0,\"MF\":0,\"RR\":-23.6,\"RU\":-39.5,\"RF\":8.58},\"ValveBiped.Bip01_L_Finger2\":{\"MU\":0,\"MR\":0,\"MF\":0,\"RR\":-5.25,\"RU\":-59.86,\"RF\":3.02},\"ValveBiped.Bip01_L_Finger21\":{\"MU\":0,\"MR\":0,\"MF\":0,\"RR\":-8.36,\"RU\":-74.84,\"RF\":6.4},\"ValveBiped.Bip01_L_Finger22\":{\"MU\":0,\"MR\":0,\"MF\":0,\"RR\":-8.71,\"RU\":-44.33,\"RF\":3.55},\"ValveBiped.Bip01_L_Finger3\":{\"MU\":0,\"MR\":0,\"MF\":0,\"RR\":3.95,\"RU\":-61.93,\"RF\":-2.37},\"ValveBiped.Bip01_L_Finger31\":{\"MU\":0,\"MR\":0,\"MF\":0,\"RR\":5.62,\"RU\":-74.93,\"RF\":-4.31},\"ValveBiped.Bip01_L_Finger32\":{\"MU\":0,\"MR\":0,\"MF\":0,\"RR\":18.97,\"RU\":-41.61,\"RF\":-7.26},\"ValveBiped.Bip01_L_Finger4\":{\"MU\":0,\"MR\":0,\"MF\":0,\"RR\":15.29,\"RU\":-62.97,\"RF\":-9.4},\"ValveBiped.Bip01_L_Finger41\":{\"MU\":0,\"MR\":0,\"MF\":0,\"RR\":35.97,\"RU\":-71.35,\"RF\":-26.24},\"ValveBiped.Bip01_L_Finger42\":{\"MU\":0,\"MR\":0,\"MF\":0,\"RR\":45.0,\"RU\":0.58,\"RF\":0.24},\"ValveBiped.Bip01_L_Finger0\":{\"MU\":0,\"MR\":0,\"MF\":0,\"RR\":11.81,\"RU\":2.17,\"RF\":0.22},\"ValveBiped.Bip01_L_Finger01\":{\"MU\":0,\"MR\":0,\"MF\":0,\"RR\":24.98,\"RU\":0.99,\"RF\":0.22},\"ValveBiped.Bip01_L_Finger02\":{\"MU\":0,\"MR\":0,\"MF\":0,\"RR\":29.42,\"RU\":-6.18,\"RF\":-1.62}}}]}",
-											["AnimationType"] = "sequence",
-											["Interpolation"] = "linear",
-											["StopOnHide"] = true,
-										},
-										["children"] = {
-										},
-									},
 								},
 							},
-							[2] = {
+							[3] = {
 								["self"] = {
 									["ClassName"] = "group",
 									["UniqueID"] = "377253c827bbf8b1d392bde67ba17c0aeacd527d",
@@ -1591,7 +1588,7 @@
 									},
 								},
 							},
-							[3] = {
+							[4] = {
 								["self"] = {
 									["ClassName"] = "group",
 									["UniqueID"] = "c894ac8624260c380d77437c119008bf591fd7dd",
@@ -1620,7 +1617,7 @@
 											["Material"] = "https://raw.githubusercontent.com/EclipseMC/scp/main/mimic/textures/maul2_wood.png",
 											["ForceObjUrl"] = true,
 											["Bone"] = "right hand",
-											["Position"] = Vector(3.0, -1.0, 9.0),
+											["Position"] = Vector(3.0, -1.0, -4.0),
 											["Angles"] = Angle(-0.0, 157.5, -180.0),
 										},
 										["children"] = {
@@ -1700,19 +1697,6 @@
 											},
 										},
 									},
-									[3] = {
-										["self"] = {
-											["ClassName"] = "custom_animation",
-											["UniqueID"] = "12ba06da1907889de2a1a89944f50ce8832876a8",
-											["Name"] = "ready while walking",
-											["Data"] = "{\"Type\":\"posture\",\"Interpolation\":\"cosine\",\"TimeToArrive\":0.35,\"FrameData\":[{\"FrameRate\":1,\"BoneInfo\":{\"ValveBiped.Bip01_R_UpperArm\":{\"MU\":0,\"MR\":0,\"MF\":0,\"RR\":1.26,\"RU\":-10.73,\"RF\":79.53},\"ValveBiped.Bip01_R_Forearm\":{\"MU\":0,\"MR\":0,\"MF\":0,\"RR\":-55.6,\"RU\":3.43,\"RF\":70.92},\"ValveBiped.Bip01_R_Hand\":{\"MU\":0,\"MR\":0,\"MF\":0,\"RR\":-48.16,\"RU\":-33.79,\"RF\":-62.01},\"ValveBiped.Bip01_R_Finger1\":{\"MU\":0,\"MR\":0,\"MF\":0,\"RR\":12.62,\"RU\":-39.6,\"RF\":-4.56},\"ValveBiped.Bip01_R_Finger11\":{\"MU\":0,\"MR\":0,\"MF\":0,\"RR\":20.06,\"RU\":-49.6,\"RF\":-9.34},\"ValveBiped.Bip01_R_Finger12\":{\"MU\":0,\"MR\":0,\"MF\":0,\"RR\":18.55,\"RU\":-28.71,\"RF\":-4.79},\"ValveBiped.Bip01_R_Finger2\":{\"MU\":0,\"MR\":0,\"MF\":0,\"RR\":4.38,\"RU\":-44.83,\"RF\":-1.81},\"ValveBiped.Bip01_R_Finger21\":{\"MU\":0,\"MR\":0,\"MF\":0,\"RR\":7.48,\"RU\":-55.92,\"RF\":-3.98},\"ValveBiped.Bip01_R_Finger22\":{\"MU\":0,\"MR\":0,\"MF\":0,\"RR\":7.18,\"RU\":-33.07,\"RF\":-2.13},\"ValveBiped.Bip01_R_Finger3\":{\"MU\":0,\"MR\":0,\"MF\":0,\"RR\":-2.99,\"RU\":-46.43,\"RF\":1.28},\"ValveBiped.Bip01_R_Finger31\":{\"MU\":0,\"MR\":0,\"MF\":0,\"RR\":-4.31,\"RU\":-56.14,\"RF\":2.3},\"ValveBiped.Bip01_R_Finger32\":{\"MU\":0,\"MR\":0,\"MF\":0,\"RR\":-12.37,\"RU\":-31.65,\"RF\":3.52},\"ValveBiped.Bip01_R_Finger4\":{\"MU\":0,\"MR\":0,\"MF\":0,\"RR\":-12.3,\"RU\":-46.78,\"RF\":5.34},\"ValveBiped.Bip01_R_Finger41\":{\"MU\":0,\"MR\":0,\"MF\":0,\"RR\":-29.37,\"RU\":-50.39,\"RF\":14.06},\"ValveBiped.Bip01_R_Finger42\":{\"MU\":0,\"MR\":0,\"MF\":0,\"RR\":-33.75,\"RU\":-0.26,\"RF\":0.08},\"ValveBiped.Bip01_R_Finger0\":{\"MU\":0,\"MR\":0,\"MF\":0,\"RR\":-8.86,\"RU\":1.6,\"RF\":-0.12},\"ValveBiped.Bip01_R_Finger01\":{\"MU\":0,\"MR\":0,\"MF\":0,\"RR\":-18.74,\"RU\":0.65,\"RF\":-0.11},\"ValveBiped.Bip01_R_Finger02\":{\"MU\":0,\"MR\":0,\"MF\":0,\"RR\":-22.06,\"RU\":-4.56,\"RF\":0.89},\"ValveBiped.Bip01_L_UpperArm\":{\"MU\":0,\"MR\":0,\"MF\":0,\"RR\":17.38,\"RU\":-22.24,\"RF\":27.75},\"ValveBiped.Bip01_L_Forearm\":{\"MU\":0,\"MR\":0,\"MF\":0,\"RR\":-24.14,\"RU\":8.15,\"RF\":12.05},\"ValveBiped.Bip01_L_Hand\":{\"MU\":0,\"MR\":0,\"MF\":0,\"RR\":-43.51,\"RU\":7.93,\"RF\":3.62},\"ValveBiped.Bip01_L_Finger1\":{\"MU\":0,\"MR\":0,\"MF\":0,\"RR\":-12.56,\"RU\":-39.62,\"RF\":4.54},\"ValveBiped.Bip01_L_Finger11\":{\"MU\":0,\"MR\":0,\"MF\":0,\"RR\":-19.84,\"RU\":-49.67,\"RF\":9.26},\"ValveBiped.Bip01_L_Finger12\":{\"MU\":0,\"MR\":0,\"MF\":0,\"RR\":-18.33,\"RU\":-28.84,\"RF\":4.75},\"ValveBiped.Bip01_L_Finger2\":{\"MU\":0,\"MR\":0,\"MF\":0,\"RR\":-4.28,\"RU\":-44.84,\"RF\":1.77},\"ValveBiped.Bip01_L_Finger21\":{\"MU\":0,\"MR\":0,\"MF\":0,\"RR\":-7.19,\"RU\":-55.95,\"RF\":3.82},\"ValveBiped.Bip01_L_Finger22\":{\"MU\":0,\"MR\":0,\"MF\":0,\"RR\":-6.83,\"RU\":-33.13,\"RF\":2.03},\"ValveBiped.Bip01_L_Finger3\":{\"MU\":0,\"MR\":0,\"MF\":0,\"RR\":3.24,\"RU\":-46.41,\"RF\":-1.39},\"ValveBiped.Bip01_L_Finger31\":{\"MU\":0,\"MR\":0,\"MF\":0,\"RR\":4.84,\"RU\":-56.11,\"RF\":-2.58},\"ValveBiped.Bip01_L_Finger32\":{\"MU\":0,\"MR\":0,\"MF\":0,\"RR\":14.8,\"RU\":-30.69,\"RF\":-4.08},\"ValveBiped.Bip01_L_Finger4\":{\"MU\":0,\"MR\":0,\"MF\":0,\"RR\":12.6,\"RU\":-46.71,\"RF\":-5.46},\"ValveBiped.Bip01_L_Finger41\":{\"MU\":0,\"MR\":0,\"MF\":0,\"RR\":30.37,\"RU\":-49.91,\"RF\":-14.4},\"ValveBiped.Bip01_L_Finger42\":{\"MU\":0,\"MR\":0,\"MF\":0,\"RR\":33.75,\"RU\":0.39,\"RF\":0.12},\"ValveBiped.Bip01_L_Finger0\":{\"MU\":0,\"MR\":0,\"MF\":0,\"RR\":8.86,\"RU\":1.61,\"RF\":0.13},\"ValveBiped.Bip01_L_Finger01\":{\"MU\":0,\"MR\":0,\"MF\":0,\"RR\":18.74,\"RU\":0.72,\"RF\":0.12},\"ValveBiped.Bip01_L_Finger02\":{\"MU\":0,\"MR\":0,\"MF\":0,\"RR\":22.08,\"RU\":-4.44,\"RF\":-0.87}}}]}",
-											["AnimationType"] = "posture",
-											["Interpolation"] = "cosine",
-											["StopOnHide"] = true,
-										},
-										["children"] = {
-										},
-									},
 								},
 							},
 						},
@@ -1760,7 +1744,7 @@
 									["Material"] = "https://raw.githubusercontent.com/EclipseMC/scp/main/mimic/textures/maul2_wood.png",
 									["ForceObjUrl"] = true,
 									["Bone"] = "right hand",
-									["Position"] = Vector(3.0, -1.0, 9.0),
+									["Position"] = Vector(3.0, -1.0, -4.0),
 									["Angles"] = Angle(-0.0, 157.5, -180.0),
 								},
 								["children"] = {
@@ -1844,7 +1828,7 @@
 											["UniqueID"] = "2840ae2dd3f692c1476c6b316e8ea8ec727bb891",
 											["Name"] = "position animation",
 											["VariableName"] = "Position",
-											["Expression"] = "3.00+(5.97)*(clamp((timeex()-0.20000000000000007)/0.7,0,1)^2*(3-2*clamp((timeex()-0.20000000000000007)/0.7,0,1))), -1.00+(2.20)*(clamp((timeex()-0.20000000000000007)/0.7,0,1)^2*(3-2*clamp((timeex()-0.20000000000000007)/0.7,0,1))), 9.00+(14.99)*(clamp((timeex()-0.20000000000000007)/0.7,0,1)^2*(3-2*clamp((timeex()-0.20000000000000007)/0.7,0,1)))",
+											["Expression"] = "3.00+(5.97)*(clamp((timeex()-0.20000000000000007)/0.7,0,1)^2*(3-2*clamp((timeex()-0.20000000000000007)/0.7,0,1))), -1.00+(2.20)*(clamp((timeex()-0.20000000000000007)/0.7,0,1)^2*(3-2*clamp((timeex()-0.20000000000000007)/0.7,0,1))), -4.00+(27.99)*(clamp((timeex()-0.20000000000000007)/0.7,0,1)^2*(3-2*clamp((timeex()-0.20000000000000007)/0.7,0,1)))",
 										},
 										["children"] = {
 										},

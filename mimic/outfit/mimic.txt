@@ -36,6 +36,20 @@
 			[3] = {
 				["self"] = {
 					["ClassName"] = "event",
+					["UniqueID"] = "d278bdd3b64eae5b8bd94ebfe9a7cff3852fb80c",
+					["Name"] = "auto: dead",
+					["Event"] = "owner_alive",
+					["Operator"] = "equal",
+					["Arguments"] = "",
+					["Invert"] = true,
+					["AffectChildrenOnly"] = false,
+				},
+				["children"] = {
+				},
+			},
+			[4] = {
+				["self"] = {
+					["ClassName"] = "event",
 					["UniqueID"] = "0fc6b994c545a3ff792f013680a6d7c9196a3860",
 					["Name"] = "wheel: mimic_disable",
 					["Event"] = "command",
@@ -47,7 +61,7 @@
 				["children"] = {
 				},
 			},
-			[4] = {
+			[5] = {
 				["self"] = {
 					["ClassName"] = "group",
 					["UniqueID"] = "5268210cc6ab0ffc8ed357a8aeb5a3f976a6a72f",
@@ -345,7 +359,7 @@
 					},
 				},
 			},
-			[5] = {
+			[6] = {
 				["self"] = {
 					["ClassName"] = "group",
 					["UniqueID"] = "387b815884bee45084ba3c8851bebf13b81f2fc3",
@@ -581,7 +595,7 @@
 					},
 				},
 			},
-			[6] = {
+			[7] = {
 				["self"] = {
 					["ClassName"] = "group",
 					["UniqueID"] = "18e0a1436a0e930a3846b8245b92bbae95234187",
@@ -656,7 +670,7 @@
 					},
 				},
 			},
-			[7] = {
+			[8] = {
 				["self"] = {
 					["ClassName"] = "group",
 					["UniqueID"] = "62cb2808746e7fbe0e3c885a1f2aa902dddb3d4d",
@@ -717,7 +731,7 @@
 					},
 				},
 			},
-			[8] = {
+			[9] = {
 				["self"] = {
 					["ClassName"] = "group",
 					["UniqueID"] = "d6b3550bccbd565daea1cd9bbda740447fb68a85",
@@ -779,7 +793,7 @@
 					},
 				},
 			},
-			[9] = {
+			[10] = {
 				["self"] = {
 					["ClassName"] = "group",
 					["UniqueID"] = "fc888df41ce6065738a60fa8701e952f574171ad",
@@ -850,7 +864,7 @@
 					},
 				},
 			},
-			[10] = {
+			[11] = {
 				["self"] = {
 					["ClassName"] = "group",
 					["UniqueID"] = "4472d8f2d6ffc750684e34a517b3dcbb7a8f8f63",
@@ -973,7 +987,7 @@
 					},
 				},
 			},
-			[11] = {
+			[12] = {
 				["self"] = {
 					["ClassName"] = "group",
 					["UniqueID"] = "edb04d2f72afbd0cb75641febdf049facf151869",

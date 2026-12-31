@@ -33,6 +33,19 @@
 			},
 			[3] = {
 				["self"] = {
+					["ClassName"] = "event",
+					["UniqueID"] = "c5c3f591da29b263eea8b7c61715a1348879c812",
+					["Name"] = "auto: dead",
+					["Event"] = "owner_alive",
+					["Operator"] = "equal",
+					["Arguments"] = "",
+					["Invert"] = true,
+				},
+				["children"] = {
+				},
+			},
+			[4] = {
+				["self"] = {
 					["ClassName"] = "group",
 					["UniqueID"] = "cd6ae938950f90e4e4251bb499bc652571f4d1b7",
 					["Name"] = "HELD",

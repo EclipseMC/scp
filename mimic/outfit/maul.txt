@@ -33,6 +33,19 @@
 			},
 			[3] = {
 				["self"] = {
+					["ClassName"] = "event",
+					["UniqueID"] = "46835528ba2671178cb1d136ac8a8c6583258b6f",
+					["Name"] = "auto: dead",
+					["Event"] = "owner_alive",
+					["Operator"] = "equal",
+					["Arguments"] = "",
+					["Invert"] = true,
+				},
+				["children"] = {
+				},
+			},
+			[4] = {
+				["self"] = {
 					["ClassName"] = "group",
 					["UniqueID"] = "f57860acd825b3aef14a74bb680ad1a4fa706a88",
 					["Name"] = "DRAWN",
@@ -1601,7 +1614,7 @@
 					},
 				},
 			},
-			[4] = {
+			[5] = {
 				["self"] = {
 					["ClassName"] = "group",
 					["UniqueID"] = "1f166a18f331dd3c9ef857647c3d4605e60f9a74",

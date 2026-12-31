@@ -850,5 +850,1228 @@
 					},
 				},
 			},
+			[10] = {
+				["self"] = {
+					["ClassName"] = "group",
+					["UniqueID"] = "4472d8f2d6ffc750684e34a517b3dcbb7a8f8f63",
+					["Name"] = "ACTION token flip",
+				},
+				["children"] = {
+					[1] = {
+						["self"] = {
+							["ClassName"] = "event",
+							["UniqueID"] = "682e2b645c47679406f7c9826500d787aab82328",
+							["Name"] = "wheel: mimic_token",
+							["Event"] = "command",
+							["Operator"] = "equal",
+							["Arguments"] = "mimic_token@@4.5@@0",
+							["Invert"] = true,
+							["AffectChildrenOnly"] = false,
+						},
+						["children"] = {
+						},
+					},
+					[2] = {
+						["self"] = {
+							["ClassName"] = "animation",
+							["UniqueID"] = "338b16344463c9f252439af00cdb181d08a25242",
+							["Name"] = "holding stance",
+							["WeaponHoldType"] = "slam",
+						},
+						["children"] = {
+						},
+					},
+					[3] = {
+						["self"] = {
+							["ClassName"] = "sound2",
+							["UniqueID"] = "f4f21609c5776990f21dbe4aac221247d39207bf",
+							["Name"] = "token flip sound",
+							["Path"] = "https://raw.githubusercontent.com/EclipseMC/scp/main/mimic/sounds/token_ting.ogg",
+							["Volume"] = 0.5,
+							["Radius"] = 300,
+							["StopOnHide"] = true,
+						},
+						["children"] = {
+						},
+					},
+					[4] = {
+						["self"] = {
+							["ClassName"] = "model2",
+							["UniqueID"] = "bae7b9dbf71bf365d27fb5c702034de71a4654b6",
+							["Name"] = "token flip position",
+							["Model"] = "https://raw.githubusercontent.com/EclipseMC/scp/main/mimic/models/token_plain.obj",
+							["Material"] = "https://raw.githubusercontent.com/EclipseMC/scp/main/mimic/textures/token_rim.png",
+							["ForceObjUrl"] = true,
+							["Bone"] = "spine 4",
+							["Position"] = Vector(-5.873, 13.031, -10.038),
+							["Angles"] = Angle(-7.344, 68.87, 87.516),
+							["Alpha"] = 0,
+						},
+						["children"] = {
+							[1] = {
+								["self"] = {
+									["ClassName"] = "model2",
+									["UniqueID"] = "5b6682cd9fd1ef5ace7f600095877ffd7ad38cb8",
+									["Name"] = "coin edge",
+									["Model"] = "https://raw.githubusercontent.com/EclipseMC/scp/main/mimic/models/token_rim.obj",
+									["Material"] = "https://raw.githubusercontent.com/EclipseMC/scp/main/mimic/textures/token_rim.png",
+									["ForceObjUrl"] = true,
+									["NoLighting"] = true,
+								},
+								["children"] = {
+									[1] = {
+										["self"] = {
+											["ClassName"] = "model2",
+											["UniqueID"] = "5e62b7cea54cb889239c6923cb39a495323722a9",
+											["Name"] = "plain face",
+											["Model"] = "https://raw.githubusercontent.com/EclipseMC/scp/main/mimic/models/token_plain.obj",
+											["Material"] = "https://raw.githubusercontent.com/EclipseMC/scp/main/mimic/textures/token_plain.png",
+											["ForceObjUrl"] = true,
+											["NoLighting"] = true,
+										},
+										["children"] = {
+										},
+									},
+									[2] = {
+										["self"] = {
+											["ClassName"] = "model2",
+											["UniqueID"] = "1e010f96b0421b2b4f4a1b5268f22474ac762ca9",
+											["Name"] = "emblem face",
+											["Model"] = "https://raw.githubusercontent.com/EclipseMC/scp/main/mimic/models/token_emblem.obj",
+											["Material"] = "https://raw.githubusercontent.com/EclipseMC/scp/main/mimic/textures/token_emblem.png",
+											["ForceObjUrl"] = true,
+											["NoLighting"] = true,
+										},
+										["children"] = {
+										},
+									},
+									[3] = {
+										["self"] = {
+											["ClassName"] = "proxy",
+											["UniqueID"] = "f41acaa1084eafc5ac0aad37bd5e33c463ca1051",
+											["Name"] = "position animation",
+											["VariableName"] = "Position",
+											["Expression"] = "clamp((timeex()-2.0)/0.5,0,1), 0, 80*clamp((timeex()-0.6)/1.0,0,1)*(1-clamp((timeex()-0.6)/1.0,0,1))+9*clamp((timeex()-2.0)/0.5,0,1)",
+										},
+										["children"] = {
+										},
+									},
+									[4] = {
+										["self"] = {
+											["ClassName"] = "proxy",
+											["UniqueID"] = "d8dfc76ffa35e90bd8f06e16dd67e45df545203c",
+											["Name"] = "angles animation",
+											["VariableName"] = "Angles",
+											["Expression"] = "900*clamp((timeex()-0.6)/1.0,0,1)+90*clamp((timeex()-2.0)/0.5,0,1), 0, 0",
+										},
+										["children"] = {
+										},
+									},
+								},
+							},
+						},
+					},
+				},
+			},
+			[11] = {
+				["self"] = {
+					["ClassName"] = "group",
+					["UniqueID"] = "edb04d2f72afbd0cb75641febdf049facf151869",
+					["Name"] = "ACTION burn the evidence",
+				},
+				["children"] = {
+					[1] = {
+						["self"] = {
+							["ClassName"] = "event",
+							["UniqueID"] = "46bb2110d31f9668eb11573e51f4af390e79ead3",
+							["Name"] = "wheel: mimic_burn",
+							["Event"] = "command",
+							["Operator"] = "equal",
+							["Arguments"] = "mimic_burn@@5.5@@0",
+							["Invert"] = true,
+							["AffectChildrenOnly"] = false,
+						},
+						["children"] = {
+						},
+					},
+					[2] = {
+						["self"] = {
+							["ClassName"] = "animation",
+							["UniqueID"] = "254668538bb5244babd752f71cccdfea675a1127",
+							["Name"] = "holding stance",
+							["WeaponHoldType"] = "revolver",
+						},
+						["children"] = {
+						},
+					},
+					[3] = {
+						["self"] = {
+							["ClassName"] = "sound2",
+							["UniqueID"] = "abf76788c40b96e8f8166d83f0dac0dfa94c66d0",
+							["Name"] = "burn the evidence sound",
+							["Path"] = "https://raw.githubusercontent.com/EclipseMC/scp/main/mimic/sounds/note_burn.ogg",
+							["Volume"] = 0.5,
+							["Radius"] = 300,
+							["StopOnHide"] = true,
+						},
+						["children"] = {
+						},
+					},
+					[4] = {
+						["self"] = {
+							["ClassName"] = "model2",
+							["UniqueID"] = "85df01e8896b38a888e5f55b334b4db7ddaf413f",
+							["Name"] = "burn the evidence position",
+							["Model"] = "https://raw.githubusercontent.com/EclipseMC/scp/main/mimic/models/token_plain.obj",
+							["Material"] = "https://raw.githubusercontent.com/EclipseMC/scp/main/mimic/textures/token_rim.png",
+							["ForceObjUrl"] = true,
+							["Bone"] = "spine 4",
+							["Position"] = Vector(15.804, 21.178, -9.341),
+							["Angles"] = Angle(21.548, 55.059, 85.274),
+							["Alpha"] = 0,
+						},
+						["children"] = {
+							[1] = {
+								["self"] = {
+									["ClassName"] = "model2",
+									["UniqueID"] = "3b55cd400c46a9ae86d1ba184b662dc14b3082ed",
+									["Name"] = "note strip 1",
+									["Model"] = "https://raw.githubusercontent.com/EclipseMC/scp/main/mimic/models/note_0.obj",
+									["Material"] = "https://raw.githubusercontent.com/EclipseMC/scp/main/mimic/textures/note.png",
+									["ForceObjUrl"] = true,
+									["Alpha"] = 0,
+									["NoLighting"] = true,
+								},
+								["children"] = {
+									[1] = {
+										["self"] = {
+											["ClassName"] = "proxy",
+											["UniqueID"] = "9eee25489ea0d806f0884ba16994da8363692302",
+											["Name"] = "alpha animation",
+											["VariableName"] = "Alpha",
+											["Expression"] = "clamp((timeex()-0)/0.4,0,1)*(1-clamp((timeex()-2.0)/0.26,0,1))",
+										},
+										["children"] = {
+										},
+									},
+								},
+							},
+							[2] = {
+								["self"] = {
+									["ClassName"] = "model2",
+									["UniqueID"] = "a4f709ec46debdb7a6d793c58d2d178df1875ef0",
+									["Name"] = "note strip 2",
+									["Model"] = "https://raw.githubusercontent.com/EclipseMC/scp/main/mimic/models/note_1.obj",
+									["Material"] = "https://raw.githubusercontent.com/EclipseMC/scp/main/mimic/textures/note.png",
+									["ForceObjUrl"] = true,
+									["Alpha"] = 0,
+									["NoLighting"] = true,
+								},
+								["children"] = {
+									[1] = {
+										["self"] = {
+											["ClassName"] = "proxy",
+											["UniqueID"] = "a6b433327ae9f48848daf02706f379d0ef1ae848",
+											["Name"] = "alpha animation",
+											["VariableName"] = "Alpha",
+											["Expression"] = "clamp((timeex()-0)/0.4,0,1)*(1-clamp((timeex()-2.26)/0.26,0,1))",
+										},
+										["children"] = {
+										},
+									},
+								},
+							},
+							[3] = {
+								["self"] = {
+									["ClassName"] = "model2",
+									["UniqueID"] = "8b496d96152f6e5cd01f8a9f2046943542db816d",
+									["Name"] = "note strip 3",
+									["Model"] = "https://raw.githubusercontent.com/EclipseMC/scp/main/mimic/models/note_2.obj",
+									["Material"] = "https://raw.githubusercontent.com/EclipseMC/scp/main/mimic/textures/note.png",
+									["ForceObjUrl"] = true,
+									["Alpha"] = 0,
+									["NoLighting"] = true,
+								},
+								["children"] = {
+									[1] = {
+										["self"] = {
+											["ClassName"] = "proxy",
+											["UniqueID"] = "92c69fed9e3046f423ee59173787312dc79a8fd6",
+											["Name"] = "alpha animation",
+											["VariableName"] = "Alpha",
+											["Expression"] = "clamp((timeex()-0)/0.4,0,1)*(1-clamp((timeex()-2.52)/0.26,0,1))",
+										},
+										["children"] = {
+										},
+									},
+								},
+							},
+							[4] = {
+								["self"] = {
+									["ClassName"] = "model2",
+									["UniqueID"] = "91e222fec90c99a1a02923cac1c8d512d27a4604",
+									["Name"] = "note strip 4",
+									["Model"] = "https://raw.githubusercontent.com/EclipseMC/scp/main/mimic/models/note_3.obj",
+									["Material"] = "https://raw.githubusercontent.com/EclipseMC/scp/main/mimic/textures/note.png",
+									["ForceObjUrl"] = true,
+									["Alpha"] = 0,
+									["NoLighting"] = true,
+								},
+								["children"] = {
+									[1] = {
+										["self"] = {
+											["ClassName"] = "proxy",
+											["UniqueID"] = "1c2791de0684f818eda2eb7b1beabeacaceec2d3",
+											["Name"] = "alpha animation",
+											["VariableName"] = "Alpha",
+											["Expression"] = "clamp((timeex()-0)/0.4,0,1)*(1-clamp((timeex()-2.78)/0.26,0,1))",
+										},
+										["children"] = {
+										},
+									},
+								},
+							},
+							[5] = {
+								["self"] = {
+									["ClassName"] = "model2",
+									["UniqueID"] = "315b098884bc8966be1bbd1733bb7988e99a96c1",
+									["Name"] = "note strip 5",
+									["Model"] = "https://raw.githubusercontent.com/EclipseMC/scp/main/mimic/models/note_4.obj",
+									["Material"] = "https://raw.githubusercontent.com/EclipseMC/scp/main/mimic/textures/note.png",
+									["ForceObjUrl"] = true,
+									["Alpha"] = 0,
+									["NoLighting"] = true,
+								},
+								["children"] = {
+									[1] = {
+										["self"] = {
+											["ClassName"] = "proxy",
+											["UniqueID"] = "67a198a36a7845d77e868452108c0e3fba438604",
+											["Name"] = "alpha animation",
+											["VariableName"] = "Alpha",
+											["Expression"] = "clamp((timeex()-0)/0.4,0,1)*(1-clamp((timeex()-3.04)/0.26,0,1))",
+										},
+										["children"] = {
+										},
+									},
+								},
+							},
+							[6] = {
+								["self"] = {
+									["ClassName"] = "model2",
+									["UniqueID"] = "f73118b635a584c40b392e5bc1cd2fe2b08969dd",
+									["Name"] = "note strip 6",
+									["Model"] = "https://raw.githubusercontent.com/EclipseMC/scp/main/mimic/models/note_5.obj",
+									["Material"] = "https://raw.githubusercontent.com/EclipseMC/scp/main/mimic/textures/note.png",
+									["ForceObjUrl"] = true,
+									["Alpha"] = 0,
+									["NoLighting"] = true,
+								},
+								["children"] = {
+									[1] = {
+										["self"] = {
+											["ClassName"] = "proxy",
+											["UniqueID"] = "c72075ac3d9eb5ae753abf805b62e4ddd869053e",
+											["Name"] = "alpha animation",
+											["VariableName"] = "Alpha",
+											["Expression"] = "clamp((timeex()-0)/0.4,0,1)*(1-clamp((timeex()-3.3)/0.26,0,1))",
+										},
+										["children"] = {
+										},
+									},
+								},
+							},
+							[7] = {
+								["self"] = {
+									["ClassName"] = "model2",
+									["UniqueID"] = "799de4a5f46625abf547def3c81d178d8363a772",
+									["Name"] = "note strip 7",
+									["Model"] = "https://raw.githubusercontent.com/EclipseMC/scp/main/mimic/models/note_6.obj",
+									["Material"] = "https://raw.githubusercontent.com/EclipseMC/scp/main/mimic/textures/note.png",
+									["ForceObjUrl"] = true,
+									["Alpha"] = 0,
+									["NoLighting"] = true,
+								},
+								["children"] = {
+									[1] = {
+										["self"] = {
+											["ClassName"] = "proxy",
+											["UniqueID"] = "cc4231410bb07b59e24abf19ec44e29125b735eb",
+											["Name"] = "alpha animation",
+											["VariableName"] = "Alpha",
+											["Expression"] = "clamp((timeex()-0)/0.4,0,1)*(1-clamp((timeex()-3.56)/0.26,0,1))",
+										},
+										["children"] = {
+										},
+									},
+								},
+							},
+							[8] = {
+								["self"] = {
+									["ClassName"] = "model2",
+									["UniqueID"] = "dd1dd07038c17c92ebcfb039bed79fa231305684",
+									["Name"] = "note strip 8",
+									["Model"] = "https://raw.githubusercontent.com/EclipseMC/scp/main/mimic/models/note_7.obj",
+									["Material"] = "https://raw.githubusercontent.com/EclipseMC/scp/main/mimic/textures/note.png",
+									["ForceObjUrl"] = true,
+									["Alpha"] = 0,
+									["NoLighting"] = true,
+								},
+								["children"] = {
+									[1] = {
+										["self"] = {
+											["ClassName"] = "proxy",
+											["UniqueID"] = "4f3fe8c7fe022665f43d80b133f5a098e426b747",
+											["Name"] = "alpha animation",
+											["VariableName"] = "Alpha",
+											["Expression"] = "clamp((timeex()-0)/0.4,0,1)*(1-clamp((timeex()-3.82)/0.26,0,1))",
+										},
+										["children"] = {
+										},
+									},
+								},
+							},
+							[9] = {
+								["self"] = {
+									["ClassName"] = "model2",
+									["UniqueID"] = "775207e1c7dad752c34ea4f896c5536b772eb5ad",
+									["Name"] = "note strip 9",
+									["Model"] = "https://raw.githubusercontent.com/EclipseMC/scp/main/mimic/models/note_8.obj",
+									["Material"] = "https://raw.githubusercontent.com/EclipseMC/scp/main/mimic/textures/note.png",
+									["ForceObjUrl"] = true,
+									["Alpha"] = 0,
+									["NoLighting"] = true,
+								},
+								["children"] = {
+									[1] = {
+										["self"] = {
+											["ClassName"] = "proxy",
+											["UniqueID"] = "fe93f23a50f8ebc9f2152da9a6c3ff65ad0da1ed",
+											["Name"] = "alpha animation",
+											["VariableName"] = "Alpha",
+											["Expression"] = "clamp((timeex()-0)/0.4,0,1)*(1-clamp((timeex()-4.08)/0.26,0,1))",
+										},
+										["children"] = {
+										},
+									},
+								},
+							},
+							[10] = {
+								["self"] = {
+									["ClassName"] = "model2",
+									["UniqueID"] = "496685e6b9acca317be657c28b8267888bca6a05",
+									["Name"] = "note strip 10",
+									["Model"] = "https://raw.githubusercontent.com/EclipseMC/scp/main/mimic/models/note_9.obj",
+									["Material"] = "https://raw.githubusercontent.com/EclipseMC/scp/main/mimic/textures/note.png",
+									["ForceObjUrl"] = true,
+									["Alpha"] = 0,
+									["NoLighting"] = true,
+								},
+								["children"] = {
+									[1] = {
+										["self"] = {
+											["ClassName"] = "proxy",
+											["UniqueID"] = "4d9dc5041726e1cb022737001e759257618396d0",
+											["Name"] = "alpha animation",
+											["VariableName"] = "Alpha",
+											["Expression"] = "clamp((timeex()-0)/0.4,0,1)*(1-clamp((timeex()-4.34)/0.26,0,1))",
+										},
+										["children"] = {
+										},
+									},
+								},
+							},
+							[11] = {
+								["self"] = {
+									["ClassName"] = "model2",
+									["UniqueID"] = "a7e0814ea2df18d9649e8586a60b4675716881eb",
+									["Name"] = "burning edge",
+									["Model"] = "https://raw.githubusercontent.com/EclipseMC/scp/main/mimic/models/note_edge.obj",
+									["Material"] = "https://raw.githubusercontent.com/EclipseMC/scp/main/mimic/textures/note_ember.png",
+									["ForceObjUrl"] = true,
+									["Alpha"] = 0,
+									["NoLighting"] = true,
+								},
+								["children"] = {
+									[1] = {
+										["self"] = {
+											["ClassName"] = "proxy",
+											["UniqueID"] = "b3f7f501edf5432c60629966824739841770c063",
+											["Name"] = "position animation",
+											["VariableName"] = "Position",
+											["Expression"] = "0, 0, -5.5+11*clamp((timeex()-2.0)/2.6,0,1)",
+										},
+										["children"] = {
+										},
+									},
+									[2] = {
+										["self"] = {
+											["ClassName"] = "proxy",
+											["UniqueID"] = "992623906bd5b445696ad8ae561c75f5db8be3aa",
+											["Name"] = "alpha animation",
+											["VariableName"] = "Alpha",
+											["Expression"] = "clamp((timeex()-2.0)/0.1,0,1)*(1-clamp((timeex()-4.55)/0.2,0,1))",
+										},
+										["children"] = {
+										},
+									},
+								},
+							},
+							[12] = {
+								["self"] = {
+									["ClassName"] = "model2",
+									["UniqueID"] = "276626bca7972f3769e95b46862b571aacdd0ea4",
+									["Name"] = "ash 1",
+									["Model"] = "https://raw.githubusercontent.com/EclipseMC/scp/main/mimic/models/note_flake.obj",
+									["Material"] = "https://raw.githubusercontent.com/EclipseMC/scp/main/mimic/textures/note_ember.png",
+									["ForceObjUrl"] = true,
+									["Alpha"] = 0,
+									["NoLighting"] = true,
+								},
+								["children"] = {
+									[1] = {
+										["self"] = {
+											["ClassName"] = "proxy",
+											["UniqueID"] = "97f2efe7035c2d8f9118388698f8ac226452249f",
+											["Name"] = "position animation",
+											["VariableName"] = "Position",
+											["Expression"] = "-3.1*clamp((timeex()-2.1)/1.4,0,1), 2.48+-1.21*clamp((timeex()-2.1)/1.4,0,1), -5.08+4*clamp((timeex()-2.1)/1.4,0,1)-13*clamp((timeex()-2.1)/1.4,0,1)*clamp((timeex()-2.1)/1.4,0,1)",
+										},
+										["children"] = {
+										},
+									},
+									[2] = {
+										["self"] = {
+											["ClassName"] = "proxy",
+											["UniqueID"] = "33cf7cf14056d4cfcecb4178b303e5b5b967ca6a",
+											["Name"] = "angles animation",
+											["VariableName"] = "Angles",
+											["Expression"] = "clamp((timeex()-2.1)/1.4,0,1)*140, clamp((timeex()-2.1)/1.4,0,1)*60, clamp((timeex()-2.1)/1.4,0,1)*220",
+										},
+										["children"] = {
+										},
+									},
+									[3] = {
+										["self"] = {
+											["ClassName"] = "proxy",
+											["UniqueID"] = "ef82b770f503c808faf235dad8aa2ca5a06adeb8",
+											["Name"] = "alpha animation",
+											["VariableName"] = "Alpha",
+											["Expression"] = "clamp((timeex()-2.1)/0.05,0,1)*(1-clamp((timeex()-2.1)/1.4,0,1))",
+										},
+										["children"] = {
+										},
+									},
+								},
+							},
+							[13] = {
+								["self"] = {
+									["ClassName"] = "model2",
+									["UniqueID"] = "29d265812a41e55c69ac4b7a150757a7672e6e72",
+									["Name"] = "ash 2",
+									["Model"] = "https://raw.githubusercontent.com/EclipseMC/scp/main/mimic/models/note_flake.obj",
+									["Material"] = "https://raw.githubusercontent.com/EclipseMC/scp/main/mimic/textures/note_ash.png",
+									["ForceObjUrl"] = true,
+									["Alpha"] = 0,
+									["NoLighting"] = true,
+								},
+								["children"] = {
+									[1] = {
+										["self"] = {
+											["ClassName"] = "proxy",
+											["UniqueID"] = "6f5eb157fe8e987634e3dd640a12fdca0b7977f2",
+											["Name"] = "position animation",
+											["VariableName"] = "Position",
+											["Expression"] = "-1.81*clamp((timeex()-2.26)/1.4,0,1), 0.21+2.18*clamp((timeex()-2.26)/1.4,0,1), -4.4+4*clamp((timeex()-2.26)/1.4,0,1)-13*clamp((timeex()-2.26)/1.4,0,1)*clamp((timeex()-2.26)/1.4,0,1)",
+										},
+										["children"] = {
+										},
+									},
+									[2] = {
+										["self"] = {
+											["ClassName"] = "proxy",
+											["UniqueID"] = "1fcd8b71977cf7eca55bf5a93e50a5865fb5372d",
+											["Name"] = "angles animation",
+											["VariableName"] = "Angles",
+											["Expression"] = "clamp((timeex()-2.26)/1.4,0,1)*151, clamp((timeex()-2.26)/1.4,0,1)*53, clamp((timeex()-2.26)/1.4,0,1)*220",
+										},
+										["children"] = {
+										},
+									},
+									[3] = {
+										["self"] = {
+											["ClassName"] = "proxy",
+											["UniqueID"] = "28529ddca69f74e9184cac940a60465f83ce01bd",
+											["Name"] = "alpha animation",
+											["VariableName"] = "Alpha",
+											["Expression"] = "clamp((timeex()-2.26)/0.05,0,1)*(1-clamp((timeex()-2.26)/1.4,0,1))",
+										},
+										["children"] = {
+										},
+									},
+								},
+							},
+							[14] = {
+								["self"] = {
+									["ClassName"] = "model2",
+									["UniqueID"] = "ae6ddce80da8d5a0293dbded78df4085192f2c12",
+									["Name"] = "ash 3",
+									["Model"] = "https://raw.githubusercontent.com/EclipseMC/scp/main/mimic/models/note_flake.obj",
+									["Material"] = "https://raw.githubusercontent.com/EclipseMC/scp/main/mimic/textures/note_ash.png",
+									["ForceObjUrl"] = true,
+									["Alpha"] = 0,
+									["NoLighting"] = true,
+								},
+								["children"] = {
+									[1] = {
+										["self"] = {
+											["ClassName"] = "proxy",
+											["UniqueID"] = "1a2e11172744d59db0a9e73e153a3c4c87089d93",
+											["Name"] = "position animation",
+											["VariableName"] = "Position",
+											["Expression"] = "-2.54*clamp((timeex()-2.42)/1.4,0,1), 3.48+-1.62*clamp((timeex()-2.42)/1.4,0,1), -3.72+4*clamp((timeex()-2.42)/1.4,0,1)-13*clamp((timeex()-2.42)/1.4,0,1)*clamp((timeex()-2.42)/1.4,0,1)",
+										},
+										["children"] = {
+										},
+									},
+									[2] = {
+										["self"] = {
+											["ClassName"] = "proxy",
+											["UniqueID"] = "6eb3e7f4cbb48d7dc92f9a7717a30ab41aa76fdc",
+											["Name"] = "angles animation",
+											["VariableName"] = "Angles",
+											["Expression"] = "clamp((timeex()-2.42)/1.4,0,1)*162, clamp((timeex()-2.42)/1.4,0,1)*46, clamp((timeex()-2.42)/1.4,0,1)*220",
+										},
+										["children"] = {
+										},
+									},
+									[3] = {
+										["self"] = {
+											["ClassName"] = "proxy",
+											["UniqueID"] = "fffa02dc04dff7b4cc0a5e8516932c47a9ca634e",
+											["Name"] = "alpha animation",
+											["VariableName"] = "Alpha",
+											["Expression"] = "clamp((timeex()-2.42)/0.05,0,1)*(1-clamp((timeex()-2.42)/1.4,0,1))",
+										},
+										["children"] = {
+										},
+									},
+								},
+							},
+							[15] = {
+								["self"] = {
+									["ClassName"] = "model2",
+									["UniqueID"] = "3da200c47bff8ae3a40a98ccfe64371a6199e25d",
+									["Name"] = "ash 4",
+									["Model"] = "https://raw.githubusercontent.com/EclipseMC/scp/main/mimic/models/note_flake.obj",
+									["Material"] = "https://raw.githubusercontent.com/EclipseMC/scp/main/mimic/textures/note_ember.png",
+									["ForceObjUrl"] = true,
+									["Alpha"] = 0,
+									["NoLighting"] = true,
+								},
+								["children"] = {
+									[1] = {
+										["self"] = {
+											["ClassName"] = "proxy",
+											["UniqueID"] = "9d90bd94e334924cf9dff0f8cc9e06fb7d6d351f",
+											["Name"] = "position animation",
+											["VariableName"] = "Position",
+											["Expression"] = "-1.9*clamp((timeex()-2.58)/1.4,0,1), -2.32+2.91*clamp((timeex()-2.58)/1.4,0,1), -3.05+4*clamp((timeex()-2.58)/1.4,0,1)-13*clamp((timeex()-2.58)/1.4,0,1)*clamp((timeex()-2.58)/1.4,0,1)",
+										},
+										["children"] = {
+										},
+									},
+									[2] = {
+										["self"] = {
+											["ClassName"] = "proxy",
+											["UniqueID"] = "eb646f3ec84fbbd568d17eecf838fd61fb666adf",
+											["Name"] = "angles animation",
+											["VariableName"] = "Angles",
+											["Expression"] = "clamp((timeex()-2.58)/1.4,0,1)*173, clamp((timeex()-2.58)/1.4,0,1)*39, clamp((timeex()-2.58)/1.4,0,1)*220",
+										},
+										["children"] = {
+										},
+									},
+									[3] = {
+										["self"] = {
+											["ClassName"] = "proxy",
+											["UniqueID"] = "df6433f1d27e38dd22ffe067fa954e9a28098808",
+											["Name"] = "alpha animation",
+											["VariableName"] = "Alpha",
+											["Expression"] = "clamp((timeex()-2.58)/0.05,0,1)*(1-clamp((timeex()-2.58)/1.4,0,1))",
+										},
+										["children"] = {
+										},
+									},
+								},
+							},
+							[16] = {
+								["self"] = {
+									["ClassName"] = "model2",
+									["UniqueID"] = "385ebcb628ec5697c9406416e87b124d364e9edb",
+									["Name"] = "ash 5",
+									["Model"] = "https://raw.githubusercontent.com/EclipseMC/scp/main/mimic/models/note_flake.obj",
+									["Material"] = "https://raw.githubusercontent.com/EclipseMC/scp/main/mimic/textures/note_ash.png",
+									["ForceObjUrl"] = true,
+									["Alpha"] = 0,
+									["NoLighting"] = true,
+								},
+								["children"] = {
+									[1] = {
+										["self"] = {
+											["ClassName"] = "proxy",
+											["UniqueID"] = "51f52f490fef40c9597d229991fe5026b9e82e53",
+											["Name"] = "position animation",
+											["VariableName"] = "Position",
+											["Expression"] = "-1.0*clamp((timeex()-2.74)/1.4,0,1), 3.16+-1.02*clamp((timeex()-2.74)/1.4,0,1), -2.37+4*clamp((timeex()-2.74)/1.4,0,1)-13*clamp((timeex()-2.74)/1.4,0,1)*clamp((timeex()-2.74)/1.4,0,1)",
+										},
+										["children"] = {
+										},
+									},
+									[2] = {
+										["self"] = {
+											["ClassName"] = "proxy",
+											["UniqueID"] = "4a07047e0e45b7034bfdfd0d7b5214c907a17780",
+											["Name"] = "angles animation",
+											["VariableName"] = "Angles",
+											["Expression"] = "clamp((timeex()-2.74)/1.4,0,1)*184, clamp((timeex()-2.74)/1.4,0,1)*32, clamp((timeex()-2.74)/1.4,0,1)*220",
+										},
+										["children"] = {
+										},
+									},
+									[3] = {
+										["self"] = {
+											["ClassName"] = "proxy",
+											["UniqueID"] = "faa5d6f607dd9de6b0db213f93e0eba5cf656254",
+											["Name"] = "alpha animation",
+											["VariableName"] = "Alpha",
+											["Expression"] = "clamp((timeex()-2.74)/0.05,0,1)*(1-clamp((timeex()-2.74)/1.4,0,1))",
+										},
+										["children"] = {
+										},
+									},
+								},
+							},
+							[17] = {
+								["self"] = {
+									["ClassName"] = "model2",
+									["UniqueID"] = "7e64837937ccddf8036b2fdc39d885831f00577d",
+									["Name"] = "ash 6",
+									["Model"] = "https://raw.githubusercontent.com/EclipseMC/scp/main/mimic/models/note_flake.obj",
+									["Material"] = "https://raw.githubusercontent.com/EclipseMC/scp/main/mimic/textures/note_ash.png",
+									["ForceObjUrl"] = true,
+									["Alpha"] = 0,
+									["NoLighting"] = true,
+								},
+								["children"] = {
+									[1] = {
+										["self"] = {
+											["ClassName"] = "proxy",
+											["UniqueID"] = "063574840b3f41c0d64629f4696a56c90ccacdb0",
+											["Name"] = "position animation",
+											["VariableName"] = "Position",
+											["Expression"] = "-1.88*clamp((timeex()-2.9)/1.4,0,1), 2.01+-2.3*clamp((timeex()-2.9)/1.4,0,1), -1.69+4*clamp((timeex()-2.9)/1.4,0,1)-13*clamp((timeex()-2.9)/1.4,0,1)*clamp((timeex()-2.9)/1.4,0,1)",
+										},
+										["children"] = {
+										},
+									},
+									[2] = {
+										["self"] = {
+											["ClassName"] = "proxy",
+											["UniqueID"] = "b2cdf4789660f9f8183f14ee9fdf2ba3947f0cd5",
+											["Name"] = "angles animation",
+											["VariableName"] = "Angles",
+											["Expression"] = "clamp((timeex()-2.9)/1.4,0,1)*195, clamp((timeex()-2.9)/1.4,0,1)*25, clamp((timeex()-2.9)/1.4,0,1)*220",
+										},
+										["children"] = {
+										},
+									},
+									[3] = {
+										["self"] = {
+											["ClassName"] = "proxy",
+											["UniqueID"] = "e2dd2cf9031dcac5b7ad773d185fbe4b9c5e6683",
+											["Name"] = "alpha animation",
+											["VariableName"] = "Alpha",
+											["Expression"] = "clamp((timeex()-2.9)/0.05,0,1)*(1-clamp((timeex()-2.9)/1.4,0,1))",
+										},
+										["children"] = {
+										},
+									},
+								},
+							},
+							[18] = {
+								["self"] = {
+									["ClassName"] = "model2",
+									["UniqueID"] = "1d6684fb75ff3d30678882abae651bf1284f5a27",
+									["Name"] = "ash 7",
+									["Model"] = "https://raw.githubusercontent.com/EclipseMC/scp/main/mimic/models/note_flake.obj",
+									["Material"] = "https://raw.githubusercontent.com/EclipseMC/scp/main/mimic/textures/note_ember.png",
+									["ForceObjUrl"] = true,
+									["Alpha"] = 0,
+									["NoLighting"] = true,
+								},
+								["children"] = {
+									[1] = {
+										["self"] = {
+											["ClassName"] = "proxy",
+											["UniqueID"] = "04cb35880d3d1b77cc68c0f5190ea3c87b5ad42f",
+											["Name"] = "position animation",
+											["VariableName"] = "Position",
+											["Expression"] = "-2.86*clamp((timeex()-3.06)/1.4,0,1), 2.42+0.05*clamp((timeex()-3.06)/1.4,0,1), -1.02+4*clamp((timeex()-3.06)/1.4,0,1)-13*clamp((timeex()-3.06)/1.4,0,1)*clamp((timeex()-3.06)/1.4,0,1)",
+										},
+										["children"] = {
+										},
+									},
+									[2] = {
+										["self"] = {
+											["ClassName"] = "proxy",
+											["UniqueID"] = "2dfae99e1bcbadff1a3a5ebe34b6975000311212",
+											["Name"] = "angles animation",
+											["VariableName"] = "Angles",
+											["Expression"] = "clamp((timeex()-3.06)/1.4,0,1)*206, clamp((timeex()-3.06)/1.4,0,1)*18, clamp((timeex()-3.06)/1.4,0,1)*220",
+										},
+										["children"] = {
+										},
+									},
+									[3] = {
+										["self"] = {
+											["ClassName"] = "proxy",
+											["UniqueID"] = "17e1d06548005d944b02e1d5bc06074fd2e26295",
+											["Name"] = "alpha animation",
+											["VariableName"] = "Alpha",
+											["Expression"] = "clamp((timeex()-3.06)/0.05,0,1)*(1-clamp((timeex()-3.06)/1.4,0,1))",
+										},
+										["children"] = {
+										},
+									},
+								},
+							},
+							[19] = {
+								["self"] = {
+									["ClassName"] = "model2",
+									["UniqueID"] = "547a5936eed752eabb0f4cdbb2f0b8d8bdaa1892",
+									["Name"] = "ash 8",
+									["Model"] = "https://raw.githubusercontent.com/EclipseMC/scp/main/mimic/models/note_flake.obj",
+									["Material"] = "https://raw.githubusercontent.com/EclipseMC/scp/main/mimic/textures/note_ash.png",
+									["ForceObjUrl"] = true,
+									["Alpha"] = 0,
+									["NoLighting"] = true,
+								},
+								["children"] = {
+									[1] = {
+										["self"] = {
+											["ClassName"] = "proxy",
+											["UniqueID"] = "841341f91554dcc599538dc9fd30659e3c03b49a",
+											["Name"] = "position animation",
+											["VariableName"] = "Position",
+											["Expression"] = "-0.08*clamp((timeex()-3.22)/1.4,0,1), 4.09+0.53*clamp((timeex()-3.22)/1.4,0,1), -0.34+4*clamp((timeex()-3.22)/1.4,0,1)-13*clamp((timeex()-3.22)/1.4,0,1)*clamp((timeex()-3.22)/1.4,0,1)",
+										},
+										["children"] = {
+										},
+									},
+									[2] = {
+										["self"] = {
+											["ClassName"] = "proxy",
+											["UniqueID"] = "42037c6bf46c30bb18ea190d04a3403a09ad91d6",
+											["Name"] = "angles animation",
+											["VariableName"] = "Angles",
+											["Expression"] = "clamp((timeex()-3.22)/1.4,0,1)*217, clamp((timeex()-3.22)/1.4,0,1)*11, clamp((timeex()-3.22)/1.4,0,1)*220",
+										},
+										["children"] = {
+										},
+									},
+									[3] = {
+										["self"] = {
+											["ClassName"] = "proxy",
+											["UniqueID"] = "c4898932fd079e82c636263152a683a9278d26a3",
+											["Name"] = "alpha animation",
+											["VariableName"] = "Alpha",
+											["Expression"] = "clamp((timeex()-3.22)/0.05,0,1)*(1-clamp((timeex()-3.22)/1.4,0,1))",
+										},
+										["children"] = {
+										},
+									},
+								},
+							},
+							[20] = {
+								["self"] = {
+									["ClassName"] = "model2",
+									["UniqueID"] = "657c234998c4d54291d65744e46df2aa2fbe27cf",
+									["Name"] = "ash 9",
+									["Model"] = "https://raw.githubusercontent.com/EclipseMC/scp/main/mimic/models/note_flake.obj",
+									["Material"] = "https://raw.githubusercontent.com/EclipseMC/scp/main/mimic/textures/note_ash.png",
+									["ForceObjUrl"] = true,
+									["Alpha"] = 0,
+									["NoLighting"] = true,
+								},
+								["children"] = {
+									[1] = {
+										["self"] = {
+											["ClassName"] = "proxy",
+											["UniqueID"] = "a931e43c0ff6fdfcd2a9fcacd2fbb5c6833bc9de",
+											["Name"] = "position animation",
+											["VariableName"] = "Position",
+											["Expression"] = "0.25*clamp((timeex()-3.38)/1.4,0,1), -1.73+-2.46*clamp((timeex()-3.38)/1.4,0,1), 0.34+4*clamp((timeex()-3.38)/1.4,0,1)-13*clamp((timeex()-3.38)/1.4,0,1)*clamp((timeex()-3.38)/1.4,0,1)",
+										},
+										["children"] = {
+										},
+									},
+									[2] = {
+										["self"] = {
+											["ClassName"] = "proxy",
+											["UniqueID"] = "c5187e568135bb871a0f1552b35f7de61e886c7d",
+											["Name"] = "angles animation",
+											["VariableName"] = "Angles",
+											["Expression"] = "clamp((timeex()-3.38)/1.4,0,1)*228, clamp((timeex()-3.38)/1.4,0,1)*4, clamp((timeex()-3.38)/1.4,0,1)*220",
+										},
+										["children"] = {
+										},
+									},
+									[3] = {
+										["self"] = {
+											["ClassName"] = "proxy",
+											["UniqueID"] = "42cf76e750b7ba7006f5103ea0bdfc3f7c77f5ac",
+											["Name"] = "alpha animation",
+											["VariableName"] = "Alpha",
+											["Expression"] = "clamp((timeex()-3.38)/0.05,0,1)*(1-clamp((timeex()-3.38)/1.4,0,1))",
+										},
+										["children"] = {
+										},
+									},
+								},
+							},
+							[21] = {
+								["self"] = {
+									["ClassName"] = "model2",
+									["UniqueID"] = "1437051bc4d489741c723a05c1e46076171d6645",
+									["Name"] = "ash 10",
+									["Model"] = "https://raw.githubusercontent.com/EclipseMC/scp/main/mimic/models/note_flake.obj",
+									["Material"] = "https://raw.githubusercontent.com/EclipseMC/scp/main/mimic/textures/note_ember.png",
+									["ForceObjUrl"] = true,
+									["Alpha"] = 0,
+									["NoLighting"] = true,
+								},
+								["children"] = {
+									[1] = {
+										["self"] = {
+											["ClassName"] = "proxy",
+											["UniqueID"] = "26c673eb450ed1201aff5a115bbf765f98d3b9f7",
+											["Name"] = "position animation",
+											["VariableName"] = "Position",
+											["Expression"] = "-3.85*clamp((timeex()-3.54)/1.4,0,1), 2.09+-1.2*clamp((timeex()-3.54)/1.4,0,1), 1.02+4*clamp((timeex()-3.54)/1.4,0,1)-13*clamp((timeex()-3.54)/1.4,0,1)*clamp((timeex()-3.54)/1.4,0,1)",
+										},
+										["children"] = {
+										},
+									},
+									[2] = {
+										["self"] = {
+											["ClassName"] = "proxy",
+											["UniqueID"] = "bc9798fd3c5bdc9e61d6e9410e39f5f8010253d6",
+											["Name"] = "angles animation",
+											["VariableName"] = "Angles",
+											["Expression"] = "clamp((timeex()-3.54)/1.4,0,1)*239, clamp((timeex()-3.54)/1.4,0,1)*-3, clamp((timeex()-3.54)/1.4,0,1)*220",
+										},
+										["children"] = {
+										},
+									},
+									[3] = {
+										["self"] = {
+											["ClassName"] = "proxy",
+											["UniqueID"] = "4a8cc3639dfc9aae4222c0b76c8adfa27d34016c",
+											["Name"] = "alpha animation",
+											["VariableName"] = "Alpha",
+											["Expression"] = "clamp((timeex()-3.54)/0.05,0,1)*(1-clamp((timeex()-3.54)/1.4,0,1))",
+										},
+										["children"] = {
+										},
+									},
+								},
+							},
+							[22] = {
+								["self"] = {
+									["ClassName"] = "model2",
+									["UniqueID"] = "2dbb01d2c6de9099c12702decf7eb8b76b4b23ee",
+									["Name"] = "ash 11",
+									["Model"] = "https://raw.githubusercontent.com/EclipseMC/scp/main/mimic/models/note_flake.obj",
+									["Material"] = "https://raw.githubusercontent.com/EclipseMC/scp/main/mimic/textures/note_ash.png",
+									["ForceObjUrl"] = true,
+									["Alpha"] = 0,
+									["NoLighting"] = true,
+								},
+								["children"] = {
+									[1] = {
+										["self"] = {
+											["ClassName"] = "proxy",
+											["UniqueID"] = "529ccc4a8bcea350b7aa7953ba1219c8cd62a1fc",
+											["Name"] = "position animation",
+											["VariableName"] = "Position",
+											["Expression"] = "-0.98*clamp((timeex()-3.7)/1.4,0,1), -2.71+2.44*clamp((timeex()-3.7)/1.4,0,1), 1.69+4*clamp((timeex()-3.7)/1.4,0,1)-13*clamp((timeex()-3.7)/1.4,0,1)*clamp((timeex()-3.7)/1.4,0,1)",
+										},
+										["children"] = {
+										},
+									},
+									[2] = {
+										["self"] = {
+											["ClassName"] = "proxy",
+											["UniqueID"] = "a3e4fd97413c253439a94c8334fec5167a5a33b0",
+											["Name"] = "angles animation",
+											["VariableName"] = "Angles",
+											["Expression"] = "clamp((timeex()-3.7)/1.4,0,1)*250, clamp((timeex()-3.7)/1.4,0,1)*-10, clamp((timeex()-3.7)/1.4,0,1)*220",
+										},
+										["children"] = {
+										},
+									},
+									[3] = {
+										["self"] = {
+											["ClassName"] = "proxy",
+											["UniqueID"] = "d12e12fa274a62f773f52c1cfa07ef67648d5136",
+											["Name"] = "alpha animation",
+											["VariableName"] = "Alpha",
+											["Expression"] = "clamp((timeex()-3.7)/0.05,0,1)*(1-clamp((timeex()-3.7)/1.4,0,1))",
+										},
+										["children"] = {
+										},
+									},
+								},
+							},
+							[23] = {
+								["self"] = {
+									["ClassName"] = "model2",
+									["UniqueID"] = "4d254f939391ca716753ffc2673ea9714feba094",
+									["Name"] = "ash 12",
+									["Model"] = "https://raw.githubusercontent.com/EclipseMC/scp/main/mimic/models/note_flake.obj",
+									["Material"] = "https://raw.githubusercontent.com/EclipseMC/scp/main/mimic/textures/note_ash.png",
+									["ForceObjUrl"] = true,
+									["Alpha"] = 0,
+									["NoLighting"] = true,
+								},
+								["children"] = {
+									[1] = {
+										["self"] = {
+											["ClassName"] = "proxy",
+											["UniqueID"] = "5a496ae363700898f5e73d7638f9b441140a4009",
+											["Name"] = "position animation",
+											["VariableName"] = "Position",
+											["Expression"] = "-1.79*clamp((timeex()-3.86)/1.4,0,1), 2.48+-0.16*clamp((timeex()-3.86)/1.4,0,1), 2.37+4*clamp((timeex()-3.86)/1.4,0,1)-13*clamp((timeex()-3.86)/1.4,0,1)*clamp((timeex()-3.86)/1.4,0,1)",
+										},
+										["children"] = {
+										},
+									},
+									[2] = {
+										["self"] = {
+											["ClassName"] = "proxy",
+											["UniqueID"] = "1753157350e76908267e459e1b893002efd64307",
+											["Name"] = "angles animation",
+											["VariableName"] = "Angles",
+											["Expression"] = "clamp((timeex()-3.86)/1.4,0,1)*261, clamp((timeex()-3.86)/1.4,0,1)*-17, clamp((timeex()-3.86)/1.4,0,1)*220",
+										},
+										["children"] = {
+										},
+									},
+									[3] = {
+										["self"] = {
+											["ClassName"] = "proxy",
+											["UniqueID"] = "dc8ce9c3126cc51c6bb6c0fde52d93afc67fb2c4",
+											["Name"] = "alpha animation",
+											["VariableName"] = "Alpha",
+											["Expression"] = "clamp((timeex()-3.86)/0.05,0,1)*(1-clamp((timeex()-3.86)/1.4,0,1))",
+										},
+										["children"] = {
+										},
+									},
+								},
+							},
+							[24] = {
+								["self"] = {
+									["ClassName"] = "model2",
+									["UniqueID"] = "f7f6c0ed3b0f0af53c274c44c3f4d3a306d71dd0",
+									["Name"] = "ash 13",
+									["Model"] = "https://raw.githubusercontent.com/EclipseMC/scp/main/mimic/models/note_flake.obj",
+									["Material"] = "https://raw.githubusercontent.com/EclipseMC/scp/main/mimic/textures/note_ember.png",
+									["ForceObjUrl"] = true,
+									["Alpha"] = 0,
+									["NoLighting"] = true,
+								},
+								["children"] = {
+									[1] = {
+										["self"] = {
+											["ClassName"] = "proxy",
+											["UniqueID"] = "77e9cbf21047385e9bbb7ae63d3a1b71e2420d77",
+											["Name"] = "position animation",
+											["VariableName"] = "Position",
+											["Expression"] = "-1.1*clamp((timeex()-4.02)/1.4,0,1), -2.69+-0.59*clamp((timeex()-4.02)/1.4,0,1), 3.05+4*clamp((timeex()-4.02)/1.4,0,1)-13*clamp((timeex()-4.02)/1.4,0,1)*clamp((timeex()-4.02)/1.4,0,1)",
+										},
+										["children"] = {
+										},
+									},
+									[2] = {
+										["self"] = {
+											["ClassName"] = "proxy",
+											["UniqueID"] = "4bba0b2cf1b40dcbff0f4b1ced639cf73859d012",
+											["Name"] = "angles animation",
+											["VariableName"] = "Angles",
+											["Expression"] = "clamp((timeex()-4.02)/1.4,0,1)*272, clamp((timeex()-4.02)/1.4,0,1)*-24, clamp((timeex()-4.02)/1.4,0,1)*220",
+										},
+										["children"] = {
+										},
+									},
+									[3] = {
+										["self"] = {
+											["ClassName"] = "proxy",
+											["UniqueID"] = "7e73193ffed67f4a288b138a0311e3eab9346767",
+											["Name"] = "alpha animation",
+											["VariableName"] = "Alpha",
+											["Expression"] = "clamp((timeex()-4.02)/0.05,0,1)*(1-clamp((timeex()-4.02)/1.4,0,1))",
+										},
+										["children"] = {
+										},
+									},
+								},
+							},
+							[25] = {
+								["self"] = {
+									["ClassName"] = "model2",
+									["UniqueID"] = "4ae1ea0c3eafb474118f2ec0f1bf705bdef1d570",
+									["Name"] = "ash 14",
+									["Model"] = "https://raw.githubusercontent.com/EclipseMC/scp/main/mimic/models/note_flake.obj",
+									["Material"] = "https://raw.githubusercontent.com/EclipseMC/scp/main/mimic/textures/note_ash.png",
+									["ForceObjUrl"] = true,
+									["Alpha"] = 0,
+									["NoLighting"] = true,
+								},
+								["children"] = {
+									[1] = {
+										["self"] = {
+											["ClassName"] = "proxy",
+											["UniqueID"] = "4884ec372c4056815fcb15b78c50df6d84668e56",
+											["Name"] = "position animation",
+											["VariableName"] = "Position",
+											["Expression"] = "-1.21*clamp((timeex()-4.18)/1.4,0,1), 1.54+1.06*clamp((timeex()-4.18)/1.4,0,1), 3.72+4*clamp((timeex()-4.18)/1.4,0,1)-13*clamp((timeex()-4.18)/1.4,0,1)*clamp((timeex()-4.18)/1.4,0,1)",
+										},
+										["children"] = {
+										},
+									},
+									[2] = {
+										["self"] = {
+											["ClassName"] = "proxy",
+											["UniqueID"] = "b51faee53857851f31dd6a85c2233ab6e43a7247",
+											["Name"] = "angles animation",
+											["VariableName"] = "Angles",
+											["Expression"] = "clamp((timeex()-4.18)/1.4,0,1)*283, clamp((timeex()-4.18)/1.4,0,1)*-31, clamp((timeex()-4.18)/1.4,0,1)*220",
+										},
+										["children"] = {
+										},
+									},
+									[3] = {
+										["self"] = {
+											["ClassName"] = "proxy",
+											["UniqueID"] = "83fd36494f9213fd9941407dcf9da05aa5048efe",
+											["Name"] = "alpha animation",
+											["VariableName"] = "Alpha",
+											["Expression"] = "clamp((timeex()-4.18)/0.05,0,1)*(1-clamp((timeex()-4.18)/1.4,0,1))",
+										},
+										["children"] = {
+										},
+									},
+								},
+							},
+							[26] = {
+								["self"] = {
+									["ClassName"] = "model2",
+									["UniqueID"] = "cdc1f6d9c06c710968b8a78c8c28cd6df4dff700",
+									["Name"] = "ash 15",
+									["Model"] = "https://raw.githubusercontent.com/EclipseMC/scp/main/mimic/models/note_flake.obj",
+									["Material"] = "https://raw.githubusercontent.com/EclipseMC/scp/main/mimic/textures/note_ash.png",
+									["ForceObjUrl"] = true,
+									["Alpha"] = 0,
+									["NoLighting"] = true,
+								},
+								["children"] = {
+									[1] = {
+										["self"] = {
+											["ClassName"] = "proxy",
+											["UniqueID"] = "2119bedfa230f219d6bdc059e6a80d30af4eabfc",
+											["Name"] = "position animation",
+											["VariableName"] = "Position",
+											["Expression"] = "-2.94*clamp((timeex()-4.34)/1.4,0,1), 1.15+1.01*clamp((timeex()-4.34)/1.4,0,1), 4.4+4*clamp((timeex()-4.34)/1.4,0,1)-13*clamp((timeex()-4.34)/1.4,0,1)*clamp((timeex()-4.34)/1.4,0,1)",
+										},
+										["children"] = {
+										},
+									},
+									[2] = {
+										["self"] = {
+											["ClassName"] = "proxy",
+											["UniqueID"] = "2d91e220496d27ee4a6c401511b3c6e85fdf7911",
+											["Name"] = "angles animation",
+											["VariableName"] = "Angles",
+											["Expression"] = "clamp((timeex()-4.34)/1.4,0,1)*294, clamp((timeex()-4.34)/1.4,0,1)*-38, clamp((timeex()-4.34)/1.4,0,1)*220",
+										},
+										["children"] = {
+										},
+									},
+									[3] = {
+										["self"] = {
+											["ClassName"] = "proxy",
+											["UniqueID"] = "0061965b8bfbeb347219ad4514e47530c7145baa",
+											["Name"] = "alpha animation",
+											["VariableName"] = "Alpha",
+											["Expression"] = "clamp((timeex()-4.34)/0.05,0,1)*(1-clamp((timeex()-4.34)/1.4,0,1))",
+										},
+										["children"] = {
+										},
+									},
+								},
+							},
+							[27] = {
+								["self"] = {
+									["ClassName"] = "model2",
+									["UniqueID"] = "efb521e70b917cdbc2ceef8033324108f4a780bb",
+									["Name"] = "ash 16",
+									["Model"] = "https://raw.githubusercontent.com/EclipseMC/scp/main/mimic/models/note_flake.obj",
+									["Material"] = "https://raw.githubusercontent.com/EclipseMC/scp/main/mimic/textures/note_ember.png",
+									["ForceObjUrl"] = true,
+									["Alpha"] = 0,
+									["NoLighting"] = true,
+								},
+								["children"] = {
+									[1] = {
+										["self"] = {
+											["ClassName"] = "proxy",
+											["UniqueID"] = "ed2802b5faf87db77e71ea5e1f89903c940a6c82",
+											["Name"] = "position animation",
+											["VariableName"] = "Position",
+											["Expression"] = "-3.02*clamp((timeex()-4.5)/1.4,0,1), 0.46+-1.78*clamp((timeex()-4.5)/1.4,0,1), 5.08+4*clamp((timeex()-4.5)/1.4,0,1)-13*clamp((timeex()-4.5)/1.4,0,1)*clamp((timeex()-4.5)/1.4,0,1)",
+										},
+										["children"] = {
+										},
+									},
+									[2] = {
+										["self"] = {
+											["ClassName"] = "proxy",
+											["UniqueID"] = "d433163f42ace30ebe6081c3f0712c200e922061",
+											["Name"] = "angles animation",
+											["VariableName"] = "Angles",
+											["Expression"] = "clamp((timeex()-4.5)/1.4,0,1)*305, clamp((timeex()-4.5)/1.4,0,1)*-45, clamp((timeex()-4.5)/1.4,0,1)*220",
+										},
+										["children"] = {
+										},
+									},
+									[3] = {
+										["self"] = {
+											["ClassName"] = "proxy",
+											["UniqueID"] = "cc78ec30f461fea06de2196317646810148f309d",
+											["Name"] = "alpha animation",
+											["VariableName"] = "Alpha",
+											["Expression"] = "clamp((timeex()-4.5)/0.05,0,1)*(1-clamp((timeex()-4.5)/1.4,0,1))",
+										},
+										["children"] = {
+										},
+									},
+								},
+							},
+						},
+					},
+				},
+			},
 		},
 	},

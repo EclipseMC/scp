@@ -43,6 +43,8 @@ The outfit files add no clothing: your normal character shows.
 | `mimic_book` | toggle | Reads an open book |
 | `mimic_scroll` | toggle | Studies a map of the Ways |
 | `mimic_tome` | toggle | A closed tome floats over your right hand |
+| `mimic_token` | 4.5 s | Flips a two-faced token from your right hand. It lands, then rises to show the serpent emblem. Soft coin ring |
+| `mimic_burn` | 5.5 s | A coded note appears above your hands, burns upward with a green edge and drops ash. Crackle sound |
 | `mimic_disable` | toggle | Hides everything from this outfit |
 
 Turn one held item off before turning on another, or they overlap. Holster your weapon first. Your arms use the game's own holding stances (`revolver` for the crystal ball and book, `duel` for the map, `slam` for the tome), so they keep holding the item while you stand, walk or run.
@@ -108,6 +110,27 @@ The item positions, walk-in and vanish were calculated from the `Courier1.zip` s
 | `mimic/models/maul2_rune.obj` | 28.8 KB | https://raw.githubusercontent.com/EclipseMC/scp/main/mimic/models/maul2_rune.obj |
 | `mimic/models/maul2_shock.obj` | 41.3 KB | https://raw.githubusercontent.com/EclipseMC/scp/main/mimic/models/maul2_shock.obj |
 | `mimic/models/maul2_wrap.obj` | 13.5 KB | https://raw.githubusercontent.com/EclipseMC/scp/main/mimic/models/maul2_wrap.obj |
+| `mimic/models/mimic_clasp.obj` | 4.9 KB | https://raw.githubusercontent.com/EclipseMC/scp/main/mimic/models/mimic_clasp.obj |
+| `mimic/models/mimic_coat_tail_l.obj` | 111.3 KB | https://raw.githubusercontent.com/EclipseMC/scp/main/mimic/models/mimic_coat_tail_l.obj |
+| `mimic/models/mimic_coat_tail_r.obj` | 112.3 KB | https://raw.githubusercontent.com/EclipseMC/scp/main/mimic/models/mimic_coat_tail_r.obj |
+| `mimic/models/mimic_coat_torso.obj` | 112.1 KB | https://raw.githubusercontent.com/EclipseMC/scp/main/mimic/models/mimic_coat_torso.obj |
+| `mimic/models/mimic_hood.obj` | 392.0 KB | https://raw.githubusercontent.com/EclipseMC/scp/main/mimic/models/mimic_hood.obj |
+| `mimic/models/mimic_mantle.obj` | 177.3 KB | https://raw.githubusercontent.com/EclipseMC/scp/main/mimic/models/mimic_mantle.obj |
+| `mimic/models/mimic_mask.obj` | 98.1 KB | https://raw.githubusercontent.com/EclipseMC/scp/main/mimic/models/mimic_mask.obj |
+| `mimic/models/mimic_sash.obj` | 70.2 KB | https://raw.githubusercontent.com/EclipseMC/scp/main/mimic/models/mimic_sash.obj |
+| `mimic/models/mimic_satchel.obj` | 12.7 KB | https://raw.githubusercontent.com/EclipseMC/scp/main/mimic/models/mimic_satchel.obj |
+| `mimic/models/note_0.obj` | 0.8 KB | https://raw.githubusercontent.com/EclipseMC/scp/main/mimic/models/note_0.obj |
+| `mimic/models/note_1.obj` | 0.8 KB | https://raw.githubusercontent.com/EclipseMC/scp/main/mimic/models/note_1.obj |
+| `mimic/models/note_2.obj` | 0.8 KB | https://raw.githubusercontent.com/EclipseMC/scp/main/mimic/models/note_2.obj |
+| `mimic/models/note_3.obj` | 0.8 KB | https://raw.githubusercontent.com/EclipseMC/scp/main/mimic/models/note_3.obj |
+| `mimic/models/note_4.obj` | 0.8 KB | https://raw.githubusercontent.com/EclipseMC/scp/main/mimic/models/note_4.obj |
+| `mimic/models/note_5.obj` | 0.8 KB | https://raw.githubusercontent.com/EclipseMC/scp/main/mimic/models/note_5.obj |
+| `mimic/models/note_6.obj` | 0.8 KB | https://raw.githubusercontent.com/EclipseMC/scp/main/mimic/models/note_6.obj |
+| `mimic/models/note_7.obj` | 0.8 KB | https://raw.githubusercontent.com/EclipseMC/scp/main/mimic/models/note_7.obj |
+| `mimic/models/note_8.obj` | 0.8 KB | https://raw.githubusercontent.com/EclipseMC/scp/main/mimic/models/note_8.obj |
+| `mimic/models/note_9.obj` | 0.8 KB | https://raw.githubusercontent.com/EclipseMC/scp/main/mimic/models/note_9.obj |
+| `mimic/models/note_edge.obj` | 14.9 KB | https://raw.githubusercontent.com/EclipseMC/scp/main/mimic/models/note_edge.obj |
+| `mimic/models/note_flake.obj` | 0.8 KB | https://raw.githubusercontent.com/EclipseMC/scp/main/mimic/models/note_flake.obj |
 | `mimic/models/prop_book_cover.obj` | 4.9 KB | https://raw.githubusercontent.com/EclipseMC/scp/main/mimic/models/prop_book_cover.obj |
 | `mimic/models/prop_book_pages.obj` | 4.9 KB | https://raw.githubusercontent.com/EclipseMC/scp/main/mimic/models/prop_book_pages.obj |
 | `mimic/models/prop_orb.obj` | 158.4 KB | https://raw.githubusercontent.com/EclipseMC/scp/main/mimic/models/prop_orb.obj |
@@ -127,15 +150,26 @@ The item positions, walk-in and vanish were calculated from the `Courier1.zip` s
 | `mimic/models/shield_setting.obj` | 6.6 KB | https://raw.githubusercontent.com/EclipseMC/scp/main/mimic/models/shield_setting.obj |
 | `mimic/models/shield_spark.obj` | 2.4 KB | https://raw.githubusercontent.com/EclipseMC/scp/main/mimic/models/shield_spark.obj |
 | `mimic/models/shield_trim.obj` | 143.8 KB | https://raw.githubusercontent.com/EclipseMC/scp/main/mimic/models/shield_trim.obj |
+| `mimic/models/token_emblem.obj` | 8.4 KB | https://raw.githubusercontent.com/EclipseMC/scp/main/mimic/models/token_emblem.obj |
+| `mimic/models/token_plain.obj` | 8.1 KB | https://raw.githubusercontent.com/EclipseMC/scp/main/mimic/models/token_plain.obj |
+| `mimic/models/token_rim.obj` | 16.9 KB | https://raw.githubusercontent.com/EclipseMC/scp/main/mimic/models/token_rim.obj |
 | `mimic/outfit/maul.txt` | 277.4 KB | https://raw.githubusercontent.com/EclipseMC/scp/main/mimic/outfit/maul.txt |
-| `mimic/outfit/mimic.txt` | 28.2 KB | https://raw.githubusercontent.com/EclipseMC/scp/main/mimic/outfit/mimic.txt |
-| `mimic/outfit/mimic_no_entity.txt` | 28.2 KB | https://raw.githubusercontent.com/EclipseMC/scp/main/mimic/outfit/mimic_no_entity.txt |
+| `mimic/outfit/mimic.txt` | 73.5 KB | https://raw.githubusercontent.com/EclipseMC/scp/main/mimic/outfit/mimic.txt |
+| `mimic/outfit/mimic_no_entity.txt` | 73.5 KB | https://raw.githubusercontent.com/EclipseMC/scp/main/mimic/outfit/mimic_no_entity.txt |
 | `mimic/outfit/shield.txt` | 7.3 KB | https://raw.githubusercontent.com/EclipseMC/scp/main/mimic/outfit/shield.txt |
 | `mimic/sounds/maul5_clang.ogg` | 16.2 KB | https://raw.githubusercontent.com/EclipseMC/scp/main/mimic/sounds/maul5_clang.ogg |
+| `mimic/sounds/note_burn.ogg` | 34.5 KB | https://raw.githubusercontent.com/EclipseMC/scp/main/mimic/sounds/note_burn.ogg |
+| `mimic/sounds/token_ting.ogg` | 7.6 KB | https://raw.githubusercontent.com/EclipseMC/scp/main/mimic/sounds/token_ting.ogg |
+| `mimic/textures/cloth_charcoal.png` | 65.7 KB | https://raw.githubusercontent.com/EclipseMC/scp/main/mimic/textures/cloth_charcoal.png |
+| `mimic/textures/cloth_emerald.png` | 66.8 KB | https://raw.githubusercontent.com/EclipseMC/scp/main/mimic/textures/cloth_emerald.png |
+| `mimic/textures/cloth_green.png` | 65.6 KB | https://raw.githubusercontent.com/EclipseMC/scp/main/mimic/textures/cloth_green.png |
 | `mimic/textures/cover.png` | 82.0 KB | https://raw.githubusercontent.com/EclipseMC/scp/main/mimic/textures/cover.png |
+| `mimic/textures/emblem.png` | 4.9 KB | https://raw.githubusercontent.com/EclipseMC/scp/main/mimic/textures/emblem.png |
 | `mimic/textures/glow.png` | 51.4 KB | https://raw.githubusercontent.com/EclipseMC/scp/main/mimic/textures/glow.png |
+| `mimic/textures/leather.png` | 87.9 KB | https://raw.githubusercontent.com/EclipseMC/scp/main/mimic/textures/leather.png |
 | `mimic/textures/library.png` | 118.5 KB | https://raw.githubusercontent.com/EclipseMC/scp/main/mimic/textures/library.png |
 | `mimic/textures/map.png` | 4.5 KB | https://raw.githubusercontent.com/EclipseMC/scp/main/mimic/textures/map.png |
+| `mimic/textures/mask.png` | 66.6 KB | https://raw.githubusercontent.com/EclipseMC/scp/main/mimic/textures/mask.png |
 | `mimic/textures/maul2_black.png` | 1.5 KB | https://raw.githubusercontent.com/EclipseMC/scp/main/mimic/textures/maul2_black.png |
 | `mimic/textures/maul2_dark.png` | 1.5 KB | https://raw.githubusercontent.com/EclipseMC/scp/main/mimic/textures/maul2_dark.png |
 | `mimic/textures/maul2_eye.png` | 89.9 KB | https://raw.githubusercontent.com/EclipseMC/scp/main/mimic/textures/maul2_eye.png |
@@ -147,6 +181,9 @@ The item positions, walk-in and vanish were calculated from the `Courier1.zip` s
 | `mimic/textures/maul2_white.png` | 1.5 KB | https://raw.githubusercontent.com/EclipseMC/scp/main/mimic/textures/maul2_white.png |
 | `mimic/textures/maul2_wood.png` | 57.0 KB | https://raw.githubusercontent.com/EclipseMC/scp/main/mimic/textures/maul2_wood.png |
 | `mimic/textures/maul2_wrap.png` | 5.7 KB | https://raw.githubusercontent.com/EclipseMC/scp/main/mimic/textures/maul2_wrap.png |
+| `mimic/textures/note.png` | 7.9 KB | https://raw.githubusercontent.com/EclipseMC/scp/main/mimic/textures/note.png |
+| `mimic/textures/note_ash.png` | 1.5 KB | https://raw.githubusercontent.com/EclipseMC/scp/main/mimic/textures/note_ash.png |
+| `mimic/textures/note_ember.png` | 1.5 KB | https://raw.githubusercontent.com/EclipseMC/scp/main/mimic/textures/note_ember.png |
 | `mimic/textures/orb.png` | 203.4 KB | https://raw.githubusercontent.com/EclipseMC/scp/main/mimic/textures/orb.png |
 | `mimic/textures/pages.png` | 4.3 KB | https://raw.githubusercontent.com/EclipseMC/scp/main/mimic/textures/pages.png |
 | `mimic/textures/portal_back.png` | 74.5 KB | https://raw.githubusercontent.com/EclipseMC/scp/main/mimic/textures/portal_back.png |
@@ -159,11 +196,14 @@ The item positions, walk-in and vanish were calculated from the `Courier1.zip` s
 | `mimic/textures/shield_glow.png` | 1.5 KB | https://raw.githubusercontent.com/EclipseMC/scp/main/mimic/textures/shield_glow.png |
 | `mimic/textures/shield_rim.png` | 80.6 KB | https://raw.githubusercontent.com/EclipseMC/scp/main/mimic/textures/shield_rim.png |
 | `mimic/textures/shield_spark.png` | 1.5 KB | https://raw.githubusercontent.com/EclipseMC/scp/main/mimic/textures/shield_spark.png |
+| `mimic/textures/token_emblem.png` | 5.4 KB | https://raw.githubusercontent.com/EclipseMC/scp/main/mimic/textures/token_emblem.png |
+| `mimic/textures/token_plain.png` | 4.5 KB | https://raw.githubusercontent.com/EclipseMC/scp/main/mimic/textures/token_plain.png |
+| `mimic/textures/token_rim.png` | 1.5 KB | https://raw.githubusercontent.com/EclipseMC/scp/main/mimic/textures/token_rim.png |
 | `mimic/textures/tome.png` | 3.7 KB | https://raw.githubusercontent.com/EclipseMC/scp/main/mimic/textures/tome.png |
 | `mimic/textures/wood_dark.png` | 177.4 KB | https://raw.githubusercontent.com/EclipseMC/scp/main/mimic/textures/wood_dark.png |
 | `Magic Cast.ogg` (already in your repo) | 82.8 KB | https://raw.githubusercontent.com/EclipseMC/scp/main/Magic%20Cast.ogg |
 
-**Total: 3.56 MB of the 15 MB limit** (3.48 MB new, 83 KB existing).
+**Total: 5.18 MB of the 15 MB limit** (5.10 MB new, 83 KB existing).
 
 ## 10. Checked, and not checked
 - PAC3's own OBJ parser read all 13 meshes.

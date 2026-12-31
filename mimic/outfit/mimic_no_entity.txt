@@ -604,59 +604,15 @@
 					},
 					[2] = {
 						["self"] = {
-							["ClassName"] = "custom_animation",
-							["UniqueID"] = "6aab49cf6bc4e949bbd30581a80cac5d56a65a7d",
-							["Name"] = "arm pose standing (exact)",
-							["Data"] = "{\"Type\":\"sequence\",\"Interpolation\":\"cosine\",\"RestartFrame\":2,\"FrameData\":[{\"FrameRate\":1.6,\"BoneInfo\":{\"ValveBiped.Bip01_L_UpperArm\":{\"MU\":0,\"MR\":0,\"MF\":0,\"RR\":24.08,\"RU\":-10.15,\"RF\":-65.63},\"ValveBiped.Bip01_L_Forearm\":{\"MU\":0,\"MR\":0,\"MF\":0,\"RR\":97.78,\"RU\":-3.61,\"RF\":6.22},\"ValveBiped.Bip01_L_Hand\":{\"MU\":0,\"MR\":0,\"MF\":0,\"RR\":-22.16,\"RU\":12.91,\"RF\":1.02},\"ValveBiped.Bip01_R_UpperArm\":{\"MU\":0,\"MR\":0,\"MF\":0,\"RR\":-24.07,\"RU\":-10.15,\"RF\":65.65},\"ValveBiped.Bip01_R_Forearm\":{\"MU\":0,\"MR\":0,\"MF\":0,\"RR\":-97.79,\"RU\":-3.79,\"RF\":-6.43},\"ValveBiped.Bip01_R_Hand\":{\"MU\":0,\"MR\":0,\"MF\":0,\"RR\":22.17,\"RU\":12.87,\"RF\":-1.1}}},{\"FrameRate\":0.5,\"BoneInfo\":{\"ValveBiped.Bip01_L_UpperArm\":{\"MU\":0,\"MR\":0,\"MF\":0,\"RR\":24.08,\"RU\":-10.15,\"RF\":-65.63},\"ValveBiped.Bip01_L_Forearm\":{\"MU\":0,\"MR\":0,\"MF\":0,\"RR\":97.78,\"RU\":-3.61,\"RF\":6.22},\"ValveBiped.Bip01_L_Hand\":{\"MU\":0,\"MR\":0,\"MF\":0,\"RR\":-22.16,\"RU\":12.91,\"RF\":1.02},\"ValveBiped.Bip01_R_UpperArm\":{\"MU\":0,\"MR\":0,\"MF\":0,\"RR\":-24.07,\"RU\":-10.15,\"RF\":65.65},\"ValveBiped.Bip01_R_Forearm\":{\"MU\":0,\"MR\":0,\"MF\":0,\"RR\":-97.79,\"RU\":-3.79,\"RF\":-6.43},\"ValveBiped.Bip01_R_Hand\":{\"MU\":0,\"MR\":0,\"MF\":0,\"RR\":22.17,\"RU\":12.87,\"RF\":-1.1}}}]}",
-							["AnimationType"] = "sequence",
-							["Interpolation"] = "cosine",
-							["StopOnHide"] = true,
+							["ClassName"] = "animation",
+							["UniqueID"] = "275283becb6ba1d08a49fbe54258ba537462dfed",
+							["Name"] = "holding stance",
+							["WeaponHoldType"] = "revolver",
 						},
 						["children"] = {
-							[1] = {
-								["self"] = {
-									["ClassName"] = "event",
-									["UniqueID"] = "23db6569f1b047a4842eec3b00490e2db91226b2",
-									["Name"] = "hide while moving",
-									["Event"] = "speed",
-									["Operator"] = "above",
-									["Arguments"] = "10",
-									["Invert"] = false,
-									["AffectChildrenOnly"] = false,
-								},
-								["children"] = {
-								},
-							},
 						},
 					},
 					[3] = {
-						["self"] = {
-							["ClassName"] = "custom_animation",
-							["UniqueID"] = "28395c76f4b49e1a0d18d5981b0f2745e5f7afdd",
-							["Name"] = "arm pose walking",
-							["Data"] = "{\"Type\":\"posture\",\"Interpolation\":\"cosine\",\"TimeToArrive\":0.35,\"FrameData\":[{\"FrameRate\":1,\"BoneInfo\":{\"ValveBiped.Bip01_L_UpperArm\":{\"MU\":0,\"MR\":0,\"MF\":0,\"RR\":7.14,\"RU\":-12.16,\"RF\":-57.1},\"ValveBiped.Bip01_L_Forearm\":{\"MU\":0,\"MR\":0,\"MF\":0,\"RR\":63.77,\"RU\":-2.26,\"RF\":-13.02},\"ValveBiped.Bip01_L_Hand\":{\"MU\":0,\"MR\":0,\"MF\":0,\"RR\":-33.48,\"RU\":5.27,\"RF\":0.35},\"ValveBiped.Bip01_R_UpperArm\":{\"MU\":0,\"MR\":0,\"MF\":0,\"RR\":-7.05,\"RU\":-12.21,\"RF\":57.52},\"ValveBiped.Bip01_R_Forearm\":{\"MU\":0,\"MR\":0,\"MF\":0,\"RR\":-63.95,\"RU\":-2.33,\"RF\":12.95},\"ValveBiped.Bip01_R_Hand\":{\"MU\":0,\"MR\":0,\"MF\":0,\"RR\":33.5,\"RU\":5.25,\"RF\":-0.41}}}]}",
-							["AnimationType"] = "posture",
-							["Interpolation"] = "cosine",
-							["StopOnHide"] = true,
-						},
-						["children"] = {
-							[1] = {
-								["self"] = {
-									["ClassName"] = "event",
-									["UniqueID"] = "55baf9dcd14715fc126737a3235770233dbe3e2b",
-									["Name"] = "only while moving",
-									["Event"] = "speed",
-									["Operator"] = "above",
-									["Arguments"] = "10",
-									["Invert"] = true,
-									["AffectChildrenOnly"] = false,
-								},
-								["children"] = {
-								},
-							},
-						},
-					},
-					[4] = {
 						["self"] = {
 							["ClassName"] = "model2",
 							["UniqueID"] = "aeb197f06c923d6cf2d09c1adba2eda066e017dd",
@@ -664,9 +620,9 @@
 							["Model"] = "https://raw.githubusercontent.com/EclipseMC/scp/main/mimic/models/prop_orb.obj",
 							["Material"] = "https://raw.githubusercontent.com/EclipseMC/scp/main/mimic/textures/orb.png",
 							["ForceObjUrl"] = true,
-							["Bone"] = "spine 4",
-							["Position"] = Vector(-3.349, 17.636, 0.0),
-							["Angles"] = Angle(-0.0, 80.162, 90.0),
+							["Bone"] = "right hand",
+							["Position"] = Vector(2.547, -1.185, -2.969),
+							["Angles"] = Angle(7.055, 0.602, -176.182),
 							["NoLighting"] = true,
 							["Alpha"] = 0.55,
 						},
@@ -723,59 +679,15 @@
 					},
 					[2] = {
 						["self"] = {
-							["ClassName"] = "custom_animation",
-							["UniqueID"] = "f1409f4ae127ac3c04b2a18ef6c01cc2283c61e2",
-							["Name"] = "arm pose standing (exact)",
-							["Data"] = "{\"Type\":\"sequence\",\"Interpolation\":\"cosine\",\"RestartFrame\":2,\"FrameData\":[{\"FrameRate\":1.6,\"BoneInfo\":{\"ValveBiped.Bip01_L_UpperArm\":{\"MU\":0,\"MR\":0,\"MF\":0,\"RR\":22.63,\"RU\":-7.03,\"RF\":-62.02},\"ValveBiped.Bip01_L_Forearm\":{\"MU\":0,\"MR\":0,\"MF\":0,\"RR\":93.38,\"RU\":3.37,\"RF\":-2.94},\"ValveBiped.Bip01_L_Hand\":{\"MU\":0,\"MR\":0,\"MF\":0,\"RR\":-22.85,\"RU\":-12.89,\"RF\":-1.6},\"ValveBiped.Bip01_R_UpperArm\":{\"MU\":0,\"MR\":0,\"MF\":0,\"RR\":-22.63,\"RU\":-7.03,\"RF\":62.03},\"ValveBiped.Bip01_R_Forearm\":{\"MU\":0,\"MR\":0,\"MF\":0,\"RR\":-93.38,\"RU\":3.17,\"RF\":2.73},\"ValveBiped.Bip01_R_Hand\":{\"MU\":0,\"MR\":0,\"MF\":0,\"RR\":22.83,\"RU\":-12.93,\"RF\":1.54}}},{\"FrameRate\":0.5,\"BoneInfo\":{\"ValveBiped.Bip01_L_UpperArm\":{\"MU\":0,\"MR\":0,\"MF\":0,\"RR\":22.63,\"RU\":-7.03,\"RF\":-62.02},\"ValveBiped.Bip01_L_Forearm\":{\"MU\":0,\"MR\":0,\"MF\":0,\"RR\":93.38,\"RU\":3.37,\"RF\":-2.94},\"ValveBiped.Bip01_L_Hand\":{\"MU\":0,\"MR\":0,\"MF\":0,\"RR\":-22.85,\"RU\":-12.89,\"RF\":-1.6},\"ValveBiped.Bip01_R_UpperArm\":{\"MU\":0,\"MR\":0,\"MF\":0,\"RR\":-22.63,\"RU\":-7.03,\"RF\":62.03},\"ValveBiped.Bip01_R_Forearm\":{\"MU\":0,\"MR\":0,\"MF\":0,\"RR\":-93.38,\"RU\":3.17,\"RF\":2.73},\"ValveBiped.Bip01_R_Hand\":{\"MU\":0,\"MR\":0,\"MF\":0,\"RR\":22.83,\"RU\":-12.93,\"RF\":1.54}}}]}",
-							["AnimationType"] = "sequence",
-							["Interpolation"] = "cosine",
-							["StopOnHide"] = true,
+							["ClassName"] = "animation",
+							["UniqueID"] = "d916138ed7905e0dd2b92ab48df6240c8d50ce5d",
+							["Name"] = "holding stance",
+							["WeaponHoldType"] = "revolver",
 						},
 						["children"] = {
-							[1] = {
-								["self"] = {
-									["ClassName"] = "event",
-									["UniqueID"] = "53fe4068ee17ae14a69bed87bb5eccf1c4abaf9e",
-									["Name"] = "hide while moving",
-									["Event"] = "speed",
-									["Operator"] = "above",
-									["Arguments"] = "10",
-									["Invert"] = false,
-									["AffectChildrenOnly"] = false,
-								},
-								["children"] = {
-								},
-							},
 						},
 					},
 					[3] = {
-						["self"] = {
-							["ClassName"] = "custom_animation",
-							["UniqueID"] = "f6c9bad6bed999631ed8101cd2612e9246ad2ae3",
-							["Name"] = "arm pose walking",
-							["Data"] = "{\"Type\":\"posture\",\"Interpolation\":\"cosine\",\"TimeToArrive\":0.35,\"FrameData\":[{\"FrameRate\":1,\"BoneInfo\":{\"ValveBiped.Bip01_L_UpperArm\":{\"MU\":0,\"MR\":0,\"MF\":0,\"RR\":5.31,\"RU\":-9.51,\"RF\":-54.44},\"ValveBiped.Bip01_L_Forearm\":{\"MU\":0,\"MR\":0,\"MF\":0,\"RR\":59.44,\"RU\":-0.15,\"RF\":-27.28},\"ValveBiped.Bip01_L_Hand\":{\"MU\":0,\"MR\":0,\"MF\":0,\"RR\":-33.2,\"RU\":-23.33,\"RF\":3.65},\"ValveBiped.Bip01_R_UpperArm\":{\"MU\":0,\"MR\":0,\"MF\":0,\"RR\":-5.24,\"RU\":-9.55,\"RF\":54.85},\"ValveBiped.Bip01_R_Forearm\":{\"MU\":0,\"MR\":0,\"MF\":0,\"RR\":-59.61,\"RU\":-0.19,\"RF\":27.16},\"ValveBiped.Bip01_R_Hand\":{\"MU\":0,\"MR\":0,\"MF\":0,\"RR\":33.2,\"RU\":-23.35,\"RF\":-3.71}}}]}",
-							["AnimationType"] = "posture",
-							["Interpolation"] = "cosine",
-							["StopOnHide"] = true,
-						},
-						["children"] = {
-							[1] = {
-								["self"] = {
-									["ClassName"] = "event",
-									["UniqueID"] = "3979444ce15bbd213d48e72435dd1daed24fead1",
-									["Name"] = "only while moving",
-									["Event"] = "speed",
-									["Operator"] = "above",
-									["Arguments"] = "10",
-									["Invert"] = true,
-									["AffectChildrenOnly"] = false,
-								},
-								["children"] = {
-								},
-							},
-						},
-					},
-					[4] = {
 						["self"] = {
 							["ClassName"] = "model2",
 							["UniqueID"] = "69455b45e857e1515b2c9fb4b9a3af3feec77266",
@@ -783,9 +695,9 @@
 							["Model"] = "https://raw.githubusercontent.com/EclipseMC/scp/main/mimic/models/prop_book_cover.obj",
 							["Material"] = "https://raw.githubusercontent.com/EclipseMC/scp/main/mimic/textures/cover.png",
 							["ForceObjUrl"] = true,
-							["Bone"] = "spine 4",
-							["Position"] = Vector(-6.265, 16.62, 0.0),
-							["Angles"] = Angle(-0.0, 52.162, 90.0),
+							["Bone"] = "right hand",
+							["Position"] = Vector(2.955, -1.294, -1.31),
+							["Angles"] = Angle(34.982, 2.788, -175.374),
 						},
 						["children"] = {
 							[1] = {
@@ -828,59 +740,15 @@
 					},
 					[2] = {
 						["self"] = {
-							["ClassName"] = "custom_animation",
-							["UniqueID"] = "1ad229bed139e30bcb3a3697f812a91b530242db",
-							["Name"] = "arm pose standing (exact)",
-							["Data"] = "{\"Type\":\"sequence\",\"Interpolation\":\"cosine\",\"RestartFrame\":2,\"FrameData\":[{\"FrameRate\":1.6,\"BoneInfo\":{\"ValveBiped.Bip01_L_UpperArm\":{\"MU\":0,\"MR\":0,\"MF\":0,\"RR\":15.75,\"RU\":-7.02,\"RF\":12.99},\"ValveBiped.Bip01_L_Forearm\":{\"MU\":0,\"MR\":0,\"MF\":0,\"RR\":-1.9,\"RU\":-96.93,\"RF\":-21.6},\"ValveBiped.Bip01_L_Hand\":{\"MU\":0,\"MR\":0,\"MF\":0,\"RR\":-4.26,\"RU\":15.24,\"RF\":-8.91},\"ValveBiped.Bip01_R_UpperArm\":{\"MU\":0,\"MR\":0,\"MF\":0,\"RR\":-15.74,\"RU\":-7.02,\"RF\":-12.95},\"ValveBiped.Bip01_R_Forearm\":{\"MU\":0,\"MR\":0,\"MF\":0,\"RR\":1.86,\"RU\":-96.93,\"RF\":21.27},\"ValveBiped.Bip01_R_Hand\":{\"MU\":0,\"MR\":0,\"MF\":0,\"RR\":4.29,\"RU\":15.23,\"RF\":8.79}}},{\"FrameRate\":0.5,\"BoneInfo\":{\"ValveBiped.Bip01_L_UpperArm\":{\"MU\":0,\"MR\":0,\"MF\":0,\"RR\":15.75,\"RU\":-7.02,\"RF\":12.99},\"ValveBiped.Bip01_L_Forearm\":{\"MU\":0,\"MR\":0,\"MF\":0,\"RR\":-1.9,\"RU\":-96.93,\"RF\":-21.6},\"ValveBiped.Bip01_L_Hand\":{\"MU\":0,\"MR\":0,\"MF\":0,\"RR\":-4.26,\"RU\":15.24,\"RF\":-8.91},\"ValveBiped.Bip01_R_UpperArm\":{\"MU\":0,\"MR\":0,\"MF\":0,\"RR\":-15.74,\"RU\":-7.02,\"RF\":-12.95},\"ValveBiped.Bip01_R_Forearm\":{\"MU\":0,\"MR\":0,\"MF\":0,\"RR\":1.86,\"RU\":-96.93,\"RF\":21.27},\"ValveBiped.Bip01_R_Hand\":{\"MU\":0,\"MR\":0,\"MF\":0,\"RR\":4.29,\"RU\":15.23,\"RF\":8.79}}}]}",
-							["AnimationType"] = "sequence",
-							["Interpolation"] = "cosine",
-							["StopOnHide"] = true,
+							["ClassName"] = "animation",
+							["UniqueID"] = "54168d6652b2b04e75145f5bbcac0fb8a33fb0fa",
+							["Name"] = "holding stance",
+							["WeaponHoldType"] = "duel",
 						},
 						["children"] = {
-							[1] = {
-								["self"] = {
-									["ClassName"] = "event",
-									["UniqueID"] = "a9b1f6f722c06d5d12f311dd31494a92c4b6f6d9",
-									["Name"] = "hide while moving",
-									["Event"] = "speed",
-									["Operator"] = "above",
-									["Arguments"] = "10",
-									["Invert"] = false,
-									["AffectChildrenOnly"] = false,
-								},
-								["children"] = {
-								},
-							},
 						},
 					},
 					[3] = {
-						["self"] = {
-							["ClassName"] = "custom_animation",
-							["UniqueID"] = "ff2006d62c3bb612ab06f9e2bfacdde35adbd0c9",
-							["Name"] = "arm pose walking",
-							["Data"] = "{\"Type\":\"posture\",\"Interpolation\":\"cosine\",\"TimeToArrive\":0.35,\"FrameData\":[{\"FrameRate\":1,\"BoneInfo\":{\"ValveBiped.Bip01_L_UpperArm\":{\"MU\":0,\"MR\":0,\"MF\":0,\"RR\":-1.52,\"RU\":-10.41,\"RF\":20.54},\"ValveBiped.Bip01_L_Forearm\":{\"MU\":0,\"MR\":0,\"MF\":0,\"RR\":-8.16,\"RU\":-78.73,\"RF\":11.63},\"ValveBiped.Bip01_L_Hand\":{\"MU\":0,\"MR\":0,\"MF\":0,\"RR\":-15.55,\"RU\":7.47,\"RF\":-9.97},\"ValveBiped.Bip01_R_UpperArm\":{\"MU\":0,\"MR\":0,\"MF\":0,\"RR\":1.6,\"RU\":-10.41,\"RF\":-20.1},\"ValveBiped.Bip01_R_Forearm\":{\"MU\":0,\"MR\":0,\"MF\":0,\"RR\":8.24,\"RU\":-78.47,\"RF\":-11.75},\"ValveBiped.Bip01_R_Hand\":{\"MU\":0,\"MR\":0,\"MF\":0,\"RR\":15.59,\"RU\":7.47,\"RF\":9.86}}}]}",
-							["AnimationType"] = "posture",
-							["Interpolation"] = "cosine",
-							["StopOnHide"] = true,
-						},
-						["children"] = {
-							[1] = {
-								["self"] = {
-									["ClassName"] = "event",
-									["UniqueID"] = "f796f22341d4a81c697e24f661f849fcb093236b",
-									["Name"] = "only while moving",
-									["Event"] = "speed",
-									["Operator"] = "above",
-									["Arguments"] = "10",
-									["Invert"] = true,
-									["AffectChildrenOnly"] = false,
-								},
-								["children"] = {
-								},
-							},
-						},
-					},
-					[4] = {
 						["self"] = {
 							["ClassName"] = "model2",
 							["UniqueID"] = "afd8fd893c9290e64d42c37e6cbc22c0b07b7126",
@@ -888,10 +756,11 @@
 							["Model"] = "https://raw.githubusercontent.com/EclipseMC/scp/main/mimic/models/prop_scroll.obj",
 							["Material"] = "https://raw.githubusercontent.com/EclipseMC/scp/main/mimic/textures/map.png",
 							["ForceObjUrl"] = true,
-							["Bone"] = "spine 4",
-							["Position"] = Vector(-3.434, 17.144, 0.0),
-							["Angles"] = Angle(-0.0, 68.162, 90.0),
+							["Bone"] = "right hand",
+							["Position"] = Vector(-2.089, -10.496, -2.301),
+							["Angles"] = Angle(14.727, -21.934, -169.832),
 							["NoLighting"] = true,
+							["Scale"] = Vector(1, 1.334, 1),
 						},
 						["children"] = {
 							[1] = {
@@ -933,13 +802,10 @@
 					},
 					[2] = {
 						["self"] = {
-							["ClassName"] = "custom_animation",
-							["UniqueID"] = "75271bf7ab5bb6589cd1643bef9529e9a2a62d03",
-							["Name"] = "arm pose",
-							["Data"] = "{\"Type\":\"posture\",\"Interpolation\":\"cosine\",\"TimeToArrive\":0.35,\"FrameData\":[{\"FrameRate\":1,\"BoneInfo\":{\"ValveBiped.Bip01_L_UpperArm\":{\"MU\":0,\"MR\":0,\"MF\":0,\"RR\":4.5,\"RU\":-11.51,\"RF\":-68.38},\"ValveBiped.Bip01_L_Forearm\":{\"MU\":0,\"MR\":0,\"MF\":0,\"RR\":58.18,\"RU\":0.5,\"RF\":-38.43},\"ValveBiped.Bip01_L_Hand\":{\"MU\":0,\"MR\":0,\"MF\":0,\"RR\":-34.9,\"RU\":-10.14,\"RF\":-1.2}}}]}",
-							["AnimationType"] = "posture",
-							["Interpolation"] = "cosine",
-							["StopOnHide"] = true,
+							["ClassName"] = "animation",
+							["UniqueID"] = "2a8ba41d06b5e5726bef679cb48267fda374e02c",
+							["Name"] = "holding stance",
+							["WeaponHoldType"] = "slam",
 						},
 						["children"] = {
 						},
@@ -953,8 +819,8 @@
 							["Material"] = "https://raw.githubusercontent.com/EclipseMC/scp/main/mimic/textures/tome.png",
 							["ForceObjUrl"] = true,
 							["Bone"] = "spine 4",
-							["Position"] = Vector(0.914, 15.882, 7.0),
-							["Angles"] = Angle(-0.0, 80.162, 90.0),
+							["Position"] = Vector(-0.276, 10.86, -9.978),
+							["Angles"] = Angle(-7.344, 68.87, 87.516),
 						},
 						["children"] = {
 							[1] = {
@@ -975,7 +841,7 @@
 									["UniqueID"] = "26892f01ca2659c813eb9b864f84231e1708fb02",
 									["Name"] = "angles animation",
 									["VariableName"] = "Angles",
-									["Expression"] = "-0.0+sin(timeex()*1.3)*6, 80.162+sin(timeex()*0.5)*25, 90.0",
+									["Expression"] = "-7.344+sin(timeex()*1.3)*6, 68.87+sin(timeex()*0.5)*25, 87.516",
 								},
 								["children"] = {
 								},

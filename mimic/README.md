@@ -42,10 +42,10 @@ The outfit files add no clothing: your normal character shows.
 | `mimic_orb` | toggle | Holds a crystal ball in both hands |
 | `mimic_book` | toggle | Reads an open book |
 | `mimic_scroll` | toggle | Studies a map of the Ways |
-| `mimic_tome` | toggle | A closed tome floats over your left hand |
+| `mimic_tome` | toggle | A closed tome floats over your right hand |
 | `mimic_disable` | toggle | Hides everything from this outfit |
 
-Turn one held item off before turning on another, or they overlap. Holster your weapon first. For the crystal ball, book and map, your hands are placed exactly while you stand still. While you move, your legs walk normally and the arm position is only approximate.
+Turn one held item off before turning on another, or they overlap. Holster your weapon first. Your arms use the game's own holding stances (`revolver` for the crystal ball and book, `duel` for the map, `slam` for the tome), so they keep holding the item while you stand, walk or run.
 
 ## 5. Using the entrance
 Stand still and pick `mimic_library`. The doorway appears 58 units ahead and stays there.
@@ -70,7 +70,7 @@ Serpent's Hand Mimic (group)
   ACTION enter library: command, sound, doorway, pelvis bone offset, walk animation
   ACTION manifest doorway: command, sound, doorway
   HOLD crystal ball / open book / map of Ways / floating tome:
-                        command, custom arm animation (posture), prop models
+                        command, game holding stance, prop models
 ```
 
 ## 7. Noclip and invisibility
@@ -79,10 +79,10 @@ Serpent's Hand Mimic (group)
 
 ## 8. Test checklist (quiet server or singleplayer)
 - [ ] `mimic_library`: your character walks straight into the doorway and, vanishes
-- [ ] `mimic_orb`, `mimic_book`, `mimic_scroll`, `mimic_tome`: arms reach the item; your legs still animate when you walk
+- [ ] `mimic_orb`, `mimic_book`, `mimic_scroll`, `mimic_tome`: the item sits in your hands, standing and walking
 - [ ] Noclip on and off; cloak on and off; `mimic_disable` on and off
 
-The arm poses, walk-in and vanish were calculated from the `Courier1.zip` skeleton and have not been seen in game. On a model with different proportions the hands may not meet the item.
+The item positions, walk-in and vanish were calculated from the `Courier1.zip` skeleton and have not been seen in game. On a model with different proportions the hands may not meet the item.
 
 ## 9. Files and size
 | Path | Size | Raw URL |
@@ -108,6 +108,15 @@ The arm poses, walk-in and vanish were calculated from the `Courier1.zip` skelet
 | `mimic/models/maul2_rune.obj` | 28.8 KB | https://raw.githubusercontent.com/EclipseMC/scp/main/mimic/models/maul2_rune.obj |
 | `mimic/models/maul2_shock.obj` | 41.3 KB | https://raw.githubusercontent.com/EclipseMC/scp/main/mimic/models/maul2_shock.obj |
 | `mimic/models/maul2_wrap.obj` | 13.5 KB | https://raw.githubusercontent.com/EclipseMC/scp/main/mimic/models/maul2_wrap.obj |
+| `mimic/models/mimic_clasp.obj` | 4.9 KB | https://raw.githubusercontent.com/EclipseMC/scp/main/mimic/models/mimic_clasp.obj |
+| `mimic/models/mimic_coat_tail_l.obj` | 111.3 KB | https://raw.githubusercontent.com/EclipseMC/scp/main/mimic/models/mimic_coat_tail_l.obj |
+| `mimic/models/mimic_coat_tail_r.obj` | 112.3 KB | https://raw.githubusercontent.com/EclipseMC/scp/main/mimic/models/mimic_coat_tail_r.obj |
+| `mimic/models/mimic_coat_torso.obj` | 112.1 KB | https://raw.githubusercontent.com/EclipseMC/scp/main/mimic/models/mimic_coat_torso.obj |
+| `mimic/models/mimic_hood.obj` | 392.0 KB | https://raw.githubusercontent.com/EclipseMC/scp/main/mimic/models/mimic_hood.obj |
+| `mimic/models/mimic_mantle.obj` | 177.3 KB | https://raw.githubusercontent.com/EclipseMC/scp/main/mimic/models/mimic_mantle.obj |
+| `mimic/models/mimic_mask.obj` | 98.1 KB | https://raw.githubusercontent.com/EclipseMC/scp/main/mimic/models/mimic_mask.obj |
+| `mimic/models/mimic_sash.obj` | 70.2 KB | https://raw.githubusercontent.com/EclipseMC/scp/main/mimic/models/mimic_sash.obj |
+| `mimic/models/mimic_satchel.obj` | 12.7 KB | https://raw.githubusercontent.com/EclipseMC/scp/main/mimic/models/mimic_satchel.obj |
 | `mimic/models/prop_book_cover.obj` | 4.9 KB | https://raw.githubusercontent.com/EclipseMC/scp/main/mimic/models/prop_book_cover.obj |
 | `mimic/models/prop_book_pages.obj` | 4.9 KB | https://raw.githubusercontent.com/EclipseMC/scp/main/mimic/models/prop_book_pages.obj |
 | `mimic/models/prop_orb.obj` | 158.4 KB | https://raw.githubusercontent.com/EclipseMC/scp/main/mimic/models/prop_orb.obj |
@@ -128,14 +137,20 @@ The arm poses, walk-in and vanish were calculated from the `Courier1.zip` skelet
 | `mimic/models/shield_spark.obj` | 2.4 KB | https://raw.githubusercontent.com/EclipseMC/scp/main/mimic/models/shield_spark.obj |
 | `mimic/models/shield_trim.obj` | 143.8 KB | https://raw.githubusercontent.com/EclipseMC/scp/main/mimic/models/shield_trim.obj |
 | `mimic/outfit/maul.txt` | 277.4 KB | https://raw.githubusercontent.com/EclipseMC/scp/main/mimic/outfit/maul.txt |
-| `mimic/outfit/mimic.txt` | 38.3 KB | https://raw.githubusercontent.com/EclipseMC/scp/main/mimic/outfit/mimic.txt |
-| `mimic/outfit/mimic_no_entity.txt` | 38.4 KB | https://raw.githubusercontent.com/EclipseMC/scp/main/mimic/outfit/mimic_no_entity.txt |
+| `mimic/outfit/mimic.txt` | 28.2 KB | https://raw.githubusercontent.com/EclipseMC/scp/main/mimic/outfit/mimic.txt |
+| `mimic/outfit/mimic_no_entity.txt` | 28.2 KB | https://raw.githubusercontent.com/EclipseMC/scp/main/mimic/outfit/mimic_no_entity.txt |
 | `mimic/outfit/shield.txt` | 7.3 KB | https://raw.githubusercontent.com/EclipseMC/scp/main/mimic/outfit/shield.txt |
 | `mimic/sounds/maul5_clang.ogg` | 16.2 KB | https://raw.githubusercontent.com/EclipseMC/scp/main/mimic/sounds/maul5_clang.ogg |
+| `mimic/textures/cloth_charcoal.png` | 65.7 KB | https://raw.githubusercontent.com/EclipseMC/scp/main/mimic/textures/cloth_charcoal.png |
+| `mimic/textures/cloth_emerald.png` | 66.8 KB | https://raw.githubusercontent.com/EclipseMC/scp/main/mimic/textures/cloth_emerald.png |
+| `mimic/textures/cloth_green.png` | 65.6 KB | https://raw.githubusercontent.com/EclipseMC/scp/main/mimic/textures/cloth_green.png |
 | `mimic/textures/cover.png` | 82.0 KB | https://raw.githubusercontent.com/EclipseMC/scp/main/mimic/textures/cover.png |
+| `mimic/textures/emblem.png` | 4.9 KB | https://raw.githubusercontent.com/EclipseMC/scp/main/mimic/textures/emblem.png |
 | `mimic/textures/glow.png` | 51.4 KB | https://raw.githubusercontent.com/EclipseMC/scp/main/mimic/textures/glow.png |
+| `mimic/textures/leather.png` | 87.9 KB | https://raw.githubusercontent.com/EclipseMC/scp/main/mimic/textures/leather.png |
 | `mimic/textures/library.png` | 118.5 KB | https://raw.githubusercontent.com/EclipseMC/scp/main/mimic/textures/library.png |
 | `mimic/textures/map.png` | 4.5 KB | https://raw.githubusercontent.com/EclipseMC/scp/main/mimic/textures/map.png |
+| `mimic/textures/mask.png` | 66.6 KB | https://raw.githubusercontent.com/EclipseMC/scp/main/mimic/textures/mask.png |
 | `mimic/textures/maul2_black.png` | 1.5 KB | https://raw.githubusercontent.com/EclipseMC/scp/main/mimic/textures/maul2_black.png |
 | `mimic/textures/maul2_dark.png` | 1.5 KB | https://raw.githubusercontent.com/EclipseMC/scp/main/mimic/textures/maul2_dark.png |
 | `mimic/textures/maul2_eye.png` | 89.9 KB | https://raw.githubusercontent.com/EclipseMC/scp/main/mimic/textures/maul2_eye.png |
@@ -163,7 +178,7 @@ The arm poses, walk-in and vanish were calculated from the `Courier1.zip` skelet
 | `mimic/textures/wood_dark.png` | 177.4 KB | https://raw.githubusercontent.com/EclipseMC/scp/main/mimic/textures/wood_dark.png |
 | `Magic Cast.ogg` (already in your repo) | 82.8 KB | https://raw.githubusercontent.com/EclipseMC/scp/main/Magic%20Cast.ogg |
 
-**Total: 3.58 MB of the 15 MB limit** (3.50 MB new, 83 KB existing).
+**Total: 4.97 MB of the 15 MB limit** (4.89 MB new, 83 KB existing).
 
 ## 10. Checked, and not checked
 - PAC3's own OBJ parser read all 13 meshes.
